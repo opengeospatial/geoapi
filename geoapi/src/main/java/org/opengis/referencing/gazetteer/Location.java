@@ -17,6 +17,7 @@
  */
 package org.opengis.referencing.gazetteer;
 
+import java.util.List;
 import java.util.Collection;
 import org.opengis.util.InternationalString;
 import org.opengis.geometry.Envelope;
@@ -85,7 +86,9 @@ public interface Location {
      * @return other identifier(s) for the location instance, or an empty collection if none.
      */
     @UML(identifier="alternativeGeographicIdentifier", obligation=OPTIONAL, specification=ISO_19112)
-    Collection<? extends InternationalString> getAlternativeGeographicIdentifiers();
+    default Collection<? extends InternationalString> getAlternativeGeographicIdentifiers() {
+        return List.of();
+    }
 
     /**
      * Date of creation of this version of the location instance.
@@ -93,7 +96,9 @@ public interface Location {
      * @return date of creation of this version of the location instance, or {@code null} if none.
      */
     @UML(identifier="temporalExtent", obligation=OPTIONAL, specification=ISO_19112)
-    TemporalExtent getTemporalExtent();
+    default TemporalExtent getTemporalExtent() {
+        return null;
+    }
 
     /**
      * Description of the location instance.
@@ -132,7 +137,9 @@ public interface Location {
      *   CRS is not geographic. For example if the location provides coordinates in a projected CRS,
      *   then its envelope cannot be represented directly in a <code>GeographicBoundingBox</code>.
      */
-    Envelope getEnvelope();
+    default Envelope getEnvelope() {
+        return null;
+    }
 
     /**
      * Coordinates of a representative point for the location instance.
@@ -149,7 +156,9 @@ public interface Location {
      * @return coordinates of a representative point for the location instance, or {@code null} if none.
      */
     @UML(identifier="position", obligation=CONDITIONAL, specification=ISO_19112)
-    DirectPosition getPosition();
+    default DirectPosition getPosition() {
+        return null;
+    }
 
     /**
      * A description of the nature of this geographic identifier.
@@ -179,7 +188,9 @@ public interface Location {
      * @see LocationType#getParents()
      */
     @UML(identifier="parent", obligation=OPTIONAL, specification=ISO_19112)
-    Collection<? extends Location> getParents();
+    default Collection<? extends Location> getParents() {
+        return List.of();
+    }
 
     /**
      * Location instances of a different location type which subdivides this location instance.
@@ -189,5 +200,7 @@ public interface Location {
      * @see LocationType#getChildren()
      */
     @UML(identifier="child", obligation=OPTIONAL, specification=ISO_19112)
-    Collection<? extends Location> getChildren();
+    default Collection<? extends Location> getChildren() {
+        return List.of();
+    }
 }
