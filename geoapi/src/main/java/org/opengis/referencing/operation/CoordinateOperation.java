@@ -45,13 +45,9 @@ import static org.opengis.annotation.Specification.*;
  * They are mandatory for all subtypes of coordinate operation except {@link Conversion},
  * but GeoAPI recommends to provide a value even in the latter case.
  *
- * <h2>Inverse operation</h2>
- * Many but not all coordinate operations (from
- * {@linkplain CoordinateReferenceSystem coordinate reference system} <var>A</var> to
- * {@linkplain CoordinateReferenceSystem coordinate reference system} <var>B</var>)
- * also uniquely define the inverse operation (from
- * {@linkplain CoordinateReferenceSystem coordinate reference system} <var>B</var> to
- * {@linkplain CoordinateReferenceSystem coordinate reference system} <var>A</var>).
+ * <h2>Implicit definition of inverse coordinate operation</h2>
+ * Many but not all coordinate operations (from <abbr>CRS</abbr> <var>A</var> to <abbr>CRS</abbr> <var>B</var>)
+ * also uniquely define the inverse operation (from <abbr>CRS</abbr> <var>B</var> to <abbr>CRS</abbr> <var>A</var>).
  * In some cases, the operation method algorithm for the inverse operation is the same as for the forward algorithm,
  * but the signs of some operation parameter values must be reversed.
  * In other cases, different algorithms are required for the forward and inverse operations,

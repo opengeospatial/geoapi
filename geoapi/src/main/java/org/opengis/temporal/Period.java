@@ -39,8 +39,8 @@ import static org.opengis.annotation.Specification.*;
  * @author  Alexander Petkov
  * @author  Martin Desruisseaux (Geomatys)
  * @author  Remi Marechal (Geomatys).
- * @since GeoAPI 3.1
  * @version 3.1
+ * @since GeoAPI 3.1
  */
 @UML(identifier="TM_Period", specification=ISO_19108)
 public interface Period extends TemporalPrimitive {
@@ -72,7 +72,6 @@ public interface Period extends TemporalPrimitive {
      * return getBeginning().distance(getEnding());
      * }
      *
-     * <h4>Exceptions</h4>
      * This method shall throw an {@link IndeterminatePositionException} if the temporal
      * position of a bound is {@linkplain Instant#getIndeterminatePosition() indeterminate}.
      * A {@link DateTimeException} may also be thrown if the coordinates are
