@@ -17,6 +17,7 @@
  */
 package org.opengis.referencing.gazetteer;
 
+import java.util.List;
 import java.util.Collection;
 import org.opengis.util.InternationalString;
 import org.opengis.metadata.extent.GeographicExtent;
@@ -43,7 +44,7 @@ import static org.opengis.annotation.Specification.*;
  *
  * @author  Martin Desruisseaux (Geomatys)
  * @version 3.1
- * @since   3.1
+ * @since GeoAPI 3.1
  *
  * @see Location
  */
@@ -159,7 +160,9 @@ public interface LocationType {
      * @see Location#getParents()
      */
     @UML(identifier="parent", obligation=OPTIONAL, specification=ISO_19112)
-    Collection<? extends LocationType> getParents();
+    default Collection<? extends LocationType> getParents() {
+        return List.of();
+    }
 
     /**
      * Child location types (location types which sub-divides this location type).
@@ -169,5 +172,7 @@ public interface LocationType {
      * @see Location#getChildren()
      */
     @UML(identifier="child", obligation=OPTIONAL, specification=ISO_19112)
-    Collection<? extends LocationType> getChildren();
+    default Collection<? extends LocationType> getChildren() {
+        return List.of();
+    }
 }

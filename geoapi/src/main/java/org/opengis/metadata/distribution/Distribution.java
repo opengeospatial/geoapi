@@ -33,7 +33,7 @@ import static org.opengis.annotation.ComplianceLevel.*;
  *
  * @author  Martin Desruisseaux (IRD)
  * @version 3.1
- * @since   2.0
+ * @since GeoAPI 2.0
  */
 @UML(identifier="MD_Distribution", specification=ISO_19115)
 public interface Distribution {
@@ -42,7 +42,7 @@ public interface Distribution {
      *
      * @return brief description of a set of distribution options.
      *
-     * @since 3.1
+     * @since GeoAPI 3.1
      */
     @UML(identifier="description", obligation=OPTIONAL, specification=ISO_19115)
     default InternationalString getDescription() {

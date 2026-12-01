@@ -43,7 +43,7 @@ import static org.opengis.annotation.Specification.*;
  * @author  Martin Desruisseaux (IRD)
  * @author  Rémi Maréchal (Geomatys)
  * @version 3.1
- * @since   2.0
+ * @since GeoAPI 2.0
  */
 @UML(identifier="MD_TopicCategoryCode", specification=ISO_19115)
 public final class TopicCategory extends CodeList<TopicCategory> {
@@ -258,7 +258,7 @@ public final class TopicCategory extends CodeList<TopicCategory> {
     /**
      * Region more than 100 Km above the surface of the Earth.
      *
-     * @since 3.1
+     * @since GeoAPI 3.1
      */
     @UML(identifier="extraTerrestrial", obligation=CONDITIONAL, specification=ISO_19115)
     public static final TopicCategory EXTRA_TERRESTRIAL;
@@ -270,7 +270,7 @@ public final class TopicCategory extends CodeList<TopicCategory> {
      * site of the disaster, evacuation zone, disaster prevention facility,
      * disaster relief activity.</p>
      *
-     * @since 3.1
+     * @since GeoAPI 3.1
      */
     @UML(identifier="disaster", obligation=CONDITIONAL, specification=ISO_19115)
     public static final TopicCategory DISASTER;
@@ -315,6 +315,7 @@ public final class TopicCategory extends CodeList<TopicCategory> {
      * Returns the list of {@code TopicCategory}s.
      *
      * @return the list of codes declared in the current JVM.
+     * @since GeoAPI 3.1
      */
     public static TopicCategory[] values() {
         return VALUES.toArray(TopicCategory[]::new);

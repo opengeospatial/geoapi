@@ -41,7 +41,7 @@ import static org.opengis.annotation.Specification.*;
  *
  * @author  Martin Desruisseaux (Geomatys)
  * @version 3.1
- * @since   3.1
+ * @since GeoAPI 3.1
  */
 @UML(identifier="SI_Gazetteer", specification=ISO_19112)
 public interface Gazetteer {
@@ -70,7 +70,9 @@ public interface Gazetteer {
      * @see ReferenceSystemUsingIdentifiers#getScope()
      */
     @UML(identifier="scope", obligation=OPTIONAL, specification=ISO_19112)
-    InternationalString getScope();
+    default InternationalString getScope() {
+        return null;
+    }
 
     /**
      * Geographic domain covered by the gazetteer.
@@ -109,7 +111,9 @@ public interface Gazetteer {
      * @return coordinate reference system used in the gazetteer, or {@code null} if none.
      */
     @UML(identifier="coordinateSystem", obligation=OPTIONAL, specification=ISO_19112)
-    CoordinateReferenceSystem getCoordinateReferenceSystem();
+    default CoordinateReferenceSystem getCoordinateReferenceSystem() {
+        return null;
+    }
 
     /**
      * Description of location type(s) for which instances are recorded in the gazetteer.

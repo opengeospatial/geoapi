@@ -30,7 +30,7 @@ import java.lang.reflect.WildcardType;
  *
  * @author  Martin Desruisseaux (Geomatys)
  * @version 3.1
- * @since   3.1
+ * @since GeoAPI 3.1
  */
 public enum Content {
     /**
@@ -294,6 +294,10 @@ public enum Content {
                org.opengis.referencing.operation   .CoordinateOperationFactory          .class,
                org.opengis.referencing.operation   .CoordinateOperationAuthorityFactory .class,
                org.opengis.referencing             .RegisterOperations                  .class,
+               org.opengis.referencing.gazetteer   .ReferenceSystemUsingIdentifiers     .class,
+               org.opengis.referencing.gazetteer   .LocationType                        .class,
+               org.opengis.referencing.gazetteer   .Location                            .class,
+               org.opengis.referencing.gazetteer   .Gazetteer                           .class,
                org.opengis.filter                  .Expression                          .class,
                org.opengis.filter                  .Literal                             .class,
                org.opengis.filter                  .ValueReference                      .class,

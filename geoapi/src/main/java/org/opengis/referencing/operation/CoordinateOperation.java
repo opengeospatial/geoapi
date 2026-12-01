@@ -48,13 +48,9 @@ import static org.opengis.annotation.Specification.*;
  * They are mandatory for all subtypes of coordinate operation except {@link Conversion},
  * but GeoAPI recommends to provide a value even in the latter case.
  *
- * <h2>Inverse operation</h2>
- * Many but not all coordinate operations (from
- * {@linkplain CoordinateReferenceSystem coordinate reference system} <var>A</var> to
- * {@linkplain CoordinateReferenceSystem coordinate reference system} <var>B</var>)
- * also uniquely define the inverse operation (from
- * {@linkplain CoordinateReferenceSystem coordinate reference system} <var>B</var> to
- * {@linkplain CoordinateReferenceSystem coordinate reference system} <var>A</var>).
+ * <h2>Implicit definition of inverse coordinate operation</h2>
+ * Many but not all coordinate operations (from <abbr>CRS</abbr> <var>A</var> to <abbr>CRS</abbr> <var>B</var>)
+ * also uniquely define the inverse operation (from <abbr>CRS</abbr> <var>B</var> to <abbr>CRS</abbr> <var>A</var>).
  * In some cases, the operation method algorithm for the inverse operation is the same as for the forward algorithm,
  * but the signs of some operation parameter values must be reversed.
  * In other cases, different algorithms are required for the forward and inverse operations,
@@ -64,7 +60,7 @@ import static org.opengis.annotation.Specification.*;
  * @author  OGC Topic 2 (for abstract model and documentation)
  * @author  Martin Desruisseaux (Geomatys)
  * @version 3.1
- * @since   1.0
+ * @since GeoAPI 1.0
  *
  * @see RegisterOperations#findCoordinateOperation(String)
  * @see RegisterOperations#findCoordinateOperations(CoordinateReferenceSystem, CoordinateReferenceSystem)
@@ -158,7 +154,7 @@ public interface CoordinateOperation extends IdentifiedObject {
      *
      * @return the <abbr>CRS</abbr> to be used for interpolations in a grid.
      *
-     * @since 3.1
+     * @since GeoAPI 3.1
      */
     @UML(identifier="interpolationCRS", obligation=OPTIONAL, specification=ISO_19111)
     default Optional<CoordinateReferenceSystem> getInterpolationCRS() {
@@ -195,7 +191,7 @@ public interface CoordinateOperation extends IdentifiedObject {
      * @see #getSourceCRS()
      * @see DynamicReferenceFrame#getFrameReferenceEpoch()
      *
-     * @since 3.1
+     * @since GeoAPI 3.1
      */
     @UML(identifier="sourceCoordinateEpoch", obligation=CONDITIONAL, specification=ISO_19111)
     default Optional<Temporal> getSourceEpoch() {
@@ -216,7 +212,7 @@ public interface CoordinateOperation extends IdentifiedObject {
      * @see #getTargetCRS()
      * @see DynamicReferenceFrame#getFrameReferenceEpoch()
      *
-     * @since 3.1
+     * @since GeoAPI 3.1
      */
     @UML(identifier="targetCoordinateEpoch", obligation=CONDITIONAL, specification=ISO_19111)
     default Optional<Temporal> getTargetEpoch() {
@@ -324,7 +320,7 @@ public interface CoordinateOperation extends IdentifiedObject {
      *         this method call is not a guarantee that the coordinate changes succeeded, because implementations
      *         may have deferred the actual computation.
      *
-     * @since 3.1
+     * @since GeoAPI 3.1
      */
     @UML(identifier="transform", specification=ISO_19111)
     CoordinateSet transform(CoordinateSet data) throws TransformException;

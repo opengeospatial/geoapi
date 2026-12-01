@@ -43,7 +43,7 @@ import static org.opengis.annotation.Specification.ISO_19115;
  *
  * @author  Martin Desruisseaux (IRD)
  * @version 3.1
- * @since   2.0
+ * @since GeoAPI 2.0
  */
 @Classifier(Stereotype.DATATYPE)
 @UML(identifier="DQ_Scope", specification=ISO_19115, version=2003)

@@ -28,7 +28,7 @@ package org.opengis.util;
  *
  * @author  Martin Desruisseaux (Geomatys)
  * @version 3.1
- * @since   3.1
+ * @since GeoAPI 3.1
  *
  * @departure integration
  *   Provided for allowing developers to handles {@code Enum} and {@code CodeList}

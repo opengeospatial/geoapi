@@ -42,7 +42,7 @@ import static org.opengis.annotation.ComplianceLevel.*;
  *
  * @author  Martin Desruisseaux (IRD)
  * @version 3.1
- * @since   1.0
+ * @since GeoAPI 1.0
  */
 @Deprecated(since="3.1")
 @Classifier(Stereotype.DATATYPE)

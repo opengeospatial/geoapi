@@ -37,7 +37,7 @@ import static org.opengis.annotation.Specification.*;
  *
  * @author  Martin Desruisseaux (IRD)
  * @version 3.1
- * @since   2.0
+ * @since GeoAPI 2.0
  */
 @UML(identifier="MD_PixelOrientationCode", specification=ISO_19115)
 public final class PixelOrientation extends CodeList<PixelOrientation> {
@@ -101,6 +101,7 @@ public final class PixelOrientation extends CodeList<PixelOrientation> {
      * Returns the list of {@code PixelOrientation}s.
      *
      * @return the list of codes declared in the current JVM.
+     * @since GeoAPI 3.1
      */
     public static PixelOrientation[] values() {
         return VALUES.toArray(PixelOrientation[]::new);

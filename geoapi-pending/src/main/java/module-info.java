@@ -27,7 +27,7 @@
  * the experimental interfaces.</p>
  *
  * @version 3.1
- * @since 2.2
+ * @since GeoAPI 2.2
  */
 module org.opengis.geoapi.pending {
     /*
@@ -77,6 +77,4 @@ module org.opengis.geoapi.pending {
     exports org.opengis.observation;
     exports org.opengis.observation.coverage;
     exports org.opengis.observation.sampling;
-    exports org.opengis.style;
-    exports org.opengis.style.portrayal;
 }

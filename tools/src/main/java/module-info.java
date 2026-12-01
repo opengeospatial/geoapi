@@ -35,7 +35,7 @@
  *
  * @author  Martin Desruisseaux (Geomatys)
  * @version 3.1
- * @since   3.0
+ * @since GeoAPI 3.0
  */
 module org.opengis.geoapi.build {
     requires jdk.javadoc;

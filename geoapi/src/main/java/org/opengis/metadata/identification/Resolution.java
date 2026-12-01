@@ -37,7 +37,7 @@ import static org.opengis.annotation.ComplianceLevel.*;
  * @author  Martin Desruisseaux (IRD)
  * @author  Cory Horner (Refractions Research)
  * @version 3.1
- * @since   2.0
+ * @since GeoAPI 2.0
  *
  * @see Identification#getSpatialResolutions()
  */
@@ -91,7 +91,7 @@ public interface Resolution {
      *
      * @condition {@code equivalentScale}, {@code distance}, {@code angularDistance} and {@code levelOfDetail} not provided.
      *
-     * @since 3.1
+     * @since GeoAPI 3.1
      */
     @Profile(level=CORE)
     @UML(identifier="vertical", obligation=CONDITIONAL, specification=ISO_19115)
@@ -113,7 +113,7 @@ public interface Resolution {
      *
      * @condition {@code equivalentScale}, {@code distance}, {@code vertical} and {@code levelOfDetail} not provided.
      *
-     * @since 3.1
+     * @since GeoAPI 3.1
      */
     @Profile(level=CORE)
     @UML(identifier="angularDistance", obligation=CONDITIONAL, specification=ISO_19115)
@@ -128,7 +128,7 @@ public interface Resolution {
      *
      * @condition {@code equivalentScale}, {@code distance}, {@code vertical} and {@code angularDistance} not provided.
      *
-     * @since 3.1
+     * @since GeoAPI 3.1
      */
     @Profile(level=CORE)
     @UML(identifier="levelOfDetail", obligation=CONDITIONAL, specification=ISO_19115)

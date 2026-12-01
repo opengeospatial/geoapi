@@ -35,7 +35,7 @@ import static org.opengis.annotation.Specification.*;
  *
  * @author  Cédric Briançon (Geomatys)
  * @version 3.1
- * @since   3.0
+ * @since GeoAPI 3.0
  */
 @UML(identifier="MI_PolarisationOrientationCode", specification=ISO_19115_2)
 public final class PolarizationOrientation extends CodeList<PolarizationOrientation> {

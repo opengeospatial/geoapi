@@ -37,9 +37,9 @@ import org.opengis.metadata.citation.Citation;
  *   This interface is not part of the OGC specification. It is added for uniformity,
  *   in order to provide a common base class for all factories.
  *
- * @author  Martin Desruisseaux (IRD)
+ * @author  Martin Desruisseaux (IRD, Geomatys)
  * @version 3.0
- * @since   1.0
+ * @since GeoAPI 1.0
  */
 public interface Factory {
     /**

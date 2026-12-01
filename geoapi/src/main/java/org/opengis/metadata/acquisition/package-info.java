@@ -72,6 +72,6 @@
  *
  * @author  Cédric Briançon (Geomatys)
  * @version 3.1
- * @since   2.3
+ * @since GeoAPI 2.3
  */
 package org.opengis.metadata.acquisition;
