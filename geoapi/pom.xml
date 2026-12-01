@@ -122,30 +122,4 @@ The development community in building GIS solutions is sustaining an enormous le
     </contributor>
   </contributors>
 
-
-
-  <!-- ====================================================
-           Compilation and Packaging
-       ==================================================== -->
-  <build>
-    <plugins>
-      <plugin>
-        <groupId>org.codehaus.mojo</groupId>
-        <artifactId>build-helper-maven-plugin</artifactId>
-        <executions>
-          <execution>
-            <goals>
-              <goal>add-source</goal>
-            </goals>
-            <configuration>
-              <sources>
-                <source>src/pending/java</source>
-              </sources>
-            </configuration>
-          </execution>
-        </executions>
-      </plugin>
-    </plugins>
-  </build>
-
 </project>

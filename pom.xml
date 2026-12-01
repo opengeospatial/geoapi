@@ -236,11 +236,6 @@
           <artifactId>maven-javadoc-plugin</artifactId>
           <version>3.4.1</version>
         </plugin>
-        <plugin>
-          <groupId>org.codehaus.mojo</groupId>
-          <artifactId>build-helper-maven-plugin</artifactId>
-          <version>3.3.0</version>
-        </plugin>
       </plugins>
     </pluginManagement>
 

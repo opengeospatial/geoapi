@@ -56,8 +56,7 @@ module org.opengis.geoapi {
     exports org.opengis.referencing.operation;
     exports org.opengis.geometry;
     exports org.opengis.geometry.coordinate;
-    exports org.opengis.feature.type;
-
-    exports org.opengis.temporal;
     exports org.opengis.geometry.primitive;
+    exports org.opengis.feature.type;
+    exports org.opengis.temporal;
 }
