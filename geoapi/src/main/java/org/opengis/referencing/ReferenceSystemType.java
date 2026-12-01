@@ -40,6 +40,7 @@ import org.opengis.referencing.crs.ProjectedCRS;
 import org.opengis.referencing.crs.SingleCRS;
 import org.opengis.referencing.crs.TemporalCRS;
 import org.opengis.referencing.crs.VerticalCRS;
+import org.opengis.referencing.gazetteer.ReferenceSystemUsingIdentifiers;
 
 import static org.opengis.annotation.Obligation.*;
 import static org.opengis.annotation.Specification.ISO_19115;
@@ -347,7 +348,7 @@ public final class ReferenceSystemType extends CodeList<ReferenceSystemType> {
             GEODETIC_GEOCENTRIC                       = new ReferenceSystemType("GEODETIC_GEOCENTRIC",   new SingleWithCS(GeodeticCRS.class, CartesianCS.class, 3)),
             GEODETIC_GEOGRAPHIC2D                     = new ReferenceSystemType("GEODETIC_GEOGRAPHIC2D", geographic2D),
             GEODETIC_GEOGRAPHIC3D                     = new ReferenceSystemType("GEODETIC_GEOGRAPHIC3D", geographic3D),
-            GEOGRAPHIC_IDENTIFIER                     = new ReferenceSystemType("GEOGRAPHIC_IDENTIFIER"),   // TODO: ISO 19112
+            GEOGRAPHIC_IDENTIFIER                     = new ReferenceSystemType("GEOGRAPHIC_IDENTIFIER", new Single(ReferenceSystemUsingIdentifiers.class)),
             LINEAR                                    = new ReferenceSystemType("LINEAR", new SingleWithCS(EngineeringCRS.class, LinearCS.class, 0)),
             PARAMETRIC                                = new ReferenceSystemType("PARAMETRIC", parametric),
             PROJECTED                                 = new ReferenceSystemType("PROJECTED",  projected),

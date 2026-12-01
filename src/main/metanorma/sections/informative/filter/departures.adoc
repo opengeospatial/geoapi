@@ -19,22 +19,23 @@ image::filter_function.svg[Partial UML for ISO and GeoAPI filter function]
 
 [[filter_omissions]]
 ===== Omissions relative to filters
-`Operator`, `UnaryLogicOperator` and `BinaryLogicOperator` interfaces are omitted for simplicity reasons.
-The operator base interface is replaced by direct inheritance of the `Filter` interface,
-to avoid a level of indirection.
-The unary and binary logic operators are unnecessary
-since they can be handled by the `Logical­Operator` parent interface,
-with arity determined by the length of the operands list.
-If 1, the operator is an `Unary­Logic­Operator`.
-If 2 or more, the operator is a `Binary­Logic­Operator`.
-The length may be more than 2 if the AND or OR operation is repeated for all operands.
+`Operator`, `UnaryLogicOperator` and `BinaryLogicOperator` interfaces are omitted for simplicity reasons:
+
+* The operator base interface is replaced by direct inheritance of the `Filter` interface in order to avoid a level of indirection.
+* The unary and binary logic operators are unnecessary since they can be handled by the `Logical­Operator` parent interface,
+  with arity determined by the length of the operands list:
+  * If 1, the operator is an `Unary­Logic­Operator`.
+  * If 2 or more, the operator is a `Binary­Logic­Operator`.
+  * If more than 2, the AND or OR operation is repeated for all operands.
 
 `NonIdOperator` and `ExtensionOperator` interfaces are omitted for semantic reasons.
 GeoAPI generally avoids interfaces with definition of the kind _“is not…”_.
 Users should extend directly the most appropriate interface instead.
+
 `SpatialDescription` and `TemporalOperand` unions are omitted for language constraint reasons.
-Unions are not supported in Java and not really needed in Python.
+Unions are not supported by the Java and .NET type systems, and not really needed in Python.
 They are replaced by recommendations in the API documentation.
+
 
 [[filter_capability_omissions]]
 ===== Omissions relative to capabilities
@@ -42,6 +43,13 @@ They are replaced by recommendations in the API documentation.
 They are replaced by the dictionary of target platforms (for example `Map​.Entry` in Java).
 This reduces the number of GeoAPI-defined interfaces by leveraging platform API
 and also makes it easier to get the operands for a specific operator.
+
+`ExtendedCapabilities` is omitted because additional operations can be defined
+with the same interfaces as other functions, filters or expressions.
+`AdhocQueryExpression` is omitted because its purpose
+(a query that is not known before the time it is being executed)
+is already covered by programming languages.
+
 
 [[filter_departures_as_renaming]]
 ===== Renaming

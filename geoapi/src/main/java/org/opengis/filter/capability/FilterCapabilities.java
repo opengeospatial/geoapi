@@ -112,14 +112,4 @@ public interface FilterCapabilities {
     default Map<String, ? extends AvailableFunction> getFunctions() {
         return Map.of();
     }
-
-    /**
-     * Advertises any additional operators added to the filter syntax.
-     *
-     * @return additional operators added to the filter syntax.
-     */
-    @UML(identifier="extendedCapabilities", obligation=OPTIONAL, specification=ISO_19143)
-    default Optional<ExtendedCapabilities> getExtendedCapabilities() {
-        return Optional.empty();
-    }
 }
