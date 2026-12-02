@@ -59,7 +59,7 @@ public final class CompatibilityTest extends CompatibilityVerifier {
         final List<IncompatibleChange> incompatibleChanges = createIncompatibleChangesList();
         if (!incompatibleChanges.isEmpty()) {
             final String lineSeparator = System.lineSeparator();
-            final StringBuilder buffer = new StringBuilder(240 * incompatibleChanges.size());
+            final var buffer = new StringBuilder(240 * incompatibleChanges.size());
             for (final IncompatibleChange change : incompatibleChanges) {
                 change.toString(buffer, lineSeparator);
             }
