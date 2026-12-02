@@ -20,6 +20,7 @@ package org.opengis.metadata.content;
 import java.util.List;
 import java.util.Collection;
 import javax.measure.Unit;
+import javax.measure.quantity.Length;
 import org.opengis.util.Record;
 import org.opengis.util.RecordType;
 import org.opengis.annotation.UML;
@@ -180,12 +181,6 @@ public interface SampleDimension extends RangeDimension {
     /**
      * Smallest distance between which separate points can be distinguished, as specified in instrument design.
      *
-     * <div class="warning"><b>Upcoming API change — units of measurement</b><br>
-     * The return type of this method may change in GeoAPI 4.0. It may be replaced by the
-     * {@link javax.measure.quantity.Length} type in order to provide unit of measurement
-     * together with the value.
-     * </div>
-     *
      * @departure harmonization
      *   ISO 19115-2 defines this property in the {@code MI_Band} type (a {@code MD_Band} subtype)
      *   for historical reasons. GeoAPI moves this property up in the hierarchy since this property
@@ -195,7 +190,7 @@ public interface SampleDimension extends RangeDimension {
      * @unitof Distance
      */
     @UML(identifier="nominalSpatialResolution", obligation=OPTIONAL, specification=ISO_19115_2)
-    default Double getNominalSpatialResolution() {
+    default Length getNominalSpatialResolution() {
         return null;
     }
 

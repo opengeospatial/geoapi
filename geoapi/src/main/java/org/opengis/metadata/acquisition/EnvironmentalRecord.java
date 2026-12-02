@@ -17,6 +17,9 @@
  */
 package org.opengis.metadata.acquisition;
 
+import javax.measure.quantity.Dimensionless;
+import javax.measure.quantity.Length;
+import javax.measure.quantity.Temperature;
 import org.opengis.annotation.UML;
 import org.opengis.util.InternationalString;
 
@@ -28,7 +31,7 @@ import static org.opengis.annotation.Specification.*;
  * Information about the environmental conditions during the acquisition.
  *
  * @author  Cédric Briançon (Geomatys)
- * @version 3.0
+ * @version 4.0
  * @since GeoAPI 2.3
  */
 @UML(identifier="MI_EnvironmentalRecord", specification=ISO_19115_2)
@@ -36,44 +39,26 @@ public interface EnvironmentalRecord {
     /**
      * Average air temperature along the flight pass during the photo flight.
      *
-     * <div class="warning"><b>Upcoming API change — units of measurement</b><br>
-     * The return type of this method may change in GeoAPI 4.0. It may be replaced by the
-     * {@link javax.measure.quantity.Temperature} type in order to provide unit of measurement
-     * together with the value.
-     * </div>
-     *
      * @return average air temperature along the flight pass during the photo flight.
      */
     @UML(identifier="averageAirTemperature", obligation=MANDATORY, specification=ISO_19115_2)
-    Double getAverageAirTemperature();
+    Temperature getAverageAirTemperature();
 
     /**
      * Maximum relative humidity along the flight pass during the photo flight.
      *
-     * <div class="warning"><b>Upcoming API change — units of measurement</b><br>
-     * The return type of this method may change in GeoAPI 4.0. It may be replaced by the
-     * {@link javax.measure.quantity.Dimensionless} type in order to provide unit of measurement
-     * together with the value.
-     * </div>
-     *
      * @return maximum relative humidity along the flight pass during the photo flight.
      */
     @UML(identifier="maxRelativeHumidity", obligation=MANDATORY, specification=ISO_19115_2)
-    Double getMaxRelativeHumidity();
+    Dimensionless getMaxRelativeHumidity();
 
     /**
      * Maximum altitude during the photo flight.
      *
-     * <div class="warning"><b>Upcoming API change — units of measurement</b><br>
-     * The return type of this method may change in GeoAPI 4.0. It may be replaced by the
-     * {@link javax.measure.quantity.Length} type in order to provide unit of measurement
-     * together with the value.
-     * </div>
-     *
      * @return maximum altitude during the photo flight.
      */
     @UML(identifier="maxAltitude", obligation=MANDATORY, specification=ISO_19115_2)
-    Double getMaxAltitude();
+    Length getMaxAltitude();
 
     /**
      * Meteorological conditions in the photo flight area, in particular clouds, snow and wind.

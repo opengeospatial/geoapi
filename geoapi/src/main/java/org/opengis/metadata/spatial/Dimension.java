@@ -17,6 +17,7 @@
  */
 package org.opengis.metadata.spatial;
 
+import javax.measure.Quantity;
 import org.opengis.annotation.UML;
 import org.opengis.annotation.Classifier;
 import org.opengis.annotation.Stereotype;
@@ -32,7 +33,7 @@ import static org.opengis.annotation.Specification.*;
  * @author  Martin Desruisseaux (IRD)
  * @author  Cory Horner (Refractions Research)
  * @author  Rémi Maréchal (Geomatys)
- * @version 3.1
+ * @version 4.0
  * @since GeoAPI 2.0
  */
 @Classifier(Stereotype.DATATYPE)
@@ -57,17 +58,11 @@ public interface Dimension {
     /**
      * Degree of detail in the grid dataset.
      *
-     * <div class="warning"><b>Upcoming API change — units of measurement</b><br>
-     * The return type of this method may change in GeoAPI 4.0. It may be replaced by the
-     * {@link javax.measure.Quantity} type in order to provide unit of measurement
-     * together with the value.
-     * </div>
-     *
      * @return degree of detail in the grid dataset, or {@code null}.
      * @unitof Measure
      */
     @UML(identifier="resolution", obligation=OPTIONAL, specification=ISO_19115)
-    default Double getResolution() {
+    default Quantity<?> getResolution() {
         return null;
     }
 

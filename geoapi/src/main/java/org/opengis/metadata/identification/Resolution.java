@@ -17,6 +17,8 @@
  */
 package org.opengis.metadata.identification;
 
+import javax.measure.quantity.Angle;
+import javax.measure.quantity.Length;
 import org.opengis.annotation.UML;
 import org.opengis.annotation.Classifier;
 import org.opengis.annotation.Stereotype;
@@ -34,7 +36,7 @@ import static org.opengis.annotation.Specification.*;
  *
  * @author  Martin Desruisseaux (IRD)
  * @author  Cory Horner (Refractions Research)
- * @version 3.1
+ * @version 4.0
  * @since GeoAPI 2.0
  *
  * @see Identification#getSpatialResolutions()
@@ -57,30 +59,18 @@ public interface Resolution {
     /**
      * Horizontal ground sample distance.
      *
-     * <div class="warning"><b>Upcoming API change — units of measurement</b><br>
-     * The return type of this method may change in GeoAPI 4.0. It may be replaced by the
-     * {@link javax.measure.quantity.Length} type in order to provide unit of measurement
-     * together with the value.
-     * </div>
-     *
      * @return the ground sample distance, or {@code null}.
      * @unitof Distance
      *
      * @condition {@code equivalentScale}, {@code vertical}, {@code angularDistance} and {@code levelOfDetail} not provided.
      */
     @UML(identifier="distance", obligation=CONDITIONAL, specification=ISO_19115)
-    default Double getDistance() {
+    default Length getDistance() {
         return null;
     }
 
     /**
      * Vertical sampling distance.
-     *
-     * <div class="warning"><b>Upcoming API change — units of measurement</b><br>
-     * The return type of this method may change in GeoAPI 4.0. It may be replaced by the
-     * {@link javax.measure.quantity.Length} type in order to provide unit of measurement
-     * together with the value.
-     * </div>
      *
      * @return the vertical sampling distance, or {@code null}.
      * @unitof Distance
@@ -90,18 +80,12 @@ public interface Resolution {
      * @since GeoAPI 3.1
      */
     @UML(identifier="vertical", obligation=CONDITIONAL, specification=ISO_19115)
-    default Double getVertical() {
+    default Length getVertical() {
         return null;
     }
 
     /**
      * Angular sampling measure.
-     *
-     * <div class="warning"><b>Upcoming API change — units of measurement</b><br>
-     * The return type of this method may change in GeoAPI 4.0. It may be replaced by the
-     * {@link javax.measure.quantity.Angle} type in order to provide unit of measurement
-     * together with the value.
-     * </div>
      *
      * @return the angular sampling measure, or {@code null}.
      * @unitof Angle
@@ -111,7 +95,7 @@ public interface Resolution {
      * @since GeoAPI 3.1
      */
     @UML(identifier="angularDistance", obligation=CONDITIONAL, specification=ISO_19115)
-    default Double getAngularDistance() {
+    default Angle getAngularDistance() {
         return null;
     }
 

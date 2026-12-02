@@ -17,6 +17,7 @@
  */
 package org.opengis.metadata.lineage;
 
+import javax.measure.quantity.Length;
 import org.opengis.annotation.UML;
 import org.opengis.annotation.Classifier;
 import org.opengis.annotation.Stereotype;
@@ -31,7 +32,7 @@ import static org.opengis.annotation.Specification.*;
  * {@linkplain #getGroundResolution() ground resolution} properties shall be provided.
  *
  * @author  Cédric Briançon (Geomatys)
- * @version 3.1
+ * @version 4.0
  * @since GeoAPI 2.3
  */
 @Classifier(Stereotype.UNION)
@@ -41,17 +42,11 @@ public interface NominalResolution {
      * Distance between consistent parts of (centre, left side, right side) adjacent pixels
      * in the scan plane.
      *
-     * <div class="warning"><b>Upcoming API change — units of measurement</b><br>
-     * The return type of this method may change in GeoAPI 4.0. It may be replaced by the
-     * {@link javax.measure.quantity.Length} type in order to provide unit of measurement
-     * together with the value.
-     * </div>
-     *
      * @return distance between consistent parts of adjacent pixels in the scan plane.
      * @unitof Distance
      */
     @UML(identifier="scanningResolution", obligation=CONDITIONAL, specification=ISO_19115_2)
-    default Double getScanningResolution() {
+    default Length getScanningResolution() {
         return null;
     }
 
@@ -59,17 +54,11 @@ public interface NominalResolution {
      * Distance between consistent parts of (centre, left side, right side) adjacent pixels
      * in the object space.
      *
-     * <div class="warning"><b>Upcoming API change — units of measurement</b><br>
-     * The return type of this method may change in GeoAPI 4.0. It may be replaced by the
-     * {@link javax.measure.quantity.Length} type in order to provide unit of measurement
-     * together with the value.
-     * </div>
-     *
      * @return distance between consistent parts of adjacent pixels in the object space.
      * @unitof Distance
      */
     @UML(identifier="groundResolution", obligation=CONDITIONAL, specification=ISO_19115_2)
-    default Double getGroundResolution() {
+    default Length getGroundResolution() {
         return null;
     }
 }

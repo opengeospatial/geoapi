@@ -17,6 +17,8 @@
  */
 package org.opengis.metadata.content;
 
+import javax.measure.quantity.Angle;
+import javax.measure.quantity.Dimensionless;
 import org.opengis.metadata.Identifier;
 import org.opengis.annotation.UML;
 
@@ -30,7 +32,7 @@ import static org.opengis.annotation.Specification.*;
  * @author  Martin Desruisseaux (IRD)
  * @author  Cory Horner (Refractions Research)
  * @author  Rémi Maréchal (Geomatys)
- * @version 3.1
+ * @version 4.0
  * @since GeoAPI 2.0
  */
 @UML(identifier="MD_ImageDescription", specification=ISO_19115)
@@ -43,18 +45,18 @@ public interface ImageDescription extends CoverageDescription {
      * @return a value between -90° and +90°, or {@code null} if unspecified.
      */
     @UML(identifier="illuminationElevationAngle", obligation=OPTIONAL, specification=ISO_19115)
-    default Double getIlluminationElevationAngle() {
+    default Angle getIlluminationElevationAngle() {
         return null;
     }
 
     /**
-     * Illumination azimuth measured in degrees clockwise from true north at the time the
-     * image is taken. For images from a scanning device, refer to the centre pixel of the image.
+     * Illumination azimuth measured in degrees clockwise from true north at the time the image is taken.
+     * For images from a scanning device, refer to the centre pixel of the image.
      *
      * @return a value between 0° and 360°, or {@code null} if unspecified.
      */
     @UML(identifier="illuminationAzimuthAngle", obligation=OPTIONAL, specification=ISO_19115)
-    default Double getIlluminationAzimuthAngle() {
+    default Angle getIlluminationAzimuthAngle() {
         return null;
     }
 
@@ -84,7 +86,7 @@ public interface ImageDescription extends CoverageDescription {
      * @return a value between 0 and 100, or {@code null} if unspecified.
      */
     @UML(identifier="cloudCoverPercentage", obligation=OPTIONAL, specification=ISO_19115)
-    default Double getCloudCoverPercentage() {
+    default Dimensionless getCloudCoverPercentage() {
         return null;
     }
 
