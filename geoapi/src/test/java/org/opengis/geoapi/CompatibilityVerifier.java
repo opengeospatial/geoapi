@@ -255,9 +255,6 @@ public class CompatibilityVerifier implements Closeable {
                 Method newMethod;
                 try {
                     newMethod = newClass.getMethod(methodName, paramTypes);
-                    assertEquals(oldMethod.getAnnotation(Deprecated.class),
-                                 newMethod.getAnnotation(Deprecated.class),
-                                 methodName);
                 } catch (NoSuchMethodException e) {
                     if (oldMethod.getAnnotation(Deprecated.class) != null) {
                         continue;

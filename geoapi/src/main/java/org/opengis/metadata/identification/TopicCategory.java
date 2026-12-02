@@ -36,9 +36,7 @@ import static org.opengis.annotation.Specification.*;
  *
  * <div class="warning"><b>Upcoming API change — enumeration</b><br>
  * According ISO 19115, {@code TopicCategory} shall be an enumeration, not a code list.
- * This class may be changed to a Java {@code enum} in GeoAPI 4.0.
- * See <a href="http://jira.codehaus.org/browse/GEO-199">GEO-199</a> for more information.
- * </div>
+ * This class may be changed to a Java {@code enum} in GeoAPI 4.0.</div>
  *
  * @author  Martin Desruisseaux (IRD)
  * @author  Rémi Maréchal (Geomatys)
