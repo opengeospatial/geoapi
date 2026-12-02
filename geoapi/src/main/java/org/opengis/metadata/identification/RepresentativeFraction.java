@@ -70,12 +70,11 @@ public interface RepresentativeFraction {
 
     /**
      * Compares this representative fraction with the specified object for equality.
-     * Implementations should match the following:
+     * Implementations should be equivalent to the following:
      *
      * {@snippet lang="java" :
      * public boolean equals(Object object) {
-     *     if (object instanceof RepresentativeFraction) {
-     *         final RepresentativeFraction that = (RepresentativeFraction) object;
+     *     if (object instanceof RepresentativeFraction that) {
      *         return getDenominator() == that.getDenominator();
      *     }
      *     return false;
@@ -90,7 +89,7 @@ public interface RepresentativeFraction {
 
     /**
      * Returns a hash value for this representative fraction.
-     * Implementations should match the following:
+     * Implementations should be equivalent to the following:
      *
      * {@snippet lang="java" :
      * public int hashCode() {

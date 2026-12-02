@@ -32,7 +32,7 @@ import static org.junit.jupiter.api.Assertions.*;
  */
 final class IncompatibleChange {
     /**
-     * The fully qualified class name and method where the incompatible changes happen.
+     * The fully qualified class name and method where the incompatible changes happens.
      */
     final String method;
 
@@ -61,15 +61,19 @@ final class IncompatibleChange {
 
     /**
      * Returns the accepted incompatible changes between GeoAPI 3.0.2 and GeoAPI 3.1.
+     *
+     * @return  known incompatible changes between GeoAPI 3.0.2 and GeoAPI 3.1.
      */
     static Set<IncompatibleChange> for31() {
-        return fill("org.opengis.metadata.content.Band.getUnits",
-                    "javax.measure.Unit<javax.measure.quantity.Length>",
-                    "javax.measure.Unit<?>");
+        return fill("org.opengis.metadata.content.Band.getUnits",           // Method
+                    "javax.measure.Unit<javax.measure.quantity.Length>",    // Old return type.
+                    "javax.measure.Unit<?>");                               // New return type.
     }
 
     /**
      * Returns the accepted incompatible changes between GeoAPI 3.1 and GeoAPI 4.0.
+     *
+     * @return  known incompatible changes between GeoAPI 3.1 and GeoAPI 4.0.
      */
     static Set<IncompatibleChange> for40() {
         return fill();
@@ -82,9 +86,9 @@ final class IncompatibleChange {
      * @return set of incompatible changes.
      */
     private static Set<IncompatibleChange> fill(final String... types) {
-        final Set<IncompatibleChange> changes = new HashSet<>();
+        final var changes = new HashSet<IncompatibleChange>();
         for (int i=0; i<types.length;) {
-            final IncompatibleChange c = new IncompatibleChange(types[i++], types[i++], types[i++]);
+            final var c = new IncompatibleChange(types[i++], types[i++], types[i++]);
             assertTrue(changes.add(c), c.method);
         }
         return changes;
@@ -107,7 +111,7 @@ final class IncompatibleChange {
     @Override
     public boolean equals(final Object obj) {
         if (obj instanceof IncompatibleChange) {
-            final IncompatibleChange other = (IncompatibleChange) obj;
+            final var other = (IncompatibleChange) obj;
             return method.equals(other.method) && oldType.equals(other.oldType) && newType.equals(other.newType);
         }
         return false;

@@ -17,6 +17,7 @@
  */
 package org.opengis.geoapi;
 
+import java.util.Map;
 import java.util.Set;
 import java.util.List;
 import java.util.ArrayList;
@@ -34,7 +35,7 @@ import static org.junit.jupiter.api.Assumptions.assumeFalse;
 
 /**
  * Verifies the compatibility of a GeoAPI JAR file compared to its previous version.
- * This test class provides a {@link #listChanges()} method which lists new methods
+ * This test class provides a {@link #main(String[])} method which lists new methods
  * and methods having an incompatible change. This is used for generating the list
  * of incompatible changes to be expected in the next major GeoAPI release.
  *
@@ -54,11 +55,21 @@ public class CompatibilityVerifier implements Closeable {
     private final Release newAPI;
 
     /**
-     * Classes which were intentionally deleted. Such classes should be very rare (we usually try to deprecate
-     * classes instead), but may happen when it was not possible to retrofit the deprecated class as a subtype
-     * of the non-deprecated class.
+     * Classes to ignore. Such classes should be very rare (we usually try to deprecate classes instead),
+     * but may happen when verification is too convolved, or when the class has been renamed and we could
+     * not retrofit the deprecated class as a subtype of the non-deprecated class.
      */
     private final Set<String> deletedClasses;
+
+    /**
+     * Methods to ignore, typically because the method signature changed.
+     */
+    private final Set<String> ignoredMethods;
+
+    /**
+     * Methods which have been renamed.
+     */
+    private final Map<String, String> renamedMethods;
 
     /**
      * Incompatible changes which are accepted for this release.
@@ -70,6 +81,7 @@ public class CompatibilityVerifier implements Closeable {
     /**
      * Lists the new methods and the methods having an incompatible change.
      *
+     * @param  args  ignored.
      * @throws IOException if an error occurred while reading a JAR file.
      * @throws ClassNotFoundException if a class that existed in the previous GeoAPI release
      *         has not been found in the new release.
@@ -77,8 +89,8 @@ public class CompatibilityVerifier implements Closeable {
      *         has not been found in the new release.
      */
     @SuppressWarnings("UseOfSystemOutOrSystemErr")
-    public static void listChanges() throws IOException, ClassNotFoundException, NoSuchMethodException {
-        try (final CompatibilityVerifier c = new CompatibilityVerifier("3.1-SNAPSHOT", "4.0-SNAPSHOT")) {
+    public static void main(String[] args) throws IOException, ClassNotFoundException, NoSuchMethodException {
+        try (final CompatibilityVerifier c = new CompatibilityVerifier("3.0.2", "3.1-SNAPSHOT")) {
             for (final IncompatibleChange change : c.acceptedIncompatibleChanges) {
                 System.out.println(change.method + "=I");
             }
@@ -105,9 +117,26 @@ public class CompatibilityVerifier implements Closeable {
         newAPI = new Release(mavenRepository, newVersion, parent);
         if (newVersion.startsWith("3.1")) {
             deletedClasses = Set.of();
+            renamedMethods = Map.of();
+            ignoredMethods = Set.of();
             acceptedIncompatibleChanges = IncompatibleChange.for31();
         } else if (newVersion.startsWith("4.0")) {
-            deletedClasses = Set.of("org.opengis.metadata.Obligation");
+            deletedClasses = Set.of("org.opengis.metadata.Obligation",
+                                    "org.opengis.metadata.content.PolarizationOrientation",    // Renamed.
+                                    "org.opengis.referencing.operation.Projection",
+                                    "org.opengis.referencing.ReferenceIdentifier",
+                                    "org.opengis.temporal.PeriodDuration",
+                                    "org.opengis.feature.type.AttributeType",
+                                    "org.opengis.feature.type.FeatureType",
+                                    "org.opengis.geoapi.internal.Legacy");
+
+            ignoredMethods = Set.of("createProjectedCRS");
+
+            renamedMethods = Map.of("getCenterPoint",             "getCentrePoint",
+                                    "getCoordinate",              "getCoordinates",
+                                    "getObjectiveOccurences",     "getObjectiveOccurrences",
+                                    "getDetectedPolarization",    "getDetectedPolarisation",
+                                    "getTransmittedPolarization", "getTransmittedPolarisation");
             acceptedIncompatibleChanges = IncompatibleChange.for40();
         } else {
             throw new IllegalStateException("Unsupported version: " + newVersion);
@@ -117,7 +146,7 @@ public class CompatibilityVerifier implements Closeable {
     /**
      * Returns the list of new methods found in the new GeoAPI version. This method is not used by
      * {@link CompatibilityTest#verifyCompatibility()} since adding new methods are compatible changes.
-     * This method is used only by {@link #listChanges()} as part of the release notes.
+     * This method is used only by {@link #main(String[])} as part of the release notes.
      *
      * @return list of new methods, or {@code null} if none.
      * @throws IOException if an error occurred while reading a JAR file.
@@ -127,7 +156,7 @@ public class CompatibilityVerifier implements Closeable {
      *         has not been found in the new release.
      */
     private List<String> listNewMethods() throws IOException, ClassNotFoundException, NoSuchMethodException {
-        final List<String> newMethods = new ArrayList<>();
+        final var newMethods = new ArrayList<String>();
         for (final String className : newAPI.listClasses()) {
             if (className.indexOf('$') >= 0) {
                 continue;                                                           // Skip inner classes.
@@ -182,14 +211,18 @@ public class CompatibilityVerifier implements Closeable {
      *         has not been found in the new release.
      */
     final List<IncompatibleChange> createIncompatibleChangesList() throws IOException, ClassNotFoundException, NoSuchMethodException {
-        final List<IncompatibleChange> incompatibleChanges = new ArrayList<>();
+        final var incompatibleChanges = new ArrayList<IncompatibleChange>();
         for (final String className : oldAPI.listClasses()) {
             final Class<?> oldClass = oldAPI.loadClass(className);
             if (!Modifier.isPublic(oldClass.getModifiers())) {
-                continue;                                                         // Skip non-public classes.
+                continue;       // Skip non-public classes.
             }
             if (deletedClasses.contains(className)) {
-                continue;                                              // Skip intentionally deleted classes.
+                assertNull(oldClass.getAnnotation(Deprecated.class), className);
+                continue;       // Skip classes ignored without deprecation.
+            }
+            if (oldClass.getAnnotation(Deprecated.class) != null) {
+                continue;       // Skip deprecated classes.
             }
             final Class<?> newClass = newAPI.loadClass(className);
             assumeFalse(oldClass.equals(newClass),
@@ -208,9 +241,40 @@ public class CompatibilityVerifier implements Closeable {
                 if (!Modifier.isPublic(oldMethod.getModifiers())) {
                     continue;                                                     // Skip non-public methods.
                 }
-                final String methodName = oldMethod.getName();
-                final Class<?>[] paramTypes = newAPI.getParameterTypes(oldAPI, oldMethod);
-                final Method newMethod = newClass.getMethod(methodName, paramTypes);
+                String methodName = oldMethod.getName();
+                final Class<?>[] paramTypes;
+                try {
+                    paramTypes = newAPI.getParameterTypes(oldAPI, oldMethod);
+                } catch (ClassNotFoundException e) {
+                    if (oldMethod.getAnnotation(Deprecated.class) != null) {
+                        continue;
+                    } else {
+                        throw e;
+                    }
+                }
+                Method newMethod;
+                try {
+                    newMethod = newClass.getMethod(methodName, paramTypes);
+                    assertEquals(oldMethod.getAnnotation(Deprecated.class),
+                                 newMethod.getAnnotation(Deprecated.class),
+                                 methodName);
+                } catch (NoSuchMethodException e) {
+                    if (oldMethod.getAnnotation(Deprecated.class) != null) {
+                        continue;
+                    }
+                    if (ignoredMethods.contains(methodName)) {
+                        continue;
+                    }
+                    methodName = renamedMethods.get(methodName);
+                    if (methodName != null) try {
+                        newMethod = newClass.getMethod(methodName, paramTypes);
+                    } catch (NoSuchMethodException ne) {
+                        ne.addSuppressed(e);
+                        throw ne;
+                    } else {
+                        throw e;
+                    }
+                }
                 assertArrayEquals(paramTypes, newMethod.getParameterTypes(), methodName);   // Paranoiac check (should never fail).
                 /*
                  * Compare generic arguments (if any). We require an exact match,
@@ -239,7 +303,7 @@ public class CompatibilityVerifier implements Closeable {
                     final String oldType = Release.normalize(oldMethod.getGenericReturnType().getTypeName());
                     final String newType = Release.normalize(newMethod.getGenericReturnType().getTypeName());
                     if (!newType.equals(oldType)) {
-                        final IncompatibleChange change = new IncompatibleChange(className + '.' + methodName, oldType, newType);
+                        final var change = new IncompatibleChange(className + '.' + methodName, oldType, newType);
                         if (!acceptedIncompatibleChanges.remove(change)) {
                             incompatibleChanges.add(change);
                         }
