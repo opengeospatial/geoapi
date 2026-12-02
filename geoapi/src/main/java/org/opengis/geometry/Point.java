@@ -15,28 +15,21 @@
  *    See the License for the specific language governing permissions and
  *    limitations under the License.
  */
-package org.opengis.geometry.coordinate;
+package org.opengis.geometry;
 
-import java.util.List;
 import org.opengis.annotation.UML;
-
-import static org.opengis.annotation.Obligation.*;
 import static org.opengis.annotation.Specification.*;
 
 
 /**
- * A polyhedral surface that is composed only of {@linkplain Triangle triangles}.
- * There is no restriction on how the triangulation is derived.
+ * A 0-dimensional geometric primitive representing a single location in coordinate space.
  *
- * @version <A HREF="http://www.opengeospatial.org/standards/as">ISO 19107</A>
- * @author Martin Desruisseaux (IRD)
- * @since GeoAPI 2.0
+ * <p>This is currently a place-holder for future development.</p>
+ *
+ * @author  Martin Desruisseaux (IRD, Geomatys)
+ * @version 3.1
+ * @since GeoAPI 3.1
  */
-@UML(identifier="GM_TriangulatedSurface", specification=ISO_19107)
-public interface TriangulatedSurface extends PolyhedralSurface {
-    /**
-     * Associates this surface with its individual triangles.
-     */
-    @UML(identifier="patch", obligation=MANDATORY, specification=ISO_19107)
-    List<Triangle> getPatches();
+@UML(identifier="Point", specification=ISO_19107)
+public interface Point extends Geometry {
 }

@@ -61,14 +61,14 @@ module org.opengis.geoapi {
     exports org.opengis.referencing.cs;
     exports org.opengis.referencing.crs;
     exports org.opengis.referencing.operation;
+    exports org.opengis.referencing.gazetteer;
     exports org.opengis.coordinate;
+    exports org.opengis.temporal;
     exports org.opengis.geometry;
     exports org.opengis.geometry.coordinate;
+    exports org.opengis.geometry.primitive;
     exports org.opengis.feature;
     exports org.opengis.feature.type;
     exports org.opengis.filter;
     exports org.opengis.filter.capability;
-
-    exports org.opengis.temporal;
-    exports org.opengis.geometry.primitive;
 }

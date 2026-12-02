@@ -19,7 +19,6 @@ mkdir --parents target/src/org.opengis.geoapi.example
 mkdir --parents target/src/org.opengis.geoapi.conformance
 
 cp --link --recursive geoapi/src/main/java/*               target/src/org.opengis.geoapi/
-cp --link --recursive geoapi/src/pending/java/*            target/src/org.opengis.geoapi/
 cp --link --recursive geoapi-examples/src/main/java/org    target/src/org.opengis.geoapi.example/
 cp --link --recursive geoapi/src/shared/java/org           target/src/org.opengis.geoapi.conformance/
 cp --link --recursive geoapi-conformance/src/main/java/org target/src/org.opengis.geoapi.conformance/

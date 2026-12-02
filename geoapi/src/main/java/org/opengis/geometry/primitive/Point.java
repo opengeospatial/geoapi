@@ -1,6 +1,6 @@
 /*
  *    GeoAPI - Java interfaces for OGC/ISO standards
- *    Copyright © 2009-2024 Open Geospatial Consortium, Inc.
+ *    Copyright © 2003-2024 Open Geospatial Consortium, Inc.
  *    http://www.geoapi.org
  *
  *    Licensed under the Apache License, Version 2.0 (the "License");
@@ -15,21 +15,14 @@
  *    See the License for the specific language governing permissions and
  *    limitations under the License.
  */
-package org.opengis.observation.sampling;
+package org.opengis.geometry.primitive;
 
-import org.opengis.annotation.UML;
-
-import static org.opengis.annotation.Specification.*;
 
 /**
- * Generic interface for SamplingCurve, SamplingSurface and SamplingSolid
+ * Temporary placeholder for an interface defined in the <code>geoapi-pending</code> module.
  *
- * @version <A HREF="http://www.opengeospatial.org/standards/om">Implementation specification 1.0</A>
- * @author Open Geospatial Consortium
- * @author Guilhem Legal (Geomatys)
- * @since GeoAPI 2.3
+ * @deprecated Moved to {@code org.opengis.geometry} is anticipation to upgrade to ISO 19107:2019.
  */
-@UML(identifier="SpatiallyExtensiveSamplingFeature", specification=OGC_07022)
-public interface SpatiallyExtensiveSamplingFeature extends SamplingFeature {
-
+@Deprecated
+public interface Point extends org.opengis.geometry.Point {
 }

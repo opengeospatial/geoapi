@@ -59,7 +59,7 @@ import static org.opengis.annotation.Specification.*;
  * @since GeoAPI 1.0
  */
 @Classifier(Stereotype.DATATYPE)
-@UML(identifier="GM_Envelope", specification=ISO_19107)
+@UML(identifier="GM_Envelope", specification=ISO_19107, version=2003)
 public interface Envelope {
     /**
      * Returns the envelope coordinate reference system, or {@code null} if unknown.
@@ -114,7 +114,7 @@ public interface Envelope {
      *
      * @return the lower corner, typically (but not necessarily) containing minimal coordinate values.
      */
-    @UML(identifier="lowerCorner", obligation=MANDATORY, specification=ISO_19107)
+    @UML(identifier="lowerCorner", obligation=MANDATORY, specification=ISO_19107, version=2003)
     DirectPosition getLowerCorner();
 
     /**
@@ -138,7 +138,7 @@ public interface Envelope {
      *
      * @return the upper corner, typically (but not necessarily) containing maximal coordinate values.
      */
-    @UML(identifier="upperCorner", obligation=MANDATORY, specification=ISO_19107)
+    @UML(identifier="upperCorner", obligation=MANDATORY, specification=ISO_19107, version=2003)
     DirectPosition getUpperCorner();
 
     /**

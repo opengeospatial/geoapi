@@ -20,7 +20,7 @@ package org.opengis.metadata.spatial;
 import java.util.List;
 import java.util.Collection;
 import org.opengis.util.InternationalString;
-import org.opengis.geometry.primitive.Point;
+import org.opengis.geometry.Point;
 import org.opengis.annotation.UML;
 
 import static org.opengis.annotation.Obligation.*;
