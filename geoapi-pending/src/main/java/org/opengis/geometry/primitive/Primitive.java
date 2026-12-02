@@ -18,7 +18,7 @@
 package org.opengis.geometry.primitive;
 
 import java.util.Set;
-import org.opengis.geometry.Geometry;
+import org.opengis.geometry.pending.Geometry;
 import org.opengis.geometry.complex.Complex;
 import org.opengis.geometry.complex.Composite;
 import org.opengis.annotation.UML;

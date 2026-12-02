@@ -19,7 +19,7 @@ package org.opengis.coverage;
 
 import java.util.Set;
 import java.util.Collection;
-import org.opengis.geometry.Geometry;
+import org.opengis.geometry.pending.Geometry;
 import org.opengis.geometry.DirectPosition;
 import org.opengis.temporal.Period;
 import org.opengis.util.Record;

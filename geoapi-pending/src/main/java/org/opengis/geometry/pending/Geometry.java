@@ -15,11 +15,13 @@
  *    See the License for the specific language governing permissions and
  *    limitations under the License.
  */
-package org.opengis.geometry;
+package org.opengis.geometry.pending;
 
 import java.util.Set;
 import org.opengis.referencing.crs.CoordinateReferenceSystem;
 import org.opengis.referencing.operation.TransformException;
+import org.opengis.geometry.DirectPosition;
+import org.opengis.geometry.Envelope;
 import org.opengis.geometry.complex.Complex;
 import org.opengis.annotation.UML;
 
@@ -43,7 +45,7 @@ import static org.opengis.annotation.Specification.*;
  * @since GeoAPI 1.0
  */
 @UML(identifier="GM_Object", specification=ISO_19107)
-public interface Geometry extends TransfiniteSet {
+public interface Geometry extends TransfiniteSet, org.opengis.geometry.Geometry {
     /**
      * Returns the coordinate reference system used in {@linkplain DirectPosition direct position}
      * coordinates. If {@code null}, then this {@code Geometry} uses the coordinate reference

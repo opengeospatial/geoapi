@@ -17,7 +17,7 @@
  */
 package org.opengis.geometry.coordinate;
 
-import org.opengis.geometry.Geometry;
+import org.opengis.geometry.pending.Geometry;
 import org.opengis.geometry.DirectPosition;
 import org.opengis.geometry.primitive.CurveSegment;
 import org.opengis.annotation.UML;

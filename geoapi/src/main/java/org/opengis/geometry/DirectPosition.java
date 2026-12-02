@@ -36,9 +36,8 @@ import static org.opengis.annotation.Specification.*;
  * In this case, the coordinate reference system is implicitly assumed to take on the value
  * of the containing object's <abbr>CRS</abbr>.
  *
- * <h2>Optional operation</h2>
- * A direct position can optionally be modifiable. If this {@code DirectPosition} is unmodifiable,
- * then all setter methods will throw {@link UnsupportedOperationException}.
+ * <p>A direct position can optionally be modifiable. If this {@code DirectPosition} is unmodifiable,
+ * then all setter methods will throw {@link UnsupportedOperationException}.</p>
  *
  * @departure easeOfUse
  *   The ISO specification defines this interface in the {@code coordinate} sub-package.
@@ -50,7 +49,7 @@ import static org.opengis.annotation.Specification.*;
  * @since GeoAPI 1.0
  */
 @Classifier(Stereotype.DATATYPE)
-@UML(identifier="DirectPosition", specification=ISO_19107)
+@UML(identifier="DirectPosition", specification=ISO_19107, version=2003)
 public interface DirectPosition {
     /**
      * The coordinate reference system (CRS) in which the coordinate tuple is given.
@@ -65,7 +64,7 @@ public interface DirectPosition {
      *
      * @return the coordinate reference system (CRS), or {@code null}.
      */
-    @UML(identifier="coordinateReferenceSystem", obligation=MANDATORY, specification=ISO_19107)
+    @UML(identifier="coordinateReferenceSystem", obligation=MANDATORY, specification=ISO_19107, version=2003)
     default CoordinateReferenceSystem getCoordinateReferenceSystem() {
         return null;
     }
@@ -76,7 +75,7 @@ public interface DirectPosition {
      *
      * @return the dimensionality of this position.
      */
-    @UML(identifier="dimension", obligation=MANDATORY, specification=ISO_19107)
+    @UML(identifier="dimension", obligation=MANDATORY, specification=ISO_19107, version=2003)
     int getDimension();
 
     /**
@@ -94,7 +93,7 @@ public interface DirectPosition {
      *
      * @since GeoAPI 3.1
      */
-    @UML(identifier="coordinate", obligation=MANDATORY, specification=ISO_19107)
+    @UML(identifier="coordinate", obligation=MANDATORY, specification=ISO_19107, version=2003)
     default double[] getCoordinates() {
         final double[] coordinates = new double[getDimension()];
         for (int i=0; i<coordinates.length; i++) {

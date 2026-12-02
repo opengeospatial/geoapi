@@ -17,9 +17,19 @@
  */
 package org.opengis.geometry;
 
+import org.opengis.annotation.UML;
+import static org.opengis.annotation.Specification.*;
+
 
 /**
- * Temporary placeholder for an interface defined in the <code>geoapi-pending</code> module.
+ * A 0-dimensional geometric primitive representing a single location in coordinate space.
+ *
+ * <p>This is currently a place-holder for future development.</p>
+ *
+ * @author  Martin Desruisseaux (IRD, Geomatys)
+ * @version 3.1
+ * @since GeoAPI 3.1
  */
-public interface Geometry {
+@UML(identifier="Point", specification=ISO_19107)
+public interface Point extends Geometry {
 }

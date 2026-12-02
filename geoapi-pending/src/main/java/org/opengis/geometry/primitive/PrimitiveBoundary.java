@@ -17,7 +17,7 @@
  */
 package org.opengis.geometry.primitive;
 
-import org.opengis.geometry.Boundary;
+import org.opengis.geometry.pending.Boundary;
 import org.opengis.annotation.UML;
 
 import static org.opengis.annotation.Specification.*;

@@ -17,7 +17,7 @@
  */
 package org.opengis.observation.sampling;
 
-import org.opengis.geometry.Geometry;
+import org.opengis.geometry.pending.Geometry;
 import org.opengis.metadata.extent.GeographicDescription;
 import org.opengis.annotation.UML;
 

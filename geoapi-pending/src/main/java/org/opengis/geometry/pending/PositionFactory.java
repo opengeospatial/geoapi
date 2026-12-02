@@ -15,11 +15,12 @@
  *    See the License for the specific language governing permissions and
  *    limitations under the License.
  */
-package org.opengis.geometry;
+package org.opengis.geometry.pending;
 
 import java.util.List;
 import org.opengis.coordinate.MismatchedDimensionException;
 import org.opengis.referencing.crs.CoordinateReferenceSystem;
+import org.opengis.geometry.DirectPosition;
 import org.opengis.geometry.coordinate.PointArray;
 
 

@@ -19,7 +19,7 @@ package org.opengis.coverage.grid;
 
 import java.util.Set;
 import org.opengis.coverage.DomainObject;
-import org.opengis.geometry.Geometry;
+import org.opengis.geometry.pending.Geometry;
 import org.opengis.geometry.primitive.Point;
 import org.opengis.referencing.crs.CoordinateReferenceSystem;
 import org.opengis.annotation.UML;

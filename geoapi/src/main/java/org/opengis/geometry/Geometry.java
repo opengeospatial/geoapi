@@ -17,30 +17,32 @@
  */
 package org.opengis.geometry;
 
-import org.opengis.geometry.complex.Complex;
 import org.opengis.annotation.UML;
-
-import static org.opengis.annotation.Obligation.*;
 import static org.opengis.annotation.Specification.*;
 
 
 /**
- * The abstract root data type for all the data types used to represent the boundary of geometric
- * objects. Any subclass of {@link Geometry} will use a subclass of {@code Boundary} to
- * represent its boundary through the operation {@link Geometry#getBoundary}. By the nature of
- * geometry, boundary objects are cycles.
+ * Parent interface of any geometry, a set of direct positions in a coordinate reference system.
+ * A geometry behaves as a possibly infinite set of positions.
  *
- * @version <A HREF="http://www.opengeospatial.org/standards/as">ISO 19107</A>
- * @author Martin Desruisseaux (IRD)
- * @since GeoAPI 1.0
+ * <p>This is currently a place-holder for future development.</p>
+ *
+ * @author  Martin Desruisseaux (IRD, Geomatys)
+ * @version 3.1
+ * @since GeoAPI 3.0
  */
-@UML(identifier="GM_Boundary", specification=ISO_19107)
-public interface Boundary extends Complex {
+@UML(identifier="Geometry", specification=ISO_19107)
+public interface Geometry {
     /**
-     * Always returns {@code true} since boundary objects are cycles.
+     * Returns the minimum bounding box for this geometry.
+     * The representation of an envelope is as two direct positions,
+     * one containing all the minimums, and another all the maximums.
+     * In some cases, this coordinate will be outside the range of validity for the Spatial Reference System.
      *
-     * @return always {@code true}.
+     * @return envelope in geometry coordinate reference system.
+     *
+     * @since GeoAPI 3.1
      */
-    @UML(identifier="isCycle", obligation=MANDATORY, specification=ISO_19107)
-    boolean isCycle();
+    @UML(identifier="envelope", specification=ISO_19107)
+    Envelope getEnvelope();
 }

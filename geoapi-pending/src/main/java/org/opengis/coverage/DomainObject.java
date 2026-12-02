@@ -18,7 +18,7 @@
 package org.opengis.coverage;
 
 import java.util.Set;
-import org.opengis.geometry.Geometry;
+import org.opengis.geometry.pending.Geometry;
 import org.opengis.temporal.TemporalPrimitive;
 import org.opengis.annotation.UML;
 

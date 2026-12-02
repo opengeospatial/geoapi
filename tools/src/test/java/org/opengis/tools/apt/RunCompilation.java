@@ -84,14 +84,12 @@ public final class RunCompilation implements FileFilter {
     }
 
     /**
-     * Recursively collects all Java source files in the {@code geoapi/src/main/java}
-     * and {@code geoapi/src/pending/java} directories.
+     * Recursively collects all Java source files in the {@code geoapi/src/main/java} directory.
      */
     private Collection<File> collectJavaFiles() throws URISyntaxException {
         final File src = getSourceDirectory();
         final Collection<File> files = new ArrayList<>();
         collectJavaFiles(new File(src, "main/java"),    files);
-        collectJavaFiles(new File(src, "pending/java"), files);
         return files;
     }
 

@@ -30,47 +30,11 @@
  * @since GeoAPI 2.2
  */
 module org.opengis.geoapi.pending {
-    /*
-     * Bellow is a copy-and-paste of geoapi module information,
-     * with some additional exports at the bottom.
-     */
-    requires transitive java.measure;
-    requires transitive static java.desktop;
-
-    exports org.opengis.annotation;
-    exports org.opengis.util;
-    exports org.opengis.metadata;
-    exports org.opengis.metadata.acquisition;
-    exports org.opengis.metadata.citation;
-    exports org.opengis.metadata.constraint;
-    exports org.opengis.metadata.content;
-    exports org.opengis.metadata.distribution;
-    exports org.opengis.metadata.extent;
-    exports org.opengis.metadata.identification;
-    exports org.opengis.metadata.lineage;
-    exports org.opengis.metadata.maintenance;
-    exports org.opengis.metadata.quality;
-    exports org.opengis.metadata.spatial;
-    exports org.opengis.parameter;
-    exports org.opengis.referencing;
-    exports org.opengis.referencing.datum;
-    exports org.opengis.referencing.cs;
-    exports org.opengis.referencing.crs;
-    exports org.opengis.referencing.operation;
-    exports org.opengis.coordinate;
-    exports org.opengis.geometry;
-    exports org.opengis.geometry.coordinate;
-    exports org.opengis.feature;
-    exports org.opengis.filter;
-    exports org.opengis.filter.capability;
-
-    exports org.opengis.temporal;
+    requires transitive org.opengis.geoapi;
     exports org.opengis.geometry.primitive;
-
-    // Additional exports
-    exports org.opengis.referencing.gazetteer;
     exports org.opengis.geometry.aggregate;
     exports org.opengis.geometry.complex;
+    exports org.opengis.geometry.coordinate;
     exports org.opengis.coverage;
     exports org.opengis.coverage.grid;
     exports org.opengis.observation;

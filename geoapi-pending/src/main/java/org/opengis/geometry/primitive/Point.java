@@ -38,7 +38,7 @@ import static org.opengis.annotation.Specification.*;
  * @todo Some associations are commented out for now.
  */
 @UML(identifier="GM_Point", specification=ISO_19107)
-public interface Point extends Primitive {
+public interface Point extends Primitive, org.opengis.geometry.Point {
     /**
      * Returns the direct position of this point.
      *

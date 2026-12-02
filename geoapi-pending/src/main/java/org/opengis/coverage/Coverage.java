@@ -24,7 +24,7 @@ import java.awt.image.Raster;
 import java.awt.image.renderable.RenderableImage;
 import org.opengis.metadata.extent.Extent;
 import org.opengis.geometry.Envelope;
-import org.opengis.geometry.Geometry;
+import org.opengis.geometry.pending.Geometry;
 import org.opengis.geometry.DirectPosition;
 import org.opengis.referencing.crs.CoordinateReferenceSystem;
 import org.opengis.temporal.Period;

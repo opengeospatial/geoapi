@@ -20,7 +20,7 @@ package org.opengis.coverage.grid;
 import java.util.Set;
 import org.opengis.coverage.ValueObject;
 import org.opengis.coverage.DomainObject;
-import org.opengis.geometry.Geometry;
+import org.opengis.geometry.pending.Geometry;
 import org.opengis.annotation.UML;
 
 import static org.opengis.annotation.Obligation.*;

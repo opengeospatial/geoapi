@@ -25,7 +25,7 @@ import org.opengis.coverage.grid.GridPoint;
 import org.opengis.coverage.grid.GridPointValuePair;
 import org.opengis.coverage.grid.GridCoordinates;
 import org.opengis.coverage.grid.GridValuesMatrix;
-import org.opengis.geometry.Geometry;
+import org.opengis.geometry.pending.Geometry;
 import org.opengis.geometry.DirectPosition;
 import org.opengis.annotation.UML;
 
