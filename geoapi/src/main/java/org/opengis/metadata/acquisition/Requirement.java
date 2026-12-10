@@ -99,7 +99,7 @@ public interface Requirement {
      * <TABLE WIDTH="80%" ALIGN="center" CELLPADDING="18" BORDER="4" BGCOLOR="#FFE0B0">
      *   <TR><TD>
      *     <P align="justify"><B>Warning:</B> The return type of this method may change
-     *     in GeoAPI 3.1 release. It may be replaced by a type matching more closely
+     *     in GeoAPI 4.0 release. It may be replaced by a type matching more closely
      *     either ISO 19108 (<cite>Temporal Schema</cite>) or ISO 19103.</P>
      *   </TD></TR>
      * </TABLE>

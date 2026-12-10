@@ -39,7 +39,7 @@ public interface NominalResolution {
      * <TABLE WIDTH="80%" ALIGN="center" CELLPADDING="18" BORDER="4" BGCOLOR="#FFE0B0">
      *   <TR><TD>
      *     <P align="justify"><B>Warning:</B> The return type of this method may change in GeoAPI
-     *     3.1. It may be replaced by the {@link javax.measure.quantity.Length} type in order to
+     *     4.0. It may be replaced by the {@link javax.measure.quantity.Length} type in order to
      *     provide unit of measurement together with the value.</P>
      *   </TD></TR>
      * </TABLE>
@@ -57,7 +57,7 @@ public interface NominalResolution {
      * <TABLE WIDTH="80%" ALIGN="center" CELLPADDING="18" BORDER="4" BGCOLOR="#FFE0B0">
      *   <TR><TD>
      *     <P align="justify"><B>Warning:</B> The return type of this method may change in GeoAPI
-     *     3.1. It may be replaced by the {@link javax.measure.quantity.Length} type in order to
+     *     4.0. It may be replaced by the {@link javax.measure.quantity.Length} type in order to
      *     provide unit of measurement together with the value.</P>
      *   </TD></TR>
      * </TABLE>
