@@ -40,6 +40,12 @@ public interface ImageDescription extends CoverageDescription {
      * at intersection of the optical line of sight with the planet's surface.
      * For images from a scanning device, refer to the centre pixel of the image.
      *
+     * <div class="warning"><b>Upcoming API change — units of measurement</b><br>
+     * The return type of this method may change in GeoAPI 4.0. It may be replaced by the
+     * {@link javax.measure.quantity.Angle} type in order to provide unit of measurement
+     * together with the value.
+     * </div>
+     *
      * @return a value between -90° and +90°, or {@code null} if unspecified.
      */
     @UML(identifier="illuminationElevationAngle", obligation=OPTIONAL, specification=ISO_19115)
@@ -48,8 +54,14 @@ public interface ImageDescription extends CoverageDescription {
     }
 
     /**
-     * Illumination azimuth measured in degrees clockwise from true north at the time the
-     * image is taken. For images from a scanning device, refer to the centre pixel of the image.
+     * Illumination azimuth measured in degrees clockwise from true north at the time the image is taken.
+     * For images from a scanning device, refer to the centre pixel of the image.
+     *
+     * <div class="warning"><b>Upcoming API change — units of measurement</b><br>
+     * The return type of this method may change in GeoAPI 4.0. It may be replaced by the
+     * {@link javax.measure.quantity.Angle} type in order to provide unit of measurement
+     * together with the value.
+     * </div>
      *
      * @return a value between 0° and 360°, or {@code null} if unspecified.
      */
@@ -80,6 +92,12 @@ public interface ImageDescription extends CoverageDescription {
 
     /**
      * Area of the dataset obscured by clouds, expressed as a percentage of the spatial extent.
+     *
+     * <div class="warning"><b>Upcoming API change — units of measurement</b><br>
+     * The return type of this method may change in GeoAPI 4.0. It may be replaced by the
+     * {@link javax.measure.quantity.Dimensionless} type in order to provide unit of measurement
+     * together with the value.
+     * </div>
      *
      * @return a value between 0 and 100, or {@code null} if unspecified.
      */

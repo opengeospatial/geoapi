@@ -17,6 +17,8 @@
  */
 package org.opengis.metadata.identification;
 
+import javax.measure.quantity.Angle;
+import javax.measure.quantity.Length;
 import org.opengis.annotation.UML;
 import org.opengis.annotation.Profile;
 import org.opengis.annotation.Classifier;
@@ -80,12 +82,6 @@ public interface Resolution {
     /**
      * Vertical sampling distance.
      *
-     * <div class="warning"><b>Upcoming API change — units of measurement</b><br>
-     * The return type of this method may change in GeoAPI 4.0. It may be replaced by the
-     * {@link javax.measure.quantity.Length} type in order to provide unit of measurement
-     * together with the value.
-     * </div>
-     *
      * @return the vertical sampling distance, or {@code null}.
      * @unitof Distance
      *
@@ -95,18 +91,12 @@ public interface Resolution {
      */
     @Profile(level=CORE)
     @UML(identifier="vertical", obligation=CONDITIONAL, specification=ISO_19115)
-    default Double getVertical() {
+    default Length getVertical() {
         return null;
     }
 
     /**
      * Angular sampling measure.
-     *
-     * <div class="warning"><b>Upcoming API change — units of measurement</b><br>
-     * The return type of this method may change in GeoAPI 4.0. It may be replaced by the
-     * {@link javax.measure.quantity.Angle} type in order to provide unit of measurement
-     * together with the value.
-     * </div>
      *
      * @return the angular sampling measure, or {@code null}.
      * @unitof Angle
@@ -117,7 +107,7 @@ public interface Resolution {
      */
     @Profile(level=CORE)
     @UML(identifier="angularDistance", obligation=CONDITIONAL, specification=ISO_19115)
-    default Double getAngularDistance() {
+    default Angle getAngularDistance() {
         return null;
     }
 
