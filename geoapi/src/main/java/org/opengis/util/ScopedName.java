@@ -76,7 +76,7 @@ public interface ScopedName extends GenericName {
      *       this.{@linkplain #scope scope()}</code></li>
      * </ul>
      * <p>
-     * This method is similar in purpose to <code>{@linkplain javax.naming.Name#get Name.get}(0)</code>
+     * This method is similar in purpose to {@code Name.get(0)}
      * from the <cite>Java Naming and Directory Interface</cite>.
      * <p>
      * <b>Example</b>:
@@ -101,8 +101,8 @@ public interface ScopedName extends GenericName {
      *   {@linkplain #depth depth})</code></li>
      * </ul>
      * <p>
-     * This method is similar in purpose to <code>{@link javax.naming.Name#getSuffix(int)
-     * Name.getSuffix}(1)</code> from the <cite>Java Naming and Directory Interface</cite>.
+     * This method is similar in purpose to {@code Name.getSuffix(1)}
+     * from the <cite>Java Naming and Directory Interface</cite>.
      *
      * @return All elements except the first one in the in the list of
      *         {@linkplain #getParsedNames parsed names}.
@@ -122,8 +122,8 @@ public interface ScopedName extends GenericName {
      *   {@linkplain #depth depth}-1)</code></li>
      * </ul>
      * <p>
-     * This method is similar in purpose to <code>{@link javax.naming.Name#getPrefix(int)
-     * Name.getPrefix}(size-1)</code> from the <cite>Java Naming and Directory Interface</cite>.
+     * This method is similar in purpose to {@code Name.getPrefix(size-1)}
+     * from the <cite>Java Naming and Directory Interface</cite>.
      *
      * @return All elements except the last one in the in the list of
      *         {@linkplain #getParsedNames parsed names}.
@@ -139,8 +139,8 @@ public interface ScopedName extends GenericName {
     /**
      * Returns the last element in the sequence of {@linkplain #getParsedNames parsed names}.
      * <p>
-     * This method is similar in purpose to <code>{@linkplain javax.naming.Name#get(int)
-     * Name.get}(size-1)</code> from the <cite>Java Naming and Directory Interface</cite>.
+     * This method is similar in purpose to {@code Name.get(size-1)}
+     * from the <cite>Java Naming and Directory Interface</cite>.
      *
      * @return The last element in the list of {@linkplain #getParsedNames parsed names}.
      *

@@ -73,7 +73,7 @@
   <artifactId>geoapi-parent</artifactId>
   <packaging>pom</packaging>
   <version>3.0.3-SNAPSHOT</version>
-  <name>GeoAPI</name>
+  <name>GeoAPI 3.0</name>
   <url>http://www.geoapi.org/</url>
   <description>
     The development community in building GIS solutions is sustaining an enormous
@@ -407,8 +407,6 @@
           </tags>
           <links>
             <link>https://docs.oracle.com/en/java/javase/11/docs/api/</link>
-            <link>https://download.java.net/media/jai/javadoc/1.1.3/jai-apidocs/</link>
-            <link>https://download.java.net/media/java3d/javadoc/1.5.2/</link>
             <link>https://junit.org/junit4/javadoc/latest/</link>
           </links>
         </configuration>

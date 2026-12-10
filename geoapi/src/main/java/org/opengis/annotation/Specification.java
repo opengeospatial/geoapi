@@ -203,7 +203,6 @@ public enum Specification {
     /**
      * ISO 19123:2005, Schema for coverage geometry and functions
      * (<A HREF="http://www.opengeospatial.org/standards/as">OGC Topic 6</A>).
-     * This is the specification for package {@link org.opengis.coverage} and sub-packages.
      *
      * <p><b>ISO abstract:</b></p>
      * <blockquote><font size="-1">
@@ -230,7 +229,6 @@ public enum Specification {
 
     /**
      * ISO 19128:2005, Web map server interface.
-     * This is the specification for package {@link org.opengis.layer} and sub-packages.
      *
      * <p><b>ISO abstract:</b></p>
      * <blockquote><font size="-1">
@@ -265,7 +263,7 @@ public enum Specification {
 
     /**
      * GO-1 Application Objects.
-     * This is the specification for package {@link org.opengis.go} and sub-packages.
+     * This is the specification for package {@code org.opengis.go} and sub-packages.
      *
      * @see <A HREF="http://www.opengeospatial.org/standards/go">Download from OGC</A>
      */

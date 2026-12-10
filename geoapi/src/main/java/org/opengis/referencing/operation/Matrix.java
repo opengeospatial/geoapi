@@ -24,8 +24,7 @@ import static org.opengis.annotation.Specification.*;
 
 /**
  * A two dimensional array of numbers. Row and column numbering begins with zero. The API for
- * this interface matches closely the API in various {@linkplain javax.vecmath.GMatrix matrix}
- * implementations available in <A HREF="https://java3d.dev.java.net/">Java3D</A>,
+ * this interface matches closely the API in various {@code javax.vecmath.GMatrix} matrix implementation,
  * which should enable straightforward implementations. Java3D provides matrix for the general
  * case and optimized versions for 3&times;3 and 4&times;4 cases, which are quite common in a
  * transformation package.
@@ -34,12 +33,7 @@ import static org.opengis.annotation.Specification.*;
  * @version 3.0
  * @since GeoAPI 1.0
  *
- * @see javax.vecmath.Matrix3d
- * @see javax.vecmath.Matrix4d
- * @see javax.vecmath.GMatrix
  * @see java.awt.geom.AffineTransform
- * @see javax.media.jai.PerspectiveTransform
- * @see javax.media.j3d.Transform3D
  * @see <A HREF="http://math.nist.gov/javanumerics/jama/">Jama matrix</A>
  */
 @UML(identifier="PT_Matrix", specification=OGC_01009)

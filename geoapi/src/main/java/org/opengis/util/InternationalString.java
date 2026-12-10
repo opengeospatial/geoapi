@@ -40,7 +40,6 @@ import java.util.Locale;
  * @version 3.0
  * @since GeoAPI 2.0
  *
- * @see javax.xml.registry.infomodel.InternationalString
  * @see NameFactory#createInternationalString(Map)
  */
 public interface InternationalString extends CharSequence, Comparable<InternationalString> {
@@ -67,6 +66,6 @@ public interface InternationalString extends CharSequence, Comparable<Internatio
      *
      * @return The string in the default locale.
      */
-    @Override    
+    @Override
     String toString();
 }

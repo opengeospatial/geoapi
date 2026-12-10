@@ -45,8 +45,6 @@ import static org.opengis.annotation.Specification.*;
  * @since GeoAPI 1.0
  *
  * @see java.awt.geom.AffineTransform
- * @see javax.media.jai.PerspectiveTransform
- * @see javax.media.j3d.Transform3D
  * @see MathTransformFactory
  * @see CoordinateOperation#getMathTransform()
  */

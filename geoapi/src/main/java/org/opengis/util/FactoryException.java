@@ -25,7 +25,7 @@ package org.opengis.util;
  * If the failure is caused by an illegal authority code, then the actual exception should
  * be {@link org.opengis.referencing.NoSuchAuthorityCodeException}. Otherwise, if the failure
  * is caused by some error in the underlying database (e.g. {@link java.io.IOException} or
- * {@link java.sql.SQLException}), then the cause shall be specified to the constructor.
+ * {@code SQLException}), then the cause shall be specified to the constructor.
  *
  * @departure extension
  *   This exception is not part of the OGC specification.
@@ -71,7 +71,7 @@ public class FactoryException extends Exception {
     /**
      * Constructs an exception with the specified detail message and cause.
      * The cause is the exception thrown in the underlying database
-     * (e.g. {@link java.io.IOException} or {@link java.sql.SQLException}).
+     * (e.g. {@link java.io.IOException} or {@code SQLException}).
      *
      * @param  message The detail message. The detail message is saved
      *         for later retrieval by the {@link #getMessage()} method.

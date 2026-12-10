@@ -26,7 +26,7 @@ import static org.opengis.annotation.Specification.*;
 
 /**
  * A sequence of identifiers rooted within the context of a {@linkplain NameSpace namespace}.
- * This interface is similar in purpose to {@link javax.naming.Name} from the <cite>Java Naming
+ * This interface is similar in purpose to {@code javax.naming.Name} from the <cite>Java Naming
  * and Directory Interface</cite>. All generic names:
  * <p>
  * <ul>
@@ -137,8 +137,6 @@ import static org.opengis.annotation.Specification.*;
  * @version 3.0
  * @since GeoAPI 1.0
  *
- * @see javax.naming.Name
- *
  * @navassoc 1 - - NameSpace
  */
 @UML(identifier="GenericName", specification=ISO_19103)
@@ -166,7 +164,7 @@ public interface GenericName extends Comparable<GenericName> {
      * any {@link LocalName}, it is always one. For a {@link ScopedName} it is some number greater than or
      * equal to 2.
      * <p>
-     * This method is similar in purpose to {@link javax.naming.Name#size()}
+     * This method is similar in purpose to {@code Name.size()}
      * from the <cite>Java Naming and Directory Interface</cite>.
      * <p>
      * <b>Example</b>:
@@ -186,7 +184,7 @@ public interface GenericName extends Comparable<GenericName> {
      * The length of this sequence is the {@linkplain #depth depth}. It does not include the
      * {@linkplain #scope scope}.
      * <p>
-     * This method is similar in purpose to {@link javax.naming.Name#getAll()}
+     * This method is similar in purpose to {@code Name.getAll()}
      * from the <cite>Java Naming and Directory Interface</cite>.
      * <p>
      * <b>Example</b>:
@@ -205,8 +203,8 @@ public interface GenericName extends Comparable<GenericName> {
      * Returns the first element in the sequence of {@linkplain #getParsedNames parsed names}.
      * For any {@link LocalName}, this is always {@code this}.
      * <p>
-     * This method is similar in purpose to <code>{@linkplain javax.naming.Name#get(int)
-     * Name.get}(0)</code> from the <cite>Java Naming and Directory Interface</cite>.
+     * This method is similar in purpose to {@code Name.get(0)}
+     * from the <cite>Java Naming and Directory Interface</cite>.
      * <p>
      * <b>Example</b>:
      * If {@code this} name is {@code "org.opengis.util.Record"} (no matter its
@@ -228,8 +226,8 @@ public interface GenericName extends Comparable<GenericName> {
      * Returns the last element in the sequence of {@linkplain #getParsedNames parsed names}.
      * For any {@link LocalName}, this is always {@code this}.
      * <p>
-     * This method is similar in purpose to <code>{@linkplain javax.naming.Name#get(int)
-     * Name.get}(size-1)</code> from the <cite>Java Naming and Directory Interface</cite>.
+     * This method is similar in purpose to {@code Name.get(size-1)}
+     * from the <cite>Java Naming and Directory Interface</cite>.
      * <p>
      * <b>Example</b>:
      * If {@code this} name is {@code "org.opengis.util.Record"} (no matter its
@@ -287,8 +285,8 @@ public interface GenericName extends Comparable<GenericName> {
      *       List#addAll addAll}(</code><var>this</var>.<code>getParsedNames())</code></li>
      * </ul>
      * <p>
-     * This method is similar in purpose to <code>{@linkplain javax.naming.Name#addAll(int,javax.naming.Name)
-     * Name.addAll}(0,name)</code> from the <cite>Java Naming and Directory Interface</cite>.
+     * This method is similar in purpose to {@code Name.addAll(0, name)}
+     * from the <cite>Java Naming and Directory Interface</cite>.
      * <p>
      * <b>Example</b>:
      * If {@code this} name is {@code "util.Record"} and the given {@code scope} argument is
