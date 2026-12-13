@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>GeoAPI for .NET (4.0-SNAPSHOT) | GeoAPI for .NET (4.0-SNAPSHOT) </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="GeoAPI for .NET (4.0-SNAPSHOT) | GeoAPI for .NET (4.0-SNAPSHOT) ">
+      
+      
+      <link rel="icon" href="favicon.ico">
+      <link rel="stylesheet" href="public/docfx.min.css">
+      <link rel="stylesheet" href="public/main.css">
+      <meta name="docfx:navrel" content="toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="index.html">
+            <img id="logo" class="svg" src="logo.svg" alt="GeoAPI for .NET">
+            GeoAPI for .NET
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+
+      <div class="content">
+        <div class="actionbar">
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="">
+<h1 id="geoapi-for-net-40-snapshot">GeoAPI for .NET (4.0-SNAPSHOT)</h1>
+
+<div class="WARNING">
+<h5>Warning</h5>
+<p>This binding is not final and is subject to change. It is being developed by the
+OGC GeoAPI Standards Working Group (SWG) for GeoAPI 4.0, and its design is under review.</p>
+</div>
+<p>GeoAPI for .NET provides C# interfaces for OGC/ISO geospatial standards,
+the same model already available in Java and Python.
+It defines interfaces only: implementations come from separate libraries.
+Every type and member is traceable to the UML element of the standard it comes from,
+through attributes that can be read at run time.</p>
+<table>
+<thead>
+<tr>
+<th>Namespace</th>
+<th>Standard</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a class="xref" href="api/OpenGis.Annotation.html"><code>OpenGis.Annotation</code></a></td>
+<td>GeoAPI</td>
+<td>Available</td>
+</tr>
+<tr>
+<td><code>OpenGis.Util</code>, <code>OpenGis.Util.Measure</code></td>
+<td>ISO 19103</td>
+<td>In progress</td>
+</tr>
+<tr>
+<td><code>OpenGis.Metadata</code> (subset needed by referencing)</td>
+<td>ISO 19115-1</td>
+<td>Planned</td>
+</tr>
+<tr>
+<td><code>OpenGis.Referencing</code>, <code>.Crs</code>, <code>.Cs</code>, <code>.Datum</code>, <code>.Operation</code></td>
+<td>ISO 19111</td>
+<td>Planned</td>
+</tr>
+<tr>
+<td><code>OpenGis.Parameter</code></td>
+<td>ISO 19111</td>
+<td>Planned</td>
+</tr>
+<tr>
+<td><code>OpenGis.Geometry</code> (<code>IDirectPosition</code>, <code>IEnvelope</code> only)</td>
+<td>ISO 19107</td>
+<td>Planned</td>
+</tr>
+</tbody>
+</table>
+<p>Requires .NET 10 (<code>net10.0</code>) or later, with no dependencies beyond the base class library.
+No NuGet package is published yet.</p>
+<ul>
+<li><a href="api/index.html">API reference</a></li>
+<li><a href="https://github.com/opengeospatial/geoapi/tree/master/geoapi/src/main/dotnet">Source files on GitHub</a></li>
+<li><a href="https://docs.ogc.org/DRAFTS/23-016.html">Specification draft</a>, annex &quot;.NET Profile&quot;</li>
+</ul>
+
+</article>
+
+
+        <div class="next-article d-print-none border-top" id="nextArticle"></div>
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          Copyright © 2026 Open Geospatial Consortium, Inc. Licensed under the Apache License, Version 2.0. Snapshot: may change at any time before release.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

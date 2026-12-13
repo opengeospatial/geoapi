@@ -76,6 +76,17 @@ defaults:
         - text: "Bridge with Java"
           link: "/java-python/index.html"
   - scope:
+      path: "*/dotnet*"
+    values:
+      pagemenu:
+        - text: ".NET"
+          link: "/dotnet/index.html"
+        - text: API (snapshot)
+          link: "/snapshot/dotnet/index.html"
+        - text: "Source files"
+          link: "https://github.com/opengeospatial/geoapi/tree/master/geoapi/src/main/dotnet"
+          is_external: true
+  - scope:
       path: "*/web/**"
     values:
       pagemenu:
@@ -94,6 +105,8 @@ defaults:
           link: "/snapshot/javadoc/index.html"
         - text: "Python API preview"
           link: "/snapshot/python/index.html"
+        - text: ".NET API preview"
+          link: "/snapshot/dotnet/index.html"
         - text: "Conformance"
           link: "/snapshot/conformance.html"
         - text: "Roadmap"
