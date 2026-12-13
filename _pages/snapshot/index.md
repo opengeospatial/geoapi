@@ -45,6 +45,10 @@ All documents listed below are snapshots and may change at any time before relea
 * **Python**
   * [Python API for GeoAPI 4.0-SNAPSHOT](python/index.html)
   * [Source files on GitHub](https://github.com/opengeospatial/geoapi/tree/master/geoapi/src/main/python/opengis)
+* **.NET**
+  * [About GeoAPI for .NET](../dotnet/index.html)
+  * [.NET API for GeoAPI 4.0-SNAPSHOT](dotnet/index.html)
+  * [Source files on GitHub](https://github.com/opengeospatial/geoapi/tree/master/geoapi/src/main/dotnet)
 * **Bridges between languages**
   * [GeoAPI in Java ↔︎ GeoAPI in Python](../java-python/index.html)
 
