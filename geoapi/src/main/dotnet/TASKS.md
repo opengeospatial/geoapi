@@ -44,7 +44,7 @@ Source: `geoapi/src/main/java/org/opengis/annotation/`.
 - Done: `Version`/`DefaultVersion` are `int`; `Stereotype.DataType`; `Iso19115Part2`/`Iso19115Part3`;
   `DefaultVersion` is a C# 14 extension property in `SpecificationExtensions`; `OGC_07022` (marked for removal in Java) not ported.
 
-### [ ] 0.3 `OpenGis.Util` and `OpenGis.Util.Measure`
+### [~] 0.3 `OpenGis.Util` and `OpenGis.Util.Measure`
 
 Source: `geoapi/src/main/java/org/opengis/util/`.
 
@@ -66,6 +66,19 @@ Python `opengis/util/measure.py`:
 - `IMeasure`: `Value`, `Unit`.
 - No arithmetic, parsing or dimension algebra.
 
+Done (in review):
+- `IFactory`, `INameFactory`, `UnimplementedServiceException` moved to 1.1: `Factory.getVendor()` returns `Citation`.
+- `CodeList<T>` ported from the `dotnet-codelist-prototype` branch (no reflection, values list per `T` in the base class);
+  `TODO(SWG)` Q5 notes that Java 4.0 now keeps the list in each subclass. Not `IComparable`, no serialization.
+- `IInternationalString` and the name interfaces redeclare `ToString()` to carry docs and `[Uml("aName")]`/`[Uml("scopedName")]`;
+  side effect: callers of `IInternationalString.ToString()` get analyzer CA1304 (use `ToString(CultureInfo)`).
+- `ILocalName` defaults (`Depth`, `ParsedNames`, `Head`, `Tip`) are explicit default implementations; `[Uml]` kept on them.
+- `TypeName.toJavaType()` -> `ITypeName.ToSystemType()` returning `Type?`.
+- `FactoryException` has the 3 standard .NET constructors (Java's cause-only constructor dropped);
+  `NoSuchIdentifierException` adds them to Java's two, `getIdentifierCode()` -> `string? IdentifierCode`.
+- `UnitKind`: `Other = 0` plus 12 members, each `[Uml("Uom...")]` (ISO 19103:2015 subtypes; no `UomCurrency`).
+  Member-level `[Uml]` on `IUnitOfMeasure`/`IMeasure` left as `TODO(SWG)` until verified against ISO 19103:2015 §C.4.
+
 ## Phase 1: ISO 19111 referencing (dependency order)
 
 ### [ ] 1.1 `OpenGis.Metadata` subset
@@ -78,6 +91,7 @@ Only the members referencing needs.
 | `metadata/Identifier` | `IIdentifier` |
 | `metadata/extent/Extent` | `IExtent` (plus any extent element types it requires: confirm) |
 | `metadata/quality/PositionalAccuracy` | `IPositionalAccuracy` |
+| `util/Factory`, `util/NameFactory`, `util/UnimplementedServiceException` | `IFactory`, `INameFactory`, `UnimplementedServiceException` (moved from 0.3: need `ICitation`) |
 
 ### [ ] 1.2 `OpenGis.Referencing`
 
