@@ -31,6 +31,8 @@ namespace OpenGis.Util;
 /// <see cref="IGenericName.ParsedNames"/> (a list containing only this name),
 /// <see cref="IGenericName.Head"/> and <see cref="IGenericName.Tip"/> (both this name).
 /// </remarks>
+// TODO(SWG): Q6 — removed from ISO 19103:2024 (with the whole GenericName family). Kept because Java GeoAPI 4.0
+// still has it and IIdentifiedObject.Alias needs it; the replacement is not decided yet.
 [Uml("LocalName", Specification.Iso19103)]
 public interface ILocalName : IGenericName
 {

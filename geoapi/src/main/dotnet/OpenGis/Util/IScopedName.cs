@@ -42,6 +42,8 @@ namespace OpenGis.Util;
 /// <see cref="IGenericName.Scope">scope</see> is <see cref="INameSpace.IsGlobal">global</see>.
 /// </para>
 /// </remarks>
+// TODO(SWG): Q6 — removed from ISO 19103:2024 (with the whole GenericName family). Kept because Java GeoAPI 4.0
+// still has it and IIdentifiedObject.Alias needs it; the replacement is not decided yet.
 [Uml("ScopedName", Specification.Iso19103)]
 public interface IScopedName : IGenericName
 {

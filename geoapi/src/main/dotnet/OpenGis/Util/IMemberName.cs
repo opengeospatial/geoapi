@@ -28,6 +28,8 @@ namespace OpenGis.Util;
 /// (similar to the name of a field or property in a .NET type), while <see cref="ITypeName"/> is the name of the
 /// attribute definition (similar to the name of a .NET type).
 /// </remarks>
+// TODO(SWG): Q6 — removed from ISO 19103:2024 (with the whole GenericName family). Kept because Java GeoAPI 4.0
+// still has it and IIdentifiedObject.Alias needs it; the replacement is not decided yet.
 [Uml("MemberName", Specification.Iso19103)]
 public interface IMemberName : ILocalName
 {

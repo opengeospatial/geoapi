@@ -25,10 +25,22 @@ namespace OpenGis.Tests.Util.Measure;
 
 public sealed class UnitKindTest
 {
+    /// <summary>
+    /// No member has the value 0, so a forgotten kind is not silently taken as a valid one.
+    /// </summary>
     [Fact]
-    public void DefaultIsOther()
+    public void DefaultIsNotAMember()
     {
-        Assert.Equal(UnitKind.Other, default);
+        Assert.False(Enum.IsDefined(default(UnitKind)));
+    }
+
+    /// <summary>
+    /// <c>UomVelocity</c> is omitted: GeoAPI uses units only with scalar values.
+    /// </summary>
+    [Fact]
+    public void HasNoVelocity()
+    {
+        Assert.DoesNotContain("Velocity", Enum.GetNames<UnitKind>());
     }
 
     /// <summary>

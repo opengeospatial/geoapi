@@ -42,30 +42,41 @@ public sealed class SampleCode : CodeList<SampleCode>
 
     public const int PredefinedCount = 3;
 
-    static SampleCode() { }
+    private static SampleCode[] values = InitialValues(North, NorthEast, East);
+
     private SampleCode(string name, string? identifier = null) : base(name, identifier) { }
 
-    public static IReadOnlyList<SampleCode> Values => GetValues();
-    public static SampleCode ValueOf(string name) => ValueOf(name, static n => new SampleCode(n));
+    public static IReadOnlyList<SampleCode> Values => GetValues(ref values);
+    public static SampleCode ValueOf(string name) => ValueOf(ref values, name, static n => new SampleCode(n));
+    public override IReadOnlyList<SampleCode> Family => Values;
 
-    /// <summary>Calls the constructor directly, to test duplicate detection.</summary>
-    public static SampleCode CreateDirectly(string name) => new(name);
+    /// <summary>Builds an initial list from new values with the given names, to test <c>InitialValues</c> checks.</summary>
+    public static SampleCode[] CreateList(params string[] names) => InitialValues([.. names.Select(n => new SampleCode(n))]);
+
+    /// <summary>Builds an initial list containing an already listed value.</summary>
+    public static SampleCode[] CreateListWithListedValue() => InitialValues(North);
+
+    /// <summary>Builds an initial list containing a null value, as when the list field is declared too early.</summary>
+    public static SampleCode[] CreateListWithNull() => InitialValues([null!]);
 }
 
 /// <summary>
-/// A code list touched only by <see cref="CodeListTest.ValueOfAsFirstAccessReturnsPredefinedValue"/>,
-/// so <c>ValueOf</c> is its very first access.
+/// A code list touched only by <see cref="CodeListTest.ConcurrentValueOfAsFirstAccessSeesPredefinedValues"/>,
+/// so <c>ValueOf</c> is its very first access, from many threads at once.
+/// No static constructor: the list field alone guarantees initialization order.
 /// </summary>
 public sealed class ColdStartCode : CodeList<ColdStartCode>
 {
     public static readonly ColdStartCode Alpha = new(nameof(Alpha), "alpha");
     public static readonly ColdStartCode Beta = new(nameof(Beta), "beta");
 
-    static ColdStartCode() { }
+    private static ColdStartCode[] values = InitialValues(Alpha, Beta);
+
     private ColdStartCode(string name, string? identifier = null) : base(name, identifier) { }
 
-    public static IReadOnlyList<ColdStartCode> Values => GetValues();
-    public static ColdStartCode ValueOf(string name) => ValueOf(name, static n => new ColdStartCode(n));
+    public static IReadOnlyList<ColdStartCode> Values => GetValues(ref values);
+    public static ColdStartCode ValueOf(string name) => ValueOf(ref values, name, static n => new ColdStartCode(n));
+    public override IReadOnlyList<ColdStartCode> Family => Values;
 }
 
 public sealed class CodeListTest
@@ -130,6 +141,20 @@ public sealed class CodeListTest
         Assert.Same(created, SampleCode.ValueOf("custom_direction"));
     }
 
+    /// <summary>
+    /// Names are not restricted to US-ASCII: Unicode letters, including letters outside
+    /// the Basic Multilingual Plane, are kept when comparing names.
+    /// </summary>
+    [Fact]
+    public void ValueOfAcceptsUnicodeLetters()
+    {
+        SampleCode created = SampleCode.ValueOf("Nord-Est-\u00C9t\u00E9");
+        Assert.Same(created, SampleCode.ValueOf("nord_est_\u00C9T\u00C9"));
+        SampleCode supplementary = SampleCode.ValueOf("Code\U0001D49C");      // MATHEMATICAL SCRIPT CAPITAL A
+        Assert.Same(supplementary, SampleCode.ValueOf("code-\U0001D49C"));
+        Assert.NotSame(supplementary, SampleCode.ValueOf("Code"));
+    }
+
     [Theory]
     [InlineData("")]
     [InlineData("__")]
@@ -145,9 +170,21 @@ public sealed class CodeListTest
     }
 
     [Fact]
-    public void ConstructorRejectsDuplicateName()
+    public void InitialValuesRejectsDuplicateName()
     {
-        Assert.Throws<ArgumentException>(() => SampleCode.CreateDirectly("north_east"));
+        Assert.Throws<ArgumentException>(() => SampleCode.CreateList("Up", "UP"));
+    }
+
+    [Fact]
+    public void InitialValuesRejectsValueAlreadyListed()
+    {
+        Assert.Throws<ArgumentException>(SampleCode.CreateListWithListedValue);
+    }
+
+    [Fact]
+    public void InitialValuesRejectsNull()
+    {
+        Assert.Throws<ArgumentNullException>(SampleCode.CreateListWithNull);
     }
 
     [Fact]
@@ -157,63 +194,45 @@ public sealed class CodeListTest
         Parallel.For(0, results.Length, i => results[i] = SampleCode.ValueOf("ConcurrentDirection"));
         Assert.Single(results.Distinct());
         Assert.Single(SampleCode.Values, v => v.Name == "ConcurrentDirection");
+        IReadOnlyList<SampleCode> all = SampleCode.Values;
+        for (int i = 0; i < all.Count; i++)
+        {
+            Assert.Equal(i, all[i].Ordinal);
+        }
     }
 
+    /// <summary>
+    /// Many threads call <c>ValueOf</c> as the very first access to a code list type.
+    /// The predefined values must be found (not duplicated), and no thread may block.
+    /// </summary>
     [Fact]
-    public void ValueOfAsFirstAccessReturnsPredefinedValue()
+    public void ConcurrentValueOfAsFirstAccessSeesPredefinedValues()
     {
-        ColdStartCode beta = ColdStartCode.ValueOf("beta");
-        Assert.Same(ColdStartCode.Beta, beta);
+        var results = new ColdStartCode[64];
+        Parallel.For(0, results.Length, i => results[i] = ColdStartCode.ValueOf(i % 2 == 0 ? "beta" : "Alpha"));
+        for (int i = 0; i < results.Length; i++)
+        {
+            Assert.Same(i % 2 == 0 ? ColdStartCode.Beta : ColdStartCode.Alpha, results[i]);
+        }
         Assert.Equal(2, ColdStartCode.Values.Count);
     }
 
     [Fact]
-    public void ImplementsControlledVocabulary()
+    public void ExposesNamesOrdinalAndFamily()
     {
-        IControlledVocabulary north = SampleCode.North;
+        SampleCode north = SampleCode.North;
         Assert.Equal("North", north.Name);
         Assert.Equal("north", north.Identifier);
         Assert.Equal(["North", "north"], north.Names);
         Assert.Equal(0, north.Ordinal);
         Assert.Equal(SampleCode.Values, north.Family);
-        Assert.Equal(SampleCode.Values, SampleCode.North.Family);
         Assert.Equal("North", north.ToString());
     }
 
     [Fact]
     public void NamesOmitsMissingIdentifier()
     {
-        IControlledVocabulary created = SampleCode.ValueOf("NoIdentifier");
+        SampleCode created = SampleCode.ValueOf("NoIdentifier");
         Assert.Equal(["NoIdentifier"], created.Names);
-    }
-
-    /// <summary>
-    /// Every code list must declare a static constructor (no <c>beforefieldinit</c>), otherwise
-    /// <c>Values</c> or <c>ValueOf</c> could run before the predefined values are created.
-    /// Checks the library and this test assembly.
-    /// </summary>
-    [Fact]
-    public void EveryCodeListDeclaresStaticConstructor()
-    {
-        Type[] codeLists = [.. new[] { typeof(CodeList<>).Assembly, typeof(SampleCode).Assembly }
-            .SelectMany(a => a.GetTypes())
-            .Where(t => !t.IsAbstract && IsCodeList(t))];
-        Assert.NotEmpty(codeLists);
-        foreach (Type type in codeLists)
-        {
-            Assert.False(type.Attributes.HasFlag(TypeAttributes.BeforeFieldInit), $"{type.Name} needs a static constructor.");
-        }
-    }
-
-    private static bool IsCodeList(Type type)
-    {
-        for (Type? t = type.BaseType; t is not null; t = t.BaseType)
-        {
-            if (t.IsGenericType && t.GetGenericTypeDefinition() == typeof(CodeList<>))
-            {
-                return true;
-            }
-        }
-        return false;
     }
 }

@@ -32,17 +32,17 @@ namespace OpenGis.Util.Measure;
 /// <para>
 /// GeoAPI departure (.NET profile): this enumeration is not defined by ISO. <c>UomCurrency</c> has no member,
 /// because currency is not considered a unit of measurement in GeoAPI.
+/// <c>UomVelocity</c> has no member either, because velocity applies to vectors and GeoAPI uses units
+/// only with scalar values.
+/// </para>
+/// <para>
+/// No member has the value 0, so <c>default(UnitKind)</c> is not a valid kind:
+/// a kind that was forgotten is detected by <see cref="System.Enum.IsDefined{TEnum}(TEnum)"/>
+/// instead of being silently taken as <see cref="Other"/>.
 /// </para>
 /// </remarks>
-// TODO(SWG): Q1 — closed enumeration kept as a C# enum (cannot implement IControlledVocabulary).
 public enum UnitKind
 {
-    /// <summary>
-    /// A kind of quantity not listed in this enumeration.
-    /// This is also the default value.
-    /// </summary>
-    Other = 0,
-
     /// <summary>
     /// Length or distance, for example metre or foot.
     /// </summary>
@@ -86,32 +86,31 @@ public enum UnitKind
     Speed = 7,
 
     /// <summary>
-    /// Velocity (speed with a direction), for example metre per second.
-    /// </summary>
-    [Uml("UomVelocity", Specification.Iso19103)]
-    Velocity = 8,
-
-    /// <summary>
     /// Linear acceleration, for example metre per second squared.
     /// </summary>
     [Uml("UomAcceleration", Specification.Iso19103)]
-    Acceleration = 9,
+    Acceleration = 8,
 
     /// <summary>
     /// Angular speed or angular velocity, for example radian per second.
     /// </summary>
     [Uml("UomAngularSpeed", Specification.Iso19103)]
-    AngularSpeed = 10,
+    AngularSpeed = 9,
 
     /// <summary>
     /// Angular acceleration, for example radian per second squared.
     /// </summary>
     [Uml("UomAngularAcceleration", Specification.Iso19103)]
-    AngularAcceleration = 11,
+    AngularAcceleration = 10,
 
     /// <summary>
     /// Weight, for example newton or kilogram-force.
     /// </summary>
     [Uml("UomWeight", Specification.Iso19103)]
-    Weight = 12,
+    Weight = 11,
+
+    /// <summary>
+    /// A kind of quantity not listed in this enumeration.
+    /// </summary>
+    Other = 12,
 }

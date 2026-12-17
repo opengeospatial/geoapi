@@ -57,6 +57,8 @@ namespace OpenGis.Util;
 /// <see cref="ToFullyQualifiedName"/> the absolute path, and <see cref="Depth"/> the number of path components.
 /// </para>
 /// </remarks>
+// TODO(SWG): Q6 — removed from ISO 19103:2024 (with the whole GenericName family). Kept because Java GeoAPI 4.0
+// still has it and IIdentifiedObject.Alias needs it; the replacement is not decided yet.
 [Classifier(Stereotype.Abstract)]   // This is said in the text (not the UML) of ISO 19103.
 [Uml("GenericName", Specification.Iso19103)]
 public interface IGenericName : IComparable<IGenericName>
