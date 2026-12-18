@@ -32,8 +32,8 @@ namespace OpenGis.Util.Measure;
 /// <para>
 /// GeoAPI departure (.NET profile): this enumeration is not defined by ISO. <c>UomCurrency</c> has no member,
 /// because currency is not considered a unit of measurement in GeoAPI.
-/// <c>UomVelocity</c> has no member either, because velocity applies to vectors and GeoAPI uses units
-/// only with scalar values.
+/// <c>UomVelocity</c> has no member either, because GeoAPI currently uses units only with scalar values
+/// (speed is the scalar case); it may be added if vector values come into scope.
 /// </para>
 /// <para>
 /// No member has the value 0, so <c>default(UnitKind)</c> is not a valid kind:

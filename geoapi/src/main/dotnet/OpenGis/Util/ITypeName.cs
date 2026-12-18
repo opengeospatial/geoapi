@@ -52,7 +52,7 @@ namespace OpenGis.Util;
 /// </para>
 /// </remarks>
 // TODO(SWG): Q6 — removed from ISO 19103:2024 (with the whole GenericName family). Kept because Java GeoAPI 4.0
-// still has it and IIdentifiedObject.Alias needs it; the replacement is not decided yet.
+// still has it and IIdentifiedObject.Alias needs it. The replacement waits for the ISO 19111 revision; revisit last.
 [Uml("TypeName", Specification.Iso19103)]
 public interface ITypeName : ILocalName
 {

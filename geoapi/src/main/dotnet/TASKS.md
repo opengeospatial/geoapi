@@ -73,7 +73,8 @@ Done (in review):
   did in 97e0fd0d5 to fix a deadlock; `Family` is abstract as in Java. Names compared on Unicode letters and digits.
   Not `IComparable`, no serialization.
 - `IControlledVocabulary` removed (PR #119 review, Q1 option a): enums stay C# `enum`.
-- Name types (`IGenericName` family) carry `TODO(SWG)` Q6: removed from ISO 19103:2024.
+- Name types (`IGenericName` family) carry `TODO(SWG)` Q6: removed from ISO 19103:2024; the replacement waits for
+  the ISO 19111 revision (`IdentifiedObject.alias`), to be revisited last.
 - `IInternationalString` and the name interfaces redeclare `ToString()` to carry docs and `[Uml("aName")]`/`[Uml("scopedName")]`;
   side effect: callers of `IInternationalString.ToString()` get analyzer CA1304 (use `ToString(CultureInfo)`).
 - `ILocalName` defaults (`Depth`, `ParsedNames`, `Head`, `Tip`) are explicit default implementations; `[Uml]` kept on them.
@@ -81,7 +82,7 @@ Done (in review):
 - `FactoryException` has the 3 standard .NET constructors (Java's cause-only constructor dropped);
   `NoSuchIdentifierException` adds them to Java's two, `getIdentifierCode()` -> `string? IdentifierCode`.
 - `UnitKind`: 11 members numbered from 1, each `[Uml("Uom...")]` (ISO 19103:2015 subtypes; no `UomCurrency`,
-  no `UomVelocity` since units apply to scalars), then `Other = 12`; no member at 0 so `default` is detectable.
+  no `UomVelocity` since GeoAPI currently uses units only with scalars), then `Other = 12`; no member at 0 so `default` is detectable.
   Member-level `[Uml]` on `IUnitOfMeasure`/`IMeasure` left as `TODO(SWG)` until verified against ISO 19103:2015 §C.4.
 
 ## Phase 1: ISO 19111 referencing (dependency order)
@@ -198,7 +199,7 @@ Java `geometry/`: `DirectPosition` -> `OpenGis.Geometry.IDirectPosition`, `Envel
 | Q3 | Implementation discovery for `IRegisterOperations` | 1.2 |
 | Q4 | `GetAxis(int)` + `Dimension` vs `Axes` list | 1.3 |
 | Q5 | ~~Whether the `CodeList<T>` registry lives in the base class~~ Closed in PR #119: in each subclass, as in Java | 0.3 |
-| Q6 | Replacement for the `GenericName` family, removed from ISO 19103:2024 | 0.3, 1.2 (`Alias`), 1.6 (parameter names) |
+| Q6 | Replacement for the `GenericName` family, removed from ISO 19103:2024. Waits for the ISO 19111 revision; revisit last (PR #119) | 0.3, 1.2 (`Alias`), 1.6 (parameter names) |
 
 Also open from DESIGN.md: NuGet under OGC account; where adapters live; `netstandard2.1` support.
 Closed: attribute name is `[Uml]` (`UmlAttribute`).

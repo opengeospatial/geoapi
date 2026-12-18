@@ -35,15 +35,6 @@ public sealed class UnitKindTest
     }
 
     /// <summary>
-    /// <c>UomVelocity</c> is omitted: GeoAPI uses units only with scalar values.
-    /// </summary>
-    [Fact]
-    public void HasNoVelocity()
-    {
-        Assert.DoesNotContain("Velocity", Enum.GetNames<UnitKind>());
-    }
-
-    /// <summary>
     /// Every member except <see cref="UnitKind.Other"/> maps to an ISO 19103:2015 <c>Uom*</c> subtype
     /// whose name ends with the member name.
     /// </summary>
