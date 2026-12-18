@@ -44,7 +44,7 @@ Source: `geoapi/src/main/java/org/opengis/annotation/`.
 - Done: `Version`/`DefaultVersion` are `int`; `Stereotype.DataType`; `Iso19115Part2`/`Iso19115Part3`;
   `DefaultVersion` is a C# 14 extension property in `SpecificationExtensions`; `OGC_07022` (marked for removal in Java) not ported.
 
-### [ ] 0.3 `OpenGis.Util` and `OpenGis.Util.Measure`
+### [~] 0.3 `OpenGis.Util` and `OpenGis.Util.Measure`
 
 Source: `geoapi/src/main/java/org/opengis/util/`.
 
@@ -52,8 +52,8 @@ Source: `geoapi/src/main/java/org/opengis/util/`.
 | --- | --- |
 | `GenericName`, `LocalName`, `ScopedName`, `MemberName`, `TypeName`, `NameSpace`, `NameFactory` | `IGenericName`, `ILocalName`, `IScopedName`, `IMemberName`, `ITypeName`, `INameSpace`, `INameFactory` (`Head`/`Tip`; `aName` -> `ToString()`) |
 | `InternationalString` | `IInternationalString` with `ToString(CultureInfo)` |
-| `CodeList` | `CodeList<T>` with static `ValueOf(string)`; `TODO(SWG)` Q5 (registry) |
-| `ControlledVocabulary` | `IControlledVocabulary`; `TODO(SWG)` Q1 (enums) |
+| `CodeList` | `CodeList<T>` with static `ValueOf(string)`; values kept in each subclass (Q5 closed) |
+| `ControlledVocabulary` | Not ported: C# enums cannot implement it (Q1 closed); `CodeList<T>` carries its members |
 | `Factory` | `IFactory` |
 | `FactoryException`, `NoSuchIdentifierException`, `UnimplementedServiceException` | concrete exception classes |
 | `Record`, `RecordSchema`, `RecordType`, `Type` | Deferred to Phase 2 (full metadata). Only referenced in Javadoc by `MemberName`/`TypeName`; used in code only by `metadata/content`, `distribution`, `quality`, `spatial`. The `Type` in `TypeName.toJavaType()` and `NameFactory.createTypeName(..., Type)` is `java.lang.reflect.Type` -> `System.Type`. |
@@ -62,9 +62,28 @@ Source: `geoapi/src/main/java/org/opengis/util/`.
 Python `opengis/util/measure.py`:
 
 - `IUnitOfMeasure`: `Symbol`, `Name`, `Kind` (`UnitKind`), `SystemUnit`, `ToSystemUnit(double)`.
-- `UnitKind`: length, angle, scale, time, other.
+- `UnitKind`: length, angle, scale, time, ..., other; no member at 0.
 - `IMeasure`: `Value`, `Unit`.
 - No arithmetic, parsing or dimension algebra.
+
+Done (in review):
+- `IFactory`, `INameFactory`, `UnimplementedServiceException` moved to 1.1: `Factory.getVendor()` returns `Citation`.
+- `CodeList<T>` ported from the `dotnet-codelist-prototype` branch (no reflection). PR #119 review: values now kept in a
+  private static field of each subclass (`InitialValues`, `GetValues(ref)`, `ValueOf(ref, ...)`, lock-free), as Java
+  did in 97e0fd0d5 to fix a deadlock; `Family` is abstract as in Java. Names compared on Unicode letters and digits.
+  Not `IComparable`, no serialization.
+- `IControlledVocabulary` removed (PR #119 review, Q1 option a): enums stay C# `enum`.
+- Name types (`IGenericName` family) carry `TODO(SWG)` Q6: removed from ISO 19103:2024; the replacement waits for
+  the ISO 19111 revision (`IdentifiedObject.alias`), to be revisited last.
+- `IInternationalString` and the name interfaces redeclare `ToString()` to carry docs and `[Uml("aName")]`/`[Uml("scopedName")]`;
+  side effect: callers of `IInternationalString.ToString()` get analyzer CA1304 (use `ToString(CultureInfo)`).
+- `ILocalName` defaults (`Depth`, `ParsedNames`, `Head`, `Tip`) are explicit default implementations; `[Uml]` kept on them.
+- `TypeName.toJavaType()` -> `ITypeName.ToSystemType()` returning `Type?`.
+- `FactoryException` has the 3 standard .NET constructors (Java's cause-only constructor dropped);
+  `NoSuchIdentifierException` adds them to Java's two, `getIdentifierCode()` -> `string? IdentifierCode`.
+- `UnitKind`: 11 members numbered from 1, each `[Uml("Uom...")]` (ISO 19103:2015 subtypes; no `UomCurrency`,
+  no `UomVelocity` since GeoAPI currently uses units only with scalars), then `Other = 12`; no member at 0 so `default` is detectable.
+  Member-level `[Uml]` on `IUnitOfMeasure`/`IMeasure` left as `TODO(SWG)` until verified against ISO 19103:2015 §C.4.
 
 ## Phase 1: ISO 19111 referencing (dependency order)
 
@@ -78,6 +97,7 @@ Only the members referencing needs.
 | `metadata/Identifier` | `IIdentifier` |
 | `metadata/extent/Extent` | `IExtent` (plus any extent element types it requires: confirm) |
 | `metadata/quality/PositionalAccuracy` | `IPositionalAccuracy` |
+| `util/Factory`, `util/NameFactory`, `util/UnimplementedServiceException` | `IFactory`, `INameFactory`, `UnimplementedServiceException` (moved from 0.3: need `ICitation`) |
 
 ### [ ] 1.2 `OpenGis.Referencing`
 
@@ -174,11 +194,12 @@ Java `geometry/`: `DirectPosition` -> `OpenGis.Geometry.IDirectPosition`, `Envel
 
 | # | Question | Affects |
 | --- | --- | --- |
-| Q1 | Enumerations vs `IControlledVocabulary` (C# enums can't implement interfaces) | 0.2, 0.3, every enum |
+| Q1 | ~~Enumerations vs `IControlledVocabulary`~~ Closed in PR #119: interface dropped, enums stay C# `enum` | 0.2, 0.3, every enum |
 | Q2 | .NET types for `PositionInTime`, `Time`, `Instant` | 1.4 (`TemporalDatum`), 1.5 (`TemporalCrs`), 1.2 (`IObjectDomain`?) |
 | Q3 | Implementation discovery for `IRegisterOperations` | 1.2 |
 | Q4 | `GetAxis(int)` + `Dimension` vs `Axes` list | 1.3 |
-| Q5 | Whether the `CodeList<T>` registry lives in the base class | 0.3 |
+| Q5 | ~~Whether the `CodeList<T>` registry lives in the base class~~ Closed in PR #119: in each subclass, as in Java | 0.3 |
+| Q6 | Replacement for the `GenericName` family, removed from ISO 19103:2024. Waits for the ISO 19111 revision; revisit last (PR #119) | 0.3, 1.2 (`Alias`), 1.6 (parameter names) |
 
 Also open from DESIGN.md: NuGet under OGC account; where adapters live; `netstandard2.1` support.
 Closed: attribute name is `[Uml]` (`UmlAttribute`).
