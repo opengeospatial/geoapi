@@ -24,7 +24,7 @@ namespace OpenGis.Util;
 /// </summary>
 /// <remarks>
 /// If the failure is caused by an illegal authority code, then the actual exception should be
-/// <c>NoSuchAuthorityCodeException</c>. Otherwise, if the failure is caused by some error in the underlying
+/// <see cref="OpenGis.Referencing.NoSuchAuthorityCodeException"/>. Otherwise, if the failure is caused by some error in the underlying
 /// database (e.g. <see cref="System.IO.IOException"/> or a database exception),
 /// then that error should be given as the inner exception.
 /// </remarks>
