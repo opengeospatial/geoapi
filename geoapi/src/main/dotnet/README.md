@@ -20,11 +20,12 @@ through attributes that can be read at run time.
 | Namespace | Standard | Status |
 | --- | --- | --- |
 | `OpenGis.Annotation` | GeoAPI | Available |
-| `OpenGis.Util`, `OpenGis.Util.Measure` | ISO 19103 | Available (factories planned with referencing) |
-| `OpenGis.Metadata` (subset needed by referencing) | ISO 19115-1 | Planned |
-| `OpenGis.Referencing`, `.Crs`, `.Cs`, `.Datum`, `.Operation` | ISO 19111 | Planned |
-| `OpenGis.Parameter` | ISO 19111 | Planned |
-| `OpenGis.Geometry` (`IDirectPosition`, `IEnvelope` only) | ISO 19107 | Planned |
+| `OpenGis.Util`, `OpenGis.Util.Measure` | ISO 19103 | Available |
+| `OpenGis.Metadata`, `.Citation`, `.Extent`, `.Quality` (subset needed by referencing) | ISO 19115-1, ISO 19157 | Available |
+| `OpenGis.Referencing`, `.Cs`, `.Datum`, `.Crs`, `.Operation` (without dates and epochs) | ISO 19111 | Available |
+| `OpenGis.Parameter` | ISO 19111 | Available |
+| `OpenGis.Coordinate` (without epochs) | ISO 19111 | Available |
+| `OpenGis.Geometry` (`IDirectPosition`, `IEnvelope` only) | ISO 19107 | Available |
 
 No NuGet package is published yet.
 
