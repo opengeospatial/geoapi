@@ -54,7 +54,7 @@ final class CompoundCRSMock implements CompoundCRS, Identifier {
     /**
      * Creates a new mock with a nested compound CRS.
      */
-    CompoundCRSMock(final CoordinateSystemMock head, final CompoundCRSMock tail) {
+    CompoundCRSMock(final CoordinateReferenceSystem head, final CompoundCRSMock tail) {
         components = List.of(head, tail);
     }
 
