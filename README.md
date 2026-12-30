@@ -34,9 +34,11 @@ The GeoAPI 3.0 stable release requires only Java 8.
 * **[OGC specification](https://docs.ogc.org/DRAFTS/23-016.html)**
   is built in HTML format with `mvn pre-site -N`.\
   The output file will be created in the `target/site/` directory.
-* **[Java interfaces](http://www.geoapi.org/snapshot/javadoc/index.html)**
+* **[Java interfaces](https://www.geoapi.org/snapshot/javadoc/index.html)**
   are built as a Java Archive File (JAR) with `mvn install`.\
   The output file will be created in the `geoapi/target/` directory.
-* **[Python interfaces](http://www.geoapi.org/snapshot/python/index.html)**
+* **[.NET interfaces](https://www.geoapi.org/snapshot/dotnet/index.html)**
+  Have [specific build instructions](./src/main/dotnet/README.md).
+* **[Python interfaces](https://www.geoapi.org/snapshot/python/index.html)**
   are located in the `geoapi/src/main/python` sub-directory
   and do not need to be built.
