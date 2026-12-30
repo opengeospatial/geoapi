@@ -272,8 +272,8 @@ Done (merged in PR #120):
 
 ## SWG deliverables (only when requested)
 
-- [ ] S.1 Agenda for the first Agora meeting (open questions below).
-- [ ] S.2 ISO 19111 member mapping (Java member -> UML id -> C# member), generated from Java `@UML`, as a Markdown table in `geoapi/src/main/dotnet/docs/`.
+- [~] S.1 Agenda for the first Agora meeting: `docs/swg-agenda.md` (Q2, Q7, Q3, Q4).
+- [~] S.2 `docs/iso19111-mapping.md`: ISO 19111 member mapping (Java member -> UML id -> C# member), generated from Java `@UML`, as a Markdown table in `geoapi/src/main/dotnet/docs/`.
 
 ## Later phases (not scheduled)
 
