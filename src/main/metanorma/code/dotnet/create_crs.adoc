@@ -1,0 +1,42 @@
+[[dotnet_create_crs]]
+==== Coordinate reference system
+
+The following example is the .NET equivalent of the Java example in <<java_create_crs>>.
+It creates a projected coordinate reference system (<<referencing>>) from a _defining conversion_
+and from components predefined in the EPSG geodetic dataset.
+How factories are obtained depends on the implementation.
+
+[source,csharp]
+---------------------------------------------------------------------------
+// Factories for obtaining predefined components from a geodetic registry.
+ICsAuthorityFactory csRegistry = ...;
+ICrsAuthorityFactory crsRegistry = ...;
+ICoordinateOperationAuthorityFactory opRegistry = ...;
+
+// Factories for creating objects from programmatic parameters.
+ICrsFactory crsFactory = ...;
+ICoordinateOperationFactory opFactory = ...;
+
+// WGS 84, Cartesian 2D (east, north) in metres, and Mercator (variant A).
+IGeographicCrs   baseCrs = crsRegistry.CreateGeographicCrs("EPSG::4326");
+ICartesianCs     projCs  = csRegistry.CreateCartesianCs("EPSG::4400");
+IOperationMethod method  = opRegistry.CreateOperationMethod("EPSG::9804");
+
+// Get the parameters initialized to their default values, then set values.
+IParameterValueGroup pg = method.Parameters.CreateValue();
+pg.GetParameter("Latitude of natural origin").SetValue(0.0);
+pg.GetParameter("Longitude of natural origin").SetValue(110.0);
+pg.GetParameter("Scale factor at natural origin").SetValue(0.997);
+pg.GetParameter("False easting").SetValue(3900000.0);
+pg.GetParameter("False northing").SetValue(900000.0);
+
+// Create the projected CRS from the conversion defined by those parameters.
+var properties = new Dictionary<string, object>
+{
+    [IIdentifiedObject.NameKey] = "Makassar / NEIEZ",
+};
+IConversion definition = opFactory.CreateDefiningConversion(
+        properties, method, pg);
+IProjectedCrs makassar = crsFactory.CreateProjectedCrs(
+        properties, baseCrs, definition, projCs);
+---------------------------------------------------------------------------

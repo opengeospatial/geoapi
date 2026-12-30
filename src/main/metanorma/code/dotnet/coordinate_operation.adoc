@@ -1,0 +1,28 @@
+[[dotnet_coordinate_operation]]
+==== Coordinate operation
+
+This example finds a coordinate operation (<<coordinate_operation>>) for a pair of coordinate reference systems,
+then transforms coordinate tuples packed in a single array.
+It assumes that the source and target CRS are two-dimensional and that the source CRS is geographic.
+The source and target can be the same array, in which case transformed coordinates overwrite the source coordinates.
+
+[source,csharp]
+---------------------------------------------------------------------------
+// We assume that these instances are already available.
+IRegisterOperations registry = ...;
+ICoordinateReferenceSystem sourceCrs = ...;
+ICoordinateReferenceSystem targetCrs = ...;
+
+// The set may contain many operations, for example for different areas.
+IReadOnlySet<ICoordinateOperation> operations =
+        registry.FindCoordinateOperations(sourceCrs, targetCrs);
+ICoordinateOperation operation = operations.First();
+
+double[] coordinates =
+[
+    49.250, -123.100,           // Vancouver
+    45.500,  -73.567,           // Montreal
+    35.666,  139.772,           // Tokyo
+];
+operation.MathTransform.Transform(coordinates, coordinates);
+---------------------------------------------------------------------------
