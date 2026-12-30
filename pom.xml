@@ -104,6 +104,7 @@
     <website.encoding>UTF-8</website.encoding>
     <skipNativeLibraryTests>true</skipNativeLibraryTests>
     <maven.compiler.release>11</maven.compiler.release>
+    <maven.compiler.testRelease>16</maven.compiler.testRelease>
   </properties>
   <profiles>
     <!--
@@ -361,6 +362,7 @@
         <artifactId>maven-compiler-plugin</artifactId>
         <configuration>
           <release>${maven.compiler.release}</release>
+          <testRelease>${maven.compiler.testRelease}</testRelease>
           <debug>false</debug>                                          <!-- Whether to include debugging information.  -->
           <encoding>${project.build.sourceEncoding}</encoding>
           <useIncrementalCompilation>false</useIncrementalCompilation>  <!-- https://issues.apache.org/jira/browse/MCOMPILER-209 -->

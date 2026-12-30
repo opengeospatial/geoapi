@@ -39,6 +39,7 @@ import static org.junit.jupiter.api.Assertions.*;
  * @version 3.1
  * @since GeoAPI 3.1
  */
+@SuppressWarnings("exports")
 public final class RegisterOperationsTest {
     /**
      * The instance to test.
