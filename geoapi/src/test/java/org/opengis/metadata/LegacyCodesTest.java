@@ -32,6 +32,7 @@ import static org.junit.jupiter.api.Assertions.*;
  * @version 3.1
  * @since GeoAPI 3.1
  */
+@SuppressWarnings("exports")
 public final class LegacyCodesTest {
     /**
      * Creates a new test case.

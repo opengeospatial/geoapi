@@ -33,6 +33,7 @@ import static org.junit.jupiter.api.Assertions.*;
  * @version 3.1
  * @since GeoAPI 3.1
  */
+@SuppressWarnings("exports")
 public final class TimeUnitTest {
     /**
      * Number of nanoseconds in one second.

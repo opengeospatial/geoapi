@@ -30,6 +30,7 @@ import static org.junit.jupiter.api.Assertions.*;
  * @version 3.1
  * @since GeoAPI 3.1
  */
+@SuppressWarnings("exports")
 public final class FilterExpressionsTest {
     /**
      * Creates a new test case.
@@ -42,7 +43,7 @@ public final class FilterExpressionsTest {
      */
     @Test
     public void testFilterLiterals() {
-        final FilterExpressions<Filter<?>> exp = new FilterExpressions<>(List.of(Filter.include(), Filter.exclude()));
+        final var exp = new FilterExpressions<Filter<?>>(List.of(Filter.include(), Filter.exclude()));
         assertFalse(exp.isEmpty());
         assertEquals(2, exp.size());
         assertEquals(Boolean.TRUE,  exp.get(0).apply(null));
