@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Interface IDatum | GeoAPI for .NET (4.0-SNAPSHOT) </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Interface IDatum | GeoAPI for .NET (4.0-SNAPSHOT) ">
+      
+      <meta name="description" content="Specifies the relationship of a coordinate system to an object.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/opengeospatial/geoapi/new/master/apiSpec/new?filename=OpenGis_Referencing_Datum_IDatum.md&amp;value=---%0Auid%3A%20OpenGis.Referencing.Datum.IDatum%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="GeoAPI for .NET">
+            GeoAPI for .NET
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="OpenGis.Referencing.Datum.IDatum">
+
+
+
+  <h1 id="OpenGis_Referencing_Datum_IDatum" data-uid="OpenGis.Referencing.Datum.IDatum" class="text-break">
+    <span dir="auto">Interface IDatum</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Datum/IDatum.cs#L44"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">OpenGis</span>.<a class="xref" href="OpenGis.Referencing.html">Referencing</a>.<a class="xref" href="OpenGis.Referencing.Datum.html">Datum</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>OpenGis.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Specifies the relationship of a coordinate system to an object.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Classifier(Stereotype.Abstract)]
+[Uml(&quot;Datum&quot;, Specification.Iso19111)]
+public interface IDatum : IIdentifiedObject</code></pre>
+  </div>
+
+
+
+
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_NameKey">IIdentifiedObject.NameKey</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_AliasKey">IIdentifiedObject.AliasKey</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_IdentifiersKey">IIdentifiedObject.IdentifiersKey</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_DomainsKey">IIdentifiedObject.DomainsKey</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_RemarksKey">IIdentifiedObject.RemarksKey</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Name">IIdentifiedObject.Name</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Aliases">IIdentifiedObject.Aliases</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Identifiers">IIdentifiedObject.Identifiers</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Domains">IIdentifiedObject.Domains</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Remarks">IIdentifiedObject.Remarks</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_ToWkt">IIdentifiedObject.ToWkt()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+  <h2 id="OpenGis_Referencing_Datum_IDatum_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>
+For geodetic and vertical coordinate reference systems (CRS), the datum relates the coordinate system to the Earth
+or other celestial body. With other types of CRS, the datum may relate the coordinate system to another
+physical or virtual object.
+</p>
+<p>
+A datum uses a parameter or set of parameters that determine the location of the origin of the CRS.
+Each datum subtype can be associated with only specific types of
+<a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystem.html">coordinate systems</a>, documented in the CRS interfaces.
+</p>
+</div>
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="OpenGis_Referencing_Datum_IDatum_AnchorDefinitionKey" data-uid="OpenGis.Referencing.Datum.IDatum.AnchorDefinitionKey">
+    <span dir="auto">AnchorDefinitionKey</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Datum/IDatum.cs#L52"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Key for the <code>&quot;anchorDefinition&quot;</code> property to be given to the <a class="xref" href="OpenGis.Referencing.Datum.IDatumFactory.html">IDatumFactory</a>
+<code>Create(…)</code> methods. It sets the value to be returned by <a class="xref" href="OpenGis.Referencing.Datum.IDatum.html#OpenGis_Referencing_Datum_IDatum_AnchorDefinition">AnchorDefinition</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string AnchorDefinitionKey = &quot;anchorDefinition&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Datum_IDatum_AnchorEpochKey" data-uid="OpenGis.Referencing.Datum.IDatum.AnchorEpochKey">
+    <span dir="auto">AnchorEpochKey</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Datum/IDatum.cs#L59"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Key for the <code>&quot;anchorEpoch&quot;</code> property to be given to the <a class="xref" href="OpenGis.Referencing.Datum.IDatumFactory.html">IDatumFactory</a>
+<code>Create(…)</code> methods. It sets the epoch at which a static datum matches a dynamic datum
+from which it has been derived.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string AnchorEpochKey = &quot;anchorEpoch&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Datum_IDatum_ConventionalRSKey" data-uid="OpenGis.Referencing.Datum.IDatum.ConventionalRSKey">
+    <span dir="auto">ConventionalRSKey</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Datum/IDatum.cs#L71"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Key for the <code>&quot;conventionalRS&quot;</code> property to be given to the <a class="xref" href="OpenGis.Referencing.Datum.IDatumFactory.html">IDatumFactory</a>
+<code>Create(…)</code> methods. It sets the value to be returned by <a class="xref" href="OpenGis.Referencing.Datum.IDatum.html#OpenGis_Referencing_Datum_IDatum_ConventionalRS">ConventionalRS</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string ConventionalRSKey = &quot;conventionalRS&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Datum_IDatum_PublicationDateKey" data-uid="OpenGis.Referencing.Datum.IDatum.PublicationDateKey">
+    <span dir="auto">PublicationDateKey</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Datum/IDatum.cs#L65"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Key for the <code>&quot;publicationDate&quot;</code> property to be given to the <a class="xref" href="OpenGis.Referencing.Datum.IDatumFactory.html">IDatumFactory</a>
+<code>Create(…)</code> methods. It sets the date on which the datum definition was published.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string PublicationDateKey = &quot;publicationDate&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="OpenGis_Referencing_Datum_IDatum_AnchorDefinition_" data-uid="OpenGis.Referencing.Datum.IDatum.AnchorDefinition*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Datum_IDatum_AnchorDefinition" data-uid="OpenGis.Referencing.Datum.IDatum.AnchorDefinition">
+    <span dir="auto">AnchorDefinition</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Datum/IDatum.cs#L94"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets a description of the relationship used to anchor the coordinate system to the Earth or alternate object,
+or <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> if none.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;anchorDefinition&quot;, Obligation.Optional, Specification.Iso19111)]
+IInternationalString? AnchorDefinition { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.IInternationalString.html">IInternationalString</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_Datum_IDatum_AnchorDefinition_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>
+The definition may include coordinates of an identified point or points.
+Also known as the "origin", especially for <a class="xref" href="OpenGis.Referencing.Datum.IEngineeringDatum.html">IEngineeringDatum</a>.
+</p>
+<ul><li>For <a class="xref" href="OpenGis.Referencing.Datum.IGeodeticDatum.html">IGeodeticDatum</a>, the anchor may be a set of station coordinates.
+    If the reference frame is dynamic, it will also include coordinate velocities.
+    For a traditional geodetic datum, the anchor may be a point known as the fundamental point,
+    which is traditionally the point where the relationship between geoid and ellipsoid is defined,
+    together with a direction from that point.</li><li>For <a class="xref" href="OpenGis.Referencing.Datum.IVerticalDatum.html">IVerticalDatum</a>, the anchor may be the zero level at one or more defined locations
+    or a conventionally defined surface.</li><li>For <a class="xref" href="OpenGis.Referencing.Datum.IEngineeringDatum.html">IEngineeringDatum</a>, the anchor may be an identified physical point
+    with the orientation defined relative to the object.</li></ul>
+</div>
+
+
+
+
+  <a id="OpenGis_Referencing_Datum_IDatum_ConventionalRS_" data-uid="OpenGis.Referencing.Datum.IDatum.ConventionalRS*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Datum_IDatum_ConventionalRS" data-uid="OpenGis.Referencing.Datum.IDatum.ConventionalRS">
+    <span dir="auto">ConventionalRS</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Datum/IDatum.cs#L106"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the name, identifier, alias and remarks for the reference system realized by this reference frame,
+or <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> if none.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;conventionalRS&quot;, Obligation.Optional, Specification.Iso19111)]
+IIdentifiedObject? ConventionalRS { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html">IIdentifiedObject</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_Datum_IDatum_ConventionalRS_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Examples: &quot;ITRS&quot; for ITRF88 through ITRF2008 and ITRF2014, or &quot;EVRS&quot; for EVRF2000 and EVRF2007.
+All datums that are members of a <a class="xref" href="OpenGis.Referencing.Datum.IDatumEnsemble-1.html">datum ensemble</a>
+shall have the same conventional reference system.</p>
+</div>
+
+
+
+
+  <h2 id="seealso">See Also</h2>
+  <div class="seealso">
+      <div><a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystem.html">ICoordinateSystem</a></div>
+      <div><a class="xref" href="OpenGis.Referencing.Crs.ICoordinateReferenceSystem.html">ICoordinateReferenceSystem</a></div>
+  </div>
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          Copyright © 2026 Open Geospatial Consortium, Inc. Licensed under the Apache License, Version 2.0. Snapshot: may change at any time before release.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

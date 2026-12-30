@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Interface ICrsAuthorityFactory | GeoAPI for .NET (4.0-SNAPSHOT) </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Interface ICrsAuthorityFactory | GeoAPI for .NET (4.0-SNAPSHOT) ">
+      
+      <meta name="description" content="Creates  using authority codes.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/opengeospatial/geoapi/new/master/apiSpec/new?filename=OpenGis_Referencing_Crs_ICrsAuthorityFactory.md&amp;value=---%0Auid%3A%20OpenGis.Referencing.Crs.ICrsAuthorityFactory%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="GeoAPI for .NET">
+            GeoAPI for .NET
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="OpenGis.Referencing.Crs.ICrsAuthorityFactory">
+
+
+
+  <h1 id="OpenGis_Referencing_Crs_ICrsAuthorityFactory" data-uid="OpenGis.Referencing.Crs.ICrsAuthorityFactory" class="text-break">
+    <span dir="auto">Interface ICrsAuthorityFactory</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Crs/ICrsAuthorityFactory.cs#L43"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">OpenGis</span>.<a class="xref" href="OpenGis.Referencing.html">Referencing</a>.<a class="xref" href="OpenGis.Referencing.Crs.html">Crs</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>OpenGis.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Creates <a class="xref" href="OpenGis.Referencing.Crs.ICoordinateReferenceSystem.html">coordinate reference systems</a> using authority codes.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;CS_CoordinateSystemAuthorityFactory&quot;, Specification.Ogc01009)]
+public interface ICrsAuthorityFactory : IAuthorityFactory, IFactory</code></pre>
+  </div>
+
+
+
+
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IAuthorityFactory.html#OpenGis_Referencing_IAuthorityFactory_Authority">IAuthorityFactory.Authority</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IAuthorityFactory.html#OpenGis_Referencing_IAuthorityFactory_GetAuthorityCodes_System_Type_">IAuthorityFactory.GetAuthorityCodes(Type)</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IAuthorityFactory.html#OpenGis_Referencing_IAuthorityFactory_GetDescriptionText_System_Type_System_String_">IAuthorityFactory.GetDescriptionText(Type, string)</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Util.IFactory.html#OpenGis_Util_IFactory_Vendor">IFactory.Vendor</a>
+    </div>
+  </dd></dl>
+
+
+
+
+  <h2 id="OpenGis_Referencing_Crs_ICrsAuthorityFactory_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>
+External authorities are used to manage definitions of objects used in this interface.
+The definitions of these objects are referenced using code strings.
+A commonly used authority is the <a href="https://epsg.org">EPSG geodetic registry</a>.
+</p>
+<p>
+<b>Default methods.</b> All <code>Create(…)</code> methods in this interface are optional.
+If a method is not implemented, the default is:
+</p>
+<ul><li>For methods creating a sub-type of <a class="xref" href="OpenGis.Referencing.Crs.ICoordinateReferenceSystem.html">ICoordinateReferenceSystem</a>, delegate to
+    <a class="xref" href="OpenGis.Referencing.Crs.ICrsAuthorityFactory.html#OpenGis_Referencing_Crs_ICrsAuthorityFactory_CreateCoordinateReferenceSystem_System_String_">CreateCoordinateReferenceSystem(string)</a> then check the returned object type.</li><li>For all other methods, throw an <a class="xref" href="OpenGis.Util.UnimplementedServiceException.html">UnimplementedServiceException</a> with a message
+    saying that the type or service is not supported.</li></ul>
+</div>
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="OpenGis_Referencing_Crs_ICrsAuthorityFactory_CreateCompoundCrs_" data-uid="OpenGis.Referencing.Crs.ICrsAuthorityFactory.CreateCompoundCrs*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Crs_ICrsAuthorityFactory_CreateCompoundCrs_System_String_" data-uid="OpenGis.Referencing.Crs.ICrsAuthorityFactory.CreateCompoundCrs(System.String)">
+    <span dir="auto">CreateCompoundCrs(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Crs/ICrsAuthorityFactory.cs#L128"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns a compound coordinate reference system from a code.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;createCompoundCoordinateSystem&quot;, Obligation.Mandatory, Specification.Ogc01009)]
+ICompoundCrs CreateCompoundCrs(string code)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>code</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The value allocated by the authority.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Crs.ICompoundCrs.html">ICompoundCrs</a></dt>
+    <dd><p>The coordinate reference system for the given code.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.NoSuchAuthorityCodeException.html">NoSuchAuthorityCodeException</a></dt>
+    <dd><p>The specified code was not found,
+or is the code of another type of object.</p>
+</dd>
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed for some other reason.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Crs_ICrsAuthorityFactory_CreateCoordinateReferenceSystem_" data-uid="OpenGis.Referencing.Crs.ICrsAuthorityFactory.CreateCoordinateReferenceSystem*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Crs_ICrsAuthorityFactory_CreateCoordinateReferenceSystem_System_String_" data-uid="OpenGis.Referencing.Crs.ICrsAuthorityFactory.CreateCoordinateReferenceSystem(System.String)">
+    <span dir="auto">CreateCoordinateReferenceSystem(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Crs/ICrsAuthorityFactory.cs#L59"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns an arbitrary coordinate reference system from a code.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;createHorizontalCoordinateSystem&quot;, Obligation.Mandatory, Specification.Ogc01009)]
+ICoordinateReferenceSystem CreateCoordinateReferenceSystem(string code)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>code</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The value allocated by the authority.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Crs.ICoordinateReferenceSystem.html">ICoordinateReferenceSystem</a></dt>
+    <dd><p>The coordinate reference system for the given code.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_Crs_ICrsAuthorityFactory_CreateCoordinateReferenceSystem_System_String__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>This method is for advanced applications.
+The preferred interface for extracting a CRS is <a class="xref" href="OpenGis.Referencing.IRegisterOperations.html">IRegisterOperations</a>.
+If the coordinate reference system type is known at compile time, then it is recommended to invoke the most
+precise method instead of this one, for example <a class="xref" href="OpenGis.Referencing.Crs.ICrsAuthorityFactory.html#OpenGis_Referencing_Crs_ICrsAuthorityFactory_CreateGeographicCrs_System_String_">CreateGeographicCrs(string)</a>.</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.NoSuchAuthorityCodeException.html">NoSuchAuthorityCodeException</a></dt>
+    <dd><p>The specified code was not found.</p>
+</dd>
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed for some other reason.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Crs_ICrsAuthorityFactory_CreateDerivedCrs_" data-uid="OpenGis.Referencing.Crs.ICrsAuthorityFactory.CreateDerivedCrs*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Crs_ICrsAuthorityFactory_CreateDerivedCrs_System_String_" data-uid="OpenGis.Referencing.Crs.ICrsAuthorityFactory.CreateDerivedCrs(System.String)">
+    <span dir="auto">CreateDerivedCrs(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Crs/ICrsAuthorityFactory.cs#L151"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns a derived coordinate reference system from a code.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">IDerivedCrs CreateDerivedCrs(string code)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>code</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The value allocated by the authority.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Crs.IDerivedCrs.html">IDerivedCrs</a></dt>
+    <dd><p>The coordinate reference system for the given code.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.NoSuchAuthorityCodeException.html">NoSuchAuthorityCodeException</a></dt>
+    <dd><p>The specified code was not found,
+or is the code of another type of object.</p>
+</dd>
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed for some other reason.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Crs_ICrsAuthorityFactory_CreateEngineeringCrs_" data-uid="OpenGis.Referencing.Crs.ICrsAuthorityFactory.CreateEngineeringCrs*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Crs_ICrsAuthorityFactory_CreateEngineeringCrs_System_String_" data-uid="OpenGis.Referencing.Crs.ICrsAuthorityFactory.CreateEngineeringCrs(System.String)">
+    <span dir="auto">CreateEngineeringCrs(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Crs/ICrsAuthorityFactory.cs#L140"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns an engineering coordinate reference system from a code.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">IEngineeringCrs CreateEngineeringCrs(string code)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>code</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The value allocated by the authority.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Crs.IEngineeringCrs.html">IEngineeringCrs</a></dt>
+    <dd><p>The coordinate reference system for the given code.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.NoSuchAuthorityCodeException.html">NoSuchAuthorityCodeException</a></dt>
+    <dd><p>The specified code was not found,
+or is the code of another type of object.</p>
+</dd>
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed for some other reason.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Crs_ICrsAuthorityFactory_CreateGeodeticCrs_" data-uid="OpenGis.Referencing.Crs.ICrsAuthorityFactory.CreateGeodeticCrs*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Crs_ICrsAuthorityFactory_CreateGeodeticCrs_System_String_" data-uid="OpenGis.Referencing.Crs.ICrsAuthorityFactory.CreateGeodeticCrs(System.String)">
+    <span dir="auto">CreateGeodeticCrs(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Crs/ICrsAuthorityFactory.cs#L83"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns a geodetic (geographic or geocentric) coordinate reference system from a code.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">IGeodeticCrs CreateGeodeticCrs(string code)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>code</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The value allocated by the authority.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Crs.IGeodeticCrs.html">IGeodeticCrs</a></dt>
+    <dd><p>The coordinate reference system for the given code.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.NoSuchAuthorityCodeException.html">NoSuchAuthorityCodeException</a></dt>
+    <dd><p>The specified code was not found,
+or is the code of another type of object.</p>
+</dd>
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed for some other reason.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Crs_ICrsAuthorityFactory_CreateGeographicCrs_" data-uid="OpenGis.Referencing.Crs.ICrsAuthorityFactory.CreateGeographicCrs*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Crs_ICrsAuthorityFactory_CreateGeographicCrs_System_String_" data-uid="OpenGis.Referencing.Crs.ICrsAuthorityFactory.CreateGeographicCrs(System.String)">
+    <span dir="auto">CreateGeographicCrs(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Crs/ICrsAuthorityFactory.cs#L71"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns a geographic coordinate reference system from a code.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;createGeographicCoordinateSystem&quot;, Obligation.Mandatory, Specification.Ogc01009)]
+IGeographicCrs CreateGeographicCrs(string code)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>code</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The value allocated by the authority.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Crs.IGeographicCrs.html">IGeographicCrs</a></dt>
+    <dd><p>The coordinate reference system for the given code.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.NoSuchAuthorityCodeException.html">NoSuchAuthorityCodeException</a></dt>
+    <dd><p>The specified code was not found,
+or is the code of another type of object.</p>
+</dd>
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed for some other reason.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Crs_ICrsAuthorityFactory_CreateParametricCrs_" data-uid="OpenGis.Referencing.Crs.ICrsAuthorityFactory.CreateParametricCrs*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Crs_ICrsAuthorityFactory_CreateParametricCrs_System_String_" data-uid="OpenGis.Referencing.Crs.ICrsAuthorityFactory.CreateParametricCrs(System.String)">
+    <span dir="auto">CreateParametricCrs(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Crs/ICrsAuthorityFactory.cs#L117"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns a parametric coordinate reference system from a code.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">IParametricCrs CreateParametricCrs(string code)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>code</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The value allocated by the authority.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Crs.IParametricCrs.html">IParametricCrs</a></dt>
+    <dd><p>The coordinate reference system for the given code.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.NoSuchAuthorityCodeException.html">NoSuchAuthorityCodeException</a></dt>
+    <dd><p>The specified code was not found,
+or is the code of another type of object.</p>
+</dd>
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed for some other reason.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Crs_ICrsAuthorityFactory_CreateProjectedCrs_" data-uid="OpenGis.Referencing.Crs.ICrsAuthorityFactory.CreateProjectedCrs*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Crs_ICrsAuthorityFactory_CreateProjectedCrs_System_String_" data-uid="OpenGis.Referencing.Crs.ICrsAuthorityFactory.CreateProjectedCrs(System.String)">
+    <span dir="auto">CreateProjectedCrs(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Crs/ICrsAuthorityFactory.cs#L162"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns a projected coordinate reference system from a code.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;createProjectedCoordinateSystem&quot;, Obligation.Mandatory, Specification.Ogc01009)]
+IProjectedCrs CreateProjectedCrs(string code)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>code</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The value allocated by the authority.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Crs.IProjectedCrs.html">IProjectedCrs</a></dt>
+    <dd><p>The coordinate reference system for the given code.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.NoSuchAuthorityCodeException.html">NoSuchAuthorityCodeException</a></dt>
+    <dd><p>The specified code was not found,
+or is the code of another type of object.</p>
+</dd>
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed for some other reason.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Crs_ICrsAuthorityFactory_CreateTemporalCrs_" data-uid="OpenGis.Referencing.Crs.ICrsAuthorityFactory.CreateTemporalCrs*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Crs_ICrsAuthorityFactory_CreateTemporalCrs_System_String_" data-uid="OpenGis.Referencing.Crs.ICrsAuthorityFactory.CreateTemporalCrs(System.String)">
+    <span dir="auto">CreateTemporalCrs(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Crs/ICrsAuthorityFactory.cs#L106"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns a temporal coordinate reference system from a code.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">ITemporalCrs CreateTemporalCrs(string code)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>code</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The value allocated by the authority.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Crs.ITemporalCrs.html">ITemporalCrs</a></dt>
+    <dd><p>The coordinate reference system for the given code.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.NoSuchAuthorityCodeException.html">NoSuchAuthorityCodeException</a></dt>
+    <dd><p>The specified code was not found,
+or is the code of another type of object.</p>
+</dd>
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed for some other reason.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Crs_ICrsAuthorityFactory_CreateVerticalCrs_" data-uid="OpenGis.Referencing.Crs.ICrsAuthorityFactory.CreateVerticalCrs*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Crs_ICrsAuthorityFactory_CreateVerticalCrs_System_String_" data-uid="OpenGis.Referencing.Crs.ICrsAuthorityFactory.CreateVerticalCrs(System.String)">
+    <span dir="auto">CreateVerticalCrs(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Crs/ICrsAuthorityFactory.cs#L94"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns a vertical coordinate reference system from a code.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;createVerticalCoordinateSystem&quot;, Obligation.Mandatory, Specification.Ogc01009)]
+IVerticalCrs CreateVerticalCrs(string code)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>code</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The value allocated by the authority.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Crs.IVerticalCrs.html">IVerticalCrs</a></dt>
+    <dd><p>The coordinate reference system for the given code.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.NoSuchAuthorityCodeException.html">NoSuchAuthorityCodeException</a></dt>
+    <dd><p>The specified code was not found,
+or is the code of another type of object.</p>
+</dd>
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed for some other reason.</p>
+</dd>
+  </dl>
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          Copyright © 2026 Open Geospatial Consortium, Inc. Licensed under the Apache License, Version 2.0. Snapshot: may change at any time before release.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

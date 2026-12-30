@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Interface ICoordinateOperation | GeoAPI for .NET (4.0-SNAPSHOT) </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Interface ICoordinateOperation | GeoAPI for .NET (4.0-SNAPSHOT) ">
+      
+      <meta name="description" content="A mathematical operation on coordinates that transforms or converts coordinates to another CRS or epoch.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/opengeospatial/geoapi/new/master/apiSpec/new?filename=OpenGis_Referencing_Operation_ICoordinateOperation.md&amp;value=---%0Auid%3A%20OpenGis.Referencing.Operation.ICoordinateOperation%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="GeoAPI for .NET">
+            GeoAPI for .NET
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="OpenGis.Referencing.Operation.ICoordinateOperation">
+
+
+
+  <h1 id="OpenGis_Referencing_Operation_ICoordinateOperation" data-uid="OpenGis.Referencing.Operation.ICoordinateOperation" class="text-break">
+    <span dir="auto">Interface ICoordinateOperation</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Operation/ICoordinateOperation.cs#L51"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">OpenGis</span>.<a class="xref" href="OpenGis.Referencing.html">Referencing</a>.<a class="xref" href="OpenGis.Referencing.Operation.html">Operation</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>OpenGis.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>A mathematical operation on coordinates that transforms or converts coordinates to another CRS or epoch.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Classifier(Stereotype.Abstract)]
+[Uml(&quot;CoordinateOperation&quot;, Specification.Iso19111)]
+public interface ICoordinateOperation : IIdentifiedObject</code></pre>
+  </div>
+
+
+
+
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_NameKey">IIdentifiedObject.NameKey</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_AliasKey">IIdentifiedObject.AliasKey</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_IdentifiersKey">IIdentifiedObject.IdentifiersKey</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_DomainsKey">IIdentifiedObject.DomainsKey</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_RemarksKey">IIdentifiedObject.RemarksKey</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Name">IIdentifiedObject.Name</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Aliases">IIdentifiedObject.Aliases</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Identifiers">IIdentifiedObject.Identifiers</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Domains">IIdentifiedObject.Domains</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Remarks">IIdentifiedObject.Remarks</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_ToWkt">IIdentifiedObject.ToWkt()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+  <h2 id="OpenGis_Referencing_Operation_ICoordinateOperation_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>
+The <a class="xref" href="OpenGis.Referencing.Operation.ICoordinateOperation.html#OpenGis_Referencing_Operation_ICoordinateOperation_SourceCrs">source CRS</a> and <a class="xref" href="OpenGis.Referencing.Operation.ICoordinateOperation.html#OpenGis_Referencing_Operation_ICoordinateOperation_TargetCrs">target CRS</a> properties indicate the CRS
+from which coordinates are changed and the CRS to which coordinates are changed respectively.
+They are mandatory for all subtypes of coordinate operation except <a class="xref" href="OpenGis.Referencing.Operation.IConversion.html">IConversion</a>,
+but GeoAPI recommends to provide a value even in the latter case.
+</p>
+<p>
+Many but not all coordinate operations (from CRS <em>A</em> to CRS <em>B</em>) also uniquely define the inverse
+operation (from CRS <em>B</em> to CRS <em>A</em>). In some cases, the operation method algorithm for the inverse
+operation is the same as for the forward algorithm, but the signs of some operation parameter values must be
+reversed. In other cases, different algorithms are required for the forward and inverse operations, but the same
+operation parameter values are used. If (some) entirely different parameter values are needed,
+a different coordinate operation shall be defined.
+</p>
+</div>
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="OpenGis_Referencing_Operation_ICoordinateOperation_CoordinateOperationAccuracyKey" data-uid="OpenGis.Referencing.Operation.ICoordinateOperation.CoordinateOperationAccuracyKey">
+    <span dir="auto">CoordinateOperationAccuracyKey</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Operation/ICoordinateOperation.cs#L65"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Key for the <code>&quot;coordinateOperationAccuracy&quot;</code> property.
+It sets the value to be returned by <a class="xref" href="OpenGis.Referencing.Operation.ICoordinateOperation.html#OpenGis_Referencing_Operation_ICoordinateOperation_CoordinateOperationAccuracy">CoordinateOperationAccuracy</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string CoordinateOperationAccuracyKey = &quot;coordinateOperationAccuracy&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Operation_ICoordinateOperation_OperationVersionKey" data-uid="OpenGis.Referencing.Operation.ICoordinateOperation.OperationVersionKey">
+    <span dir="auto">OperationVersionKey</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Operation/ICoordinateOperation.cs#L59"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Key for the <code>&quot;operationVersion&quot;</code> property.
+It sets the value to be returned by <a class="xref" href="OpenGis.Referencing.Operation.ICoordinateOperation.html#OpenGis_Referencing_Operation_ICoordinateOperation_OperationVersion">OperationVersion</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string OperationVersionKey = &quot;operationVersion&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="OpenGis_Referencing_Operation_ICoordinateOperation_CoordinateOperationAccuracy_" data-uid="OpenGis.Referencing.Operation.ICoordinateOperation.CoordinateOperationAccuracy*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Operation_ICoordinateOperation_CoordinateOperationAccuracy" data-uid="OpenGis.Referencing.Operation.ICoordinateOperation.CoordinateOperationAccuracy">
+    <span dir="auto">CoordinateOperationAccuracy</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Operation/ICoordinateOperation.cs#L121"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets estimate(s) of the impact of this operation on point accuracy, or an empty collection if not available.
+It gives position error estimates for target coordinates of this coordinate operation,
+assuming no errors in source coordinates.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;coordinateOperationAccuracy&quot;, Obligation.Optional, Specification.Iso19111)]
+IReadOnlyCollection&lt;IPositionalAccuracy&gt; CoordinateOperationAccuracy { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlycollection-1">IReadOnlyCollection</a>&lt;<a class="xref" href="OpenGis.Metadata.Quality.IPositionalAccuracy.html">IPositionalAccuracy</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="OpenGis_Referencing_Operation_ICoordinateOperation_InterpolationCrs_" data-uid="OpenGis.Referencing.Operation.ICoordinateOperation.InterpolationCrs*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Operation_ICoordinateOperation_InterpolationCrs" data-uid="OpenGis.Referencing.Operation.ICoordinateOperation.InterpolationCrs">
+    <span dir="auto">InterpolationCrs</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Operation/ICoordinateOperation.cs#L104"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the CRS to be used for interpolations in a grid, or <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> if none.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;interpolationCRS&quot;, Obligation.Optional, Specification.Iso19111)]
+ICoordinateReferenceSystem? InterpolationCrs { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Crs.ICoordinateReferenceSystem.html">ICoordinateReferenceSystem</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_Operation_ICoordinateOperation_InterpolationCrs_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Some single coordinate operations employ methods which include interpolation within a grid to derive the values
+of operation parameters. The CRS to be used for the interpolation may be different from either the source CRS or
+the target CRS. For example, vertical offsets between two vertical CRS may be interpolated from a grid.
+The interpolation CRS is then the geographic CRS to which the grid is referenced.</p>
+</div>
+
+
+
+
+  <a id="OpenGis_Referencing_Operation_ICoordinateOperation_MathTransform_" data-uid="OpenGis.Referencing.Operation.ICoordinateOperation.MathTransform*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Operation_ICoordinateOperation_MathTransform" data-uid="OpenGis.Referencing.Operation.ICoordinateOperation.MathTransform">
+    <span dir="auto">MathTransform</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Operation/ICoordinateOperation.cs#L133"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the mathematical operation which performs the actual work of changing coordinate values.
+The math transform changes positions in the <a class="xref" href="OpenGis.Referencing.Operation.ICoordinateOperation.html#OpenGis_Referencing_Operation_ICoordinateOperation_SourceCrs">source CRS</a>
+into positions in the <a class="xref" href="OpenGis.Referencing.Operation.ICoordinateOperation.html#OpenGis_Referencing_Operation_ICoordinateOperation_TargetCrs">target CRS</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;CT_CoordinateTransformation.getMathTransform&quot;, Obligation.Mandatory, Specification.Ogc01009)]
+IMathTransform MathTransform { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Operation.IMathTransform.html">IMathTransform</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_Operation_ICoordinateOperation_MathTransform_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>This property may be <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> despite its non-nullable type in the case of
+<a class="xref" href="OpenGis.Referencing.Operation.ICoordinateOperationFactory.html#OpenGis_Referencing_Operation_ICoordinateOperationFactory_CreateDefiningConversion_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__OpenGis_Referencing_Operation_IOperationMethod_OpenGis_Parameter_IParameterValueGroup_">defining conversions</a>.</p>
+</div>
+
+
+
+
+  <a id="OpenGis_Referencing_Operation_ICoordinateOperation_OperationVersion_" data-uid="OpenGis.Referencing.Operation.ICoordinateOperation.OperationVersion*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Operation_ICoordinateOperation_OperationVersion" data-uid="OpenGis.Referencing.Operation.ICoordinateOperation.OperationVersion">
+    <span dir="auto">OperationVersion</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Operation/ICoordinateOperation.cs#L113"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the version of this coordinate transformation or point motion operation, or <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> if none.
+The version is an identification of the instantiation due to the stochastic nature of the parameters.
+It is mandatory when describing a transformation or point motion operation,
+and should not be supplied for a conversion.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;operationVersion&quot;, Obligation.Conditional, Specification.Iso19111)]
+string? OperationVersion { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="OpenGis_Referencing_Operation_ICoordinateOperation_SourceCrs_" data-uid="OpenGis.Referencing.Operation.ICoordinateOperation.SourceCrs*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Operation_ICoordinateOperation_SourceCrs" data-uid="OpenGis.Referencing.Operation.ICoordinateOperation.SourceCrs">
+    <span dir="auto">SourceCrs</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Operation/ICoordinateOperation.cs#L78"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the CRS from which coordinates are changed. May be <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> for
+<a class="xref" href="OpenGis.Referencing.Operation.ICoordinateOperationFactory.html#OpenGis_Referencing_Operation_ICoordinateOperationFactory_CreateDefiningConversion_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__OpenGis_Referencing_Operation_IOperationMethod_OpenGis_Parameter_IParameterValueGroup_">defining conversions</a>, but otherwise
+<em>should</em> be specified for other conversions and <em>shall</em> be specified for transformations
+and point motion operations.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;sourceCRS&quot;, Obligation.Conditional, Specification.Iso19111)]
+ICoordinateReferenceSystem? SourceCrs { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Crs.ICoordinateReferenceSystem.html">ICoordinateReferenceSystem</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_Operation_ICoordinateOperation_SourceCrs_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>ISO 19111 defines this property as optional for <a class="xref" href="OpenGis.Referencing.Operation.IConversion.html">IConversion</a> because the source CRS
+can be specified by <a class="xref" href="OpenGis.Referencing.Crs.IDerivedCrs.html#OpenGis_Referencing_Crs_IDerivedCrs_BaseCrs">BaseCrs</a> instead.
+However, GeoAPI recommends to provide a value even in the latter case.</p>
+</div>
+
+
+
+
+  <a id="OpenGis_Referencing_Operation_ICoordinateOperation_TargetCrs_" data-uid="OpenGis.Referencing.Operation.ICoordinateOperation.TargetCrs*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Operation_ICoordinateOperation_TargetCrs" data-uid="OpenGis.Referencing.Operation.ICoordinateOperation.TargetCrs">
+    <span dir="auto">TargetCrs</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Operation/ICoordinateOperation.cs#L92"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the CRS to which coordinates are changed. May be <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> for
+<a class="xref" href="OpenGis.Referencing.Operation.ICoordinateOperationFactory.html#OpenGis_Referencing_Operation_ICoordinateOperationFactory_CreateDefiningConversion_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__OpenGis_Referencing_Operation_IOperationMethod_OpenGis_Parameter_IParameterValueGroup_">defining conversions</a>, but otherwise
+<em>should</em> be specified for other conversions and <em>shall</em> be specified for transformations
+and point motion operations.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;targetCRS&quot;, Obligation.Conditional, Specification.Iso19111)]
+ICoordinateReferenceSystem? TargetCrs { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Crs.ICoordinateReferenceSystem.html">ICoordinateReferenceSystem</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_Operation_ICoordinateOperation_TargetCrs_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>ISO 19111 defines this property as optional for <a class="xref" href="OpenGis.Referencing.Operation.IConversion.html">IConversion</a> because the target CRS
+can be specified by the <a class="xref" href="OpenGis.Referencing.Crs.IDerivedCrs.html">IDerivedCrs</a> instance instead.
+However, GeoAPI recommends to provide a value even in the latter case.</p>
+</div>
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="OpenGis_Referencing_Operation_ICoordinateOperation_Transform_" data-uid="OpenGis.Referencing.Operation.ICoordinateOperation.Transform*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Operation_ICoordinateOperation_Transform_OpenGis_Coordinate_ICoordinateSet_" data-uid="OpenGis.Referencing.Operation.ICoordinateOperation.Transform(OpenGis.Coordinate.ICoordinateSet)">
+    <span dir="auto">Transform(ICoordinateSet)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Operation/ICoordinateOperation.cs#L170"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Changes coordinates from being referenced to the source CRS and/or epoch to being referenced
+to the target CRS and/or epoch.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;transform&quot;, Obligation.Mandatory, Specification.Iso19111)]
+ICoordinateSet Transform(ICoordinateSet data)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="OpenGis.Coordinate.ICoordinateSet.html">ICoordinateSet</a></dt>
+    <dd><p>The coordinates to change.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Coordinate.ICoordinateSet.html">ICoordinateSet</a></dt>
+    <dd><p>The result of changing coordinates.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_Operation_ICoordinateOperation_Transform_OpenGis_Coordinate_ICoordinateSet__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>
+The CRS and epoch (if any) of the given data <em>should</em> (see below) be equivalent to the
+<a class="xref" href="OpenGis.Referencing.Operation.ICoordinateOperation.html#OpenGis_Referencing_Operation_ICoordinateOperation_SourceCrs">source CRS</a> and source epoch of this operation. The CRS and epoch (if any) of the
+returned data <em>shall</em> be equivalent to the <a class="xref" href="OpenGis.Referencing.Operation.ICoordinateOperation.html#OpenGis_Referencing_Operation_ICoordinateOperation_TargetCrs">target CRS</a> and target epoch
+of this operation. The order of coordinate tuples <em>shall</em> be preserved.
+</p>
+<p>
+This method operates on coordinate tuples and does not deal with interpolation of geometry types.
+When a coordinate set is subjected to a coordinate operation, its geometry might or might not be preserved.
+</p>
+<p>
+<b>Implementation flexibility.</b> If the CRS and/or epoch of the given data are not equivalent to the source CRS
+and/or epoch of this coordinate operation, implementations can either throw an exception or automatically
+prepend an additional operation step.
+</p>
+<p>
+Implementations are free to compute the coordinate changes immediately or to delay the computation.
+For example, the coordinate changes may be computed on-the-fly during the enumeration of the returned set.
+In the latter case, invalid coordinates may not cause a <a class="xref" href="OpenGis.Referencing.Operation.TransformException.html">TransformException</a> to be thrown when this
+method is invoked, but instead cause the exception to be thrown later, typically during the enumeration.
+</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Coordinate.MismatchedCoordinateMetadataException.html">MismatchedCoordinateMetadataException</a></dt>
+    <dd><p>The CRS or epoch of the given data
+is not equivalent to the source of this operation, and the implementation does not adapt to it.</p>
+</dd>
+    <dt><a class="xref" href="OpenGis.Referencing.Operation.TransformException.html">TransformException</a></dt>
+    <dd><p>Some coordinates cannot be changed. Note that an absence of exception during
+this method call is not a guarantee that the coordinate changes succeeded, because implementations
+may have deferred the actual computation.</p>
+</dd>
+  </dl>
+
+
+
+  <h2 id="seealso">See Also</h2>
+  <div class="seealso">
+      <div><a class="xref" href="OpenGis.Referencing.IRegisterOperations.html#OpenGis_Referencing_IRegisterOperations_FindCoordinateOperation_System_String_">FindCoordinateOperation</a>(<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>)</div>
+      <div><a class="xref" href="OpenGis.Referencing.IRegisterOperations.html#OpenGis_Referencing_IRegisterOperations_FindCoordinateOperations_OpenGis_Referencing_Crs_ICoordinateReferenceSystem_OpenGis_Referencing_Crs_ICoordinateReferenceSystem_">FindCoordinateOperations</a>(<a class="xref" href="OpenGis.Referencing.Crs.ICoordinateReferenceSystem.html">ICoordinateReferenceSystem</a>, <a class="xref" href="OpenGis.Referencing.Crs.ICoordinateReferenceSystem.html">ICoordinateReferenceSystem</a>)</div>
+      <div><a class="xref" href="OpenGis.Referencing.Operation.ICoordinateOperationAuthorityFactory.html#OpenGis_Referencing_Operation_ICoordinateOperationAuthorityFactory_CreateFromCoordinateReferenceSystemCodes_System_String_System_String_">CreateFromCoordinateReferenceSystemCodes</a>(<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>)</div>
+  </div>
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          Copyright © 2026 Open Geospatial Consortium, Inc. Licensed under the Apache License, Version 2.0. Snapshot: may change at any time before release.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

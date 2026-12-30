@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Interface ICoordinateSystemAxis | GeoAPI for .NET (4.0-SNAPSHOT) </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Interface ICoordinateSystemAxis | GeoAPI for .NET (4.0-SNAPSHOT) ">
+      
+      <meta name="description" content="Definition of a coordinate system axis. Each axis is characterized by a unique combination of name, abbreviation, direction and unit.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/opengeospatial/geoapi/new/master/apiSpec/new?filename=OpenGis_Referencing_Cs_ICoordinateSystemAxis.md&amp;value=---%0Auid%3A%20OpenGis.Referencing.Cs.ICoordinateSystemAxis%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="GeoAPI for .NET">
+            GeoAPI for .NET
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="OpenGis.Referencing.Cs.ICoordinateSystemAxis">
+
+
+
+  <h1 id="OpenGis_Referencing_Cs_ICoordinateSystemAxis" data-uid="OpenGis.Referencing.Cs.ICoordinateSystemAxis" class="text-break">
+    <span dir="auto">Interface ICoordinateSystemAxis</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/ICoordinateSystemAxis.cs#L66"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">OpenGis</span>.<a class="xref" href="OpenGis.Referencing.html">Referencing</a>.<a class="xref" href="OpenGis.Referencing.Cs.html">Cs</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>OpenGis.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Definition of a coordinate system axis.
+Each axis is characterized by a unique combination of name, abbreviation, direction and unit.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;CoordinateSystemAxis&quot;, Specification.Iso19111)]
+public interface ICoordinateSystemAxis : IIdentifiedObject</code></pre>
+  </div>
+
+
+
+
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_NameKey">IIdentifiedObject.NameKey</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_AliasKey">IIdentifiedObject.AliasKey</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_IdentifiersKey">IIdentifiedObject.IdentifiersKey</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_DomainsKey">IIdentifiedObject.DomainsKey</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_RemarksKey">IIdentifiedObject.RemarksKey</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Name">IIdentifiedObject.Name</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Aliases">IIdentifiedObject.Aliases</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Identifiers">IIdentifiedObject.Identifiers</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Domains">IIdentifiedObject.Domains</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Remarks">IIdentifiedObject.Remarks</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_ToWkt">IIdentifiedObject.ToWkt()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+  <h2 id="OpenGis_Referencing_Cs_ICoordinateSystemAxis_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>
+<b>Axis name.</b> Usage of coordinate system axis names is constrained by geodetic custom in a number of cases,
+depending mainly on the coordinate reference system type. These constraints are shown below.
+This constraint works in two directions; for example the names "geodetic latitude" and "geodetic longitude"
+shall be used to designate the coordinate axis names associated with a geographic coordinate reference system.
+Conversely, these names shall not be used in any other context.
+</p>
+<table><thead><tr><th class="term">CS and CRS</th><th class="description">Permitted coordinate system axis names</th></tr></thead><tbody><tr><td class="term">Cartesian CS, geodetic CRS</td><td class="description">"geocentric X", "geocentric Y", "geocentric Z"</td></tr><tr><td class="term">Cartesian CS, projected CRS</td><td class="description">"easting" or "westing", "northing" or "southing", "ellipsoidal height" (if 3D)</td></tr><tr><td class="term">Ellipsoidal CS, geographic CRS</td><td class="description">"geodetic latitude", "geodetic longitude", "ellipsoidal height" (if 3D)</td></tr><tr><td class="term">Spherical CS, geodetic CRS</td><td class="description">"spherical latitude", "spherical longitude", "geocentric radius" (if 3D)</td></tr><tr><td class="term">Spherical CS, geodetic CRS</td><td class="description">"geocentric latitude", "geodetic longitude", "geocentric radius" (if 3D)</td></tr><tr><td class="term">Spherical CS, geodetic CRS</td><td class="description">"geocentric co-latitude", "geodetic longitude", "geocentric radius" (if 3D)</td></tr><tr><td class="term">Vertical CS, vertical CRS</td><td class="description">"depth" or "gravity-related height"</td></tr></tbody></table>
+<p>
+Parametric, temporal and engineering coordinate reference systems may make use of names specific
+to the local context or custom and are therefore not included as constraints in the above list.
+</p>
+<p>
+<b>Axis direction.</b> The <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html#OpenGis_Referencing_Cs_ICoordinateSystemAxis_Direction">direction</a> of the coordinate axes is often only approximate.
+Two geographic coordinate reference systems will make use of the same ellipsoidal coordinate system.
+These coordinate systems are associated with the planet through two different geodetic reference frames,
+which may lead to the two systems being slightly rotated with respect to each other.
+</p>
+</div>
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="OpenGis_Referencing_Cs_ICoordinateSystemAxis_Abbreviation_" data-uid="OpenGis.Referencing.Cs.ICoordinateSystemAxis.Abbreviation*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Cs_ICoordinateSystemAxis_Abbreviation" data-uid="OpenGis.Referencing.Cs.ICoordinateSystemAxis.Abbreviation">
+    <span dir="auto">Abbreviation</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/ICoordinateSystemAxis.cs#L74"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the abbreviation used for this coordinate system axis.
+This abbreviation is also used to identify the coordinates in coordinate tuple.
+Examples are &quot;X&quot; and &quot;Y&quot;.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;axisAbbrev&quot;, Obligation.Mandatory, Specification.Iso19111)]
+string Abbreviation { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="OpenGis_Referencing_Cs_ICoordinateSystemAxis_Direction_" data-uid="OpenGis.Referencing.Cs.ICoordinateSystemAxis.Direction*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Cs_ICoordinateSystemAxis_Direction" data-uid="OpenGis.Referencing.Cs.ICoordinateSystemAxis.Direction">
+    <span dir="auto">Direction</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/ICoordinateSystemAxis.cs#L97"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the direction of this coordinate system axis. In the case of Cartesian projected
+coordinates, this is the direction of this coordinate system axis locally.
+Examples: <a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html#OpenGis_Referencing_Cs_AxisDirection_North">North</a> or <a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html#OpenGis_Referencing_Cs_AxisDirection_South">South</a>,
+<a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html#OpenGis_Referencing_Cs_AxisDirection_East">East</a> or <a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html#OpenGis_Referencing_Cs_AxisDirection_West">West</a>,
+<a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html#OpenGis_Referencing_Cs_AxisDirection_Up">Up</a> or <a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html#OpenGis_Referencing_Cs_AxisDirection_Down">Down</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;axisDirection&quot;, Obligation.Mandatory, Specification.Iso19111)]
+AxisDirection Direction { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_Cs_ICoordinateSystemAxis_Direction_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>
+Within any set of coordinate system axes, only one of each pair of terms can be used.
+For planet-fixed coordinate reference systems, this direction is often approximate
+and intended to provide a human interpretable meaning to the axis.
+When a geodetic reference frame is used, the precise directions of the axes may therefore
+vary slightly from this approximate direction.
+</p>
+<p>
+Note that an engineering CRS often requires specific descriptions of the directions
+of its coordinate system axes.
+</p>
+</div>
+
+
+
+
+  <a id="OpenGis_Referencing_Cs_ICoordinateSystemAxis_MaximumValue_" data-uid="OpenGis.Referencing.Cs.ICoordinateSystemAxis.MaximumValue*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Cs_ICoordinateSystemAxis_MaximumValue" data-uid="OpenGis.Referencing.Cs.ICoordinateSystemAxis.MaximumValue">
+    <span dir="auto">MaximumValue</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/ICoordinateSystemAxis.cs#L126"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the maximum value normally allowed for this axis, in the <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html#OpenGis_Referencing_Cs_ICoordinateSystemAxis_Unit">unit of measure for the axis</a>.
+If there is no maximum value, then this property is <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double.positiveinfinity">PositiveInfinity</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;maximumValue&quot;, Obligation.Optional, Specification.Iso19111)]
+double MaximumValue { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="OpenGis_Referencing_Cs_ICoordinateSystemAxis_MinimumValue_" data-uid="OpenGis.Referencing.Cs.ICoordinateSystemAxis.MinimumValue*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Cs_ICoordinateSystemAxis_MinimumValue" data-uid="OpenGis.Referencing.Cs.ICoordinateSystemAxis.MinimumValue">
+    <span dir="auto">MinimumValue</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/ICoordinateSystemAxis.cs#L119"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the minimum value normally allowed for this axis, in the <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html#OpenGis_Referencing_Cs_ICoordinateSystemAxis_Unit">unit of measure for the axis</a>.
+If there is no minimum value, then this property is <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double.negativeinfinity">NegativeInfinity</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;minimumValue&quot;, Obligation.Optional, Specification.Iso19111)]
+double MinimumValue { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="OpenGis_Referencing_Cs_ICoordinateSystemAxis_RangeMeaning_" data-uid="OpenGis.Referencing.Cs.ICoordinateSystemAxis.RangeMeaning*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Cs_ICoordinateSystemAxis_RangeMeaning" data-uid="OpenGis.Referencing.Cs.ICoordinateSystemAxis.RangeMeaning">
+    <span dir="auto">RangeMeaning</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/ICoordinateSystemAxis.cs#L138"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the meaning of the axis value range specified by the minimum and maximum values,
+or <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> if none.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;rangeMeaning&quot;, Obligation.Conditional, Specification.Iso19111)]
+RangeMeaning? RangeMeaning { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.RangeMeaning.html">RangeMeaning</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_Cs_ICoordinateSystemAxis_RangeMeaning_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>This property shall be omitted when both minimum and maximum values are omitted.
+It may be included when minimum and/or maximum values are included.
+If this property is omitted when minimum or maximum values are included, the meaning is unspecified.</p>
+</div>
+
+
+
+
+  <a id="OpenGis_Referencing_Cs_ICoordinateSystemAxis_Unit_" data-uid="OpenGis.Referencing.Cs.ICoordinateSystemAxis.Unit*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Cs_ICoordinateSystemAxis_Unit" data-uid="OpenGis.Referencing.Cs.ICoordinateSystemAxis.Unit">
+    <span dir="auto">Unit</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/ICoordinateSystemAxis.cs#L112"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the unit of measure used for this coordinate system axis.
+The value of a coordinate in a coordinate tuple shall be recorded using this unit of measure,
+whenever those coordinates use a coordinate reference system that uses a coordinate system
+that uses this axis.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;axisUnitID&quot;, Obligation.Conditional, Specification.Iso19111)]
+IUnitOfMeasure? Unit { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.Measure.IUnitOfMeasure.html">IUnitOfMeasure</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_Cs_ICoordinateSystemAxis_Unit_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>This property may be <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> if this axis is part of an ordinal CS
+(a coordinate system in which axes use <a class="xref" href="OpenGis.Referencing.Cs.CoordinateDataType.html#OpenGis_Referencing_Cs_CoordinateDataType_Integer">integer values</a>)
+and in the case of an <a class="xref" href="OpenGis.Referencing.Cs.ITemporalCs.html">ITemporalCs</a> using <a class="xref" href="OpenGis.Referencing.Cs.CoordinateDataType.html#OpenGis_Referencing_Cs_CoordinateDataType_DateTime">date-time</a>.
+This property is mandatory for all other cases.</p>
+</div>
+
+
+
+
+  <h2 id="seealso">See Also</h2>
+  <div class="seealso">
+      <div><a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystem.html">ICoordinateSystem</a></div>
+      <div><a class="xref" href="OpenGis.Referencing.Cs.ICsAuthorityFactory.html#OpenGis_Referencing_Cs_ICsAuthorityFactory_CreateCoordinateSystemAxis_System_String_">CreateCoordinateSystemAxis</a>(<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>)</div>
+      <div><a class="xref" href="OpenGis.Referencing.Cs.ICsFactory.html#OpenGis_Referencing_Cs_ICsFactory_CreateCoordinateSystemAxis_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__System_String_OpenGis_Referencing_Cs_AxisDirection_OpenGis_Util_Measure_IUnitOfMeasure_">CreateCoordinateSystemAxis</a>(<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2">IReadOnlyDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>&gt;, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a>, <a class="xref" href="OpenGis.Util.Measure.IUnitOfMeasure.html">IUnitOfMeasure</a>)</div>
+  </div>
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          Copyright © 2026 Open Geospatial Consortium, Inc. Licensed under the Apache License, Version 2.0. Snapshot: may change at any time before release.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

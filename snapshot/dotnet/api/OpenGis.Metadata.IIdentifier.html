@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Interface IIdentifier | GeoAPI for .NET (4.0-SNAPSHOT) </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Interface IIdentifier | GeoAPI for .NET (4.0-SNAPSHOT) ">
+      
+      <meta name="description" content="Value uniquely identifying an object within a namespace.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/opengeospatial/geoapi/new/master/apiSpec/new?filename=OpenGis_Metadata_IIdentifier.md&amp;value=---%0Auid%3A%20OpenGis.Metadata.IIdentifier%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="GeoAPI for .NET">
+            GeoAPI for .NET
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="OpenGis.Metadata.IIdentifier">
+
+
+
+  <h1 id="OpenGis_Metadata_IIdentifier" data-uid="OpenGis.Metadata.IIdentifier" class="text-break">
+    <span dir="auto">Interface IIdentifier</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Metadata/IIdentifier.cs#L32"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">OpenGis</span>.<a class="xref" href="OpenGis.Metadata.html">Metadata</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>OpenGis.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Value uniquely identifying an object within a namespace.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Classifier(Stereotype.DataType)]
+[Uml(&quot;MD_Identifier&quot;, Specification.Iso19115)]
+public interface IIdentifier</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+  <h2 id="OpenGis_Metadata_IIdentifier_examples">Examples</h2>
+  <p>For the WGS 84 geographic coordinate reference system, <a class="xref" href="OpenGis.Metadata.IIdentifier.html#OpenGis_Metadata_IIdentifier_Code">Code</a> is <code>&quot;4326&quot;</code>,
+<a class="xref" href="OpenGis.Metadata.IIdentifier.html#OpenGis_Metadata_IIdentifier_CodeSpace">CodeSpace</a> is <code>&quot;EPSG&quot;</code>, <a class="xref" href="OpenGis.Metadata.IIdentifier.html#OpenGis_Metadata_IIdentifier_Description">Description</a> is <code>&quot;WGS 84&quot;</code>
+and <a class="xref" href="OpenGis.Metadata.IIdentifier.html#OpenGis_Metadata_IIdentifier_Authority">Authority</a> is the IOGP geodetic committee.</p>
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="OpenGis_Metadata_IIdentifier_AuthorityKey" data-uid="OpenGis.Metadata.IIdentifier.AuthorityKey">
+    <span dir="auto">AuthorityKey</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Metadata/IIdentifier.cs#L40"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Key for the <code>&quot;authority&quot;</code> property to be given to the object factory <code>Create(…)</code> methods.
+It sets the value to be returned by <a class="xref" href="OpenGis.Metadata.IIdentifier.html#OpenGis_Metadata_IIdentifier_Authority">Authority</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string AuthorityKey = &quot;authority&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Metadata_IIdentifier_CodeKey" data-uid="OpenGis.Metadata.IIdentifier.CodeKey">
+    <span dir="auto">CodeKey</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Metadata/IIdentifier.cs#L46"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Key for the <code>&quot;code&quot;</code> property to be given to the object factory <code>Create(…)</code> methods.
+It sets the value to be returned by <a class="xref" href="OpenGis.Metadata.IIdentifier.html#OpenGis_Metadata_IIdentifier_Code">Code</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string CodeKey = &quot;code&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Metadata_IIdentifier_CodeSpaceKey" data-uid="OpenGis.Metadata.IIdentifier.CodeSpaceKey">
+    <span dir="auto">CodeSpaceKey</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Metadata/IIdentifier.cs#L52"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Key for the <code>&quot;codespace&quot;</code> property to be given to the object factory <code>Create(…)</code> methods.
+It sets the value to be returned by <a class="xref" href="OpenGis.Metadata.IIdentifier.html#OpenGis_Metadata_IIdentifier_CodeSpace">CodeSpace</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string CodeSpaceKey = &quot;codespace&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Metadata_IIdentifier_DescriptionKey" data-uid="OpenGis.Metadata.IIdentifier.DescriptionKey">
+    <span dir="auto">DescriptionKey</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Metadata/IIdentifier.cs#L64"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Key for the <code>&quot;description&quot;</code> property to be given to the object factory <code>Create(…)</code> methods.
+It sets the value to be returned by <a class="xref" href="OpenGis.Metadata.IIdentifier.html#OpenGis_Metadata_IIdentifier_Description">Description</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string DescriptionKey = &quot;description&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Metadata_IIdentifier_VersionKey" data-uid="OpenGis.Metadata.IIdentifier.VersionKey">
+    <span dir="auto">VersionKey</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Metadata/IIdentifier.cs#L58"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Key for the <code>&quot;version&quot;</code> property to be given to the object factory <code>Create(…)</code> methods.
+It sets the value to be returned by <a class="xref" href="OpenGis.Metadata.IIdentifier.html#OpenGis_Metadata_IIdentifier_Version">Version</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string VersionKey = &quot;version&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="OpenGis_Metadata_IIdentifier_Authority_" data-uid="OpenGis.Metadata.IIdentifier.Authority*" data-overload></a>
+
+  <h3 id="OpenGis_Metadata_IIdentifier_Authority" data-uid="OpenGis.Metadata.IIdentifier.Authority">
+    <span dir="auto">Authority</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Metadata/IIdentifier.cs#L70"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the person or party responsible for maintenance of the namespace,
+or <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> if none.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;authority&quot;, Obligation.Optional, Specification.Iso19115)]
+ICitation? Authority { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Metadata.Citation.ICitation.html">ICitation</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="OpenGis_Metadata_IIdentifier_Code_" data-uid="OpenGis.Metadata.IIdentifier.Code*" data-overload></a>
+
+  <h3 id="OpenGis_Metadata_IIdentifier_Code" data-uid="OpenGis.Metadata.IIdentifier.Code">
+    <span dir="auto">Code</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Metadata/IIdentifier.cs#L78"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the alphanumeric value identifying an instance in the namespace.
+It should avoid characters that are not legal in URLs.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;code&quot;, Obligation.Mandatory, Specification.Iso19115)]
+string Code { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+  <h4 class="section" id="OpenGis_Metadata_IIdentifier_Code_examples">Examples</h4>
+  <p><code>&quot;4326&quot;</code>.</p>
+
+
+
+
+
+
+  <a id="OpenGis_Metadata_IIdentifier_CodeSpace_" data-uid="OpenGis.Metadata.IIdentifier.CodeSpace*" data-overload></a>
+
+  <h3 id="OpenGis_Metadata_IIdentifier_CodeSpace" data-uid="OpenGis.Metadata.IIdentifier.CodeSpace">
+    <span dir="auto">CodeSpace</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Metadata/IIdentifier.cs#L85"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the identifier or namespace in which the code is valid, or <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> if none.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;codeSpace&quot;, Obligation.Optional, Specification.Iso19115)]
+string? CodeSpace { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+  <h4 class="section" id="OpenGis_Metadata_IIdentifier_CodeSpace_examples">Examples</h4>
+  <p><code>&quot;EPSG&quot;</code>.</p>
+
+
+
+
+
+
+  <a id="OpenGis_Metadata_IIdentifier_Description_" data-uid="OpenGis.Metadata.IIdentifier.Description*" data-overload></a>
+
+  <h3 id="OpenGis_Metadata_IIdentifier_Description" data-uid="OpenGis.Metadata.IIdentifier.Description">
+    <span dir="auto">Description</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Metadata/IIdentifier.cs#L101"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the natural language description of the meaning of the code value, or <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> if none.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;description&quot;, Obligation.Optional, Specification.Iso19115)]
+IInternationalString? Description { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.IInternationalString.html">IInternationalString</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+  <h4 class="section" id="OpenGis_Metadata_IIdentifier_Description_examples">Examples</h4>
+  <p>For code space <code>&quot;EPSG&quot;</code> and code <code>&quot;4326&quot;</code>, the description can be &quot;WGS 84&quot;.</p>
+
+
+
+
+
+
+  <a id="OpenGis_Metadata_IIdentifier_Version_" data-uid="OpenGis.Metadata.IIdentifier.Version*" data-overload></a>
+
+  <h3 id="OpenGis_Metadata_IIdentifier_Version" data-uid="OpenGis.Metadata.IIdentifier.Version">
+    <span dir="auto">Version</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Metadata/IIdentifier.cs#L94"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the version identifier for the namespace, as specified by the code authority,
+or <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> if none.
+When appropriate, the edition is identified by the effective date, coded using ISO 8601 date format.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;version&quot;, Obligation.Optional, Specification.Iso19115)]
+string? Version { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+  <h4 class="section" id="OpenGis_Metadata_IIdentifier_Version_examples">Examples</h4>
+  <p>The version of the underlying EPSG database.</p>
+
+
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          Copyright © 2026 Open Geospatial Consortium, Inc. Licensed under the Apache License, Version 2.0. Snapshot: may change at any time before release.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

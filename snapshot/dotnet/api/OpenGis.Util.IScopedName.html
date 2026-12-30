@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Interface IScopedName | GeoAPI for .NET (4.0-SNAPSHOT) </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Interface IScopedName | GeoAPI for .NET (4.0-SNAPSHOT) ">
+      
+      <meta name="description" content="A composite of an  (as head) for locating another namespace, and an  (as tail) valid in that namespace.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/opengeospatial/geoapi/new/master/apiSpec/new?filename=OpenGis_Util_IScopedName.md&amp;value=---%0Auid%3A%20OpenGis.Util.IScopedName%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="GeoAPI for .NET">
+            GeoAPI for .NET
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="OpenGis.Util.IScopedName">
+
+
+
+  <h1 id="OpenGis_Util_IScopedName" data-uid="OpenGis.Util.IScopedName" class="text-break">
+    <span dir="auto">Interface IScopedName</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Util/IScopedName.cs#L47"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">OpenGis</span>.<a class="xref" href="OpenGis.Util.html">Util</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>OpenGis.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>A composite of an <a class="xref" href="OpenGis.Util.ILocalName.html">ILocalName</a> (as head) for locating another namespace,
+and an <a class="xref" href="OpenGis.Util.IGenericName.html">IGenericName</a> (as tail) valid in that namespace.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;ScopedName&quot;, Specification.Iso19103)]
+public interface IScopedName : IGenericName, IComparable&lt;IGenericName&gt;</code></pre>
+  </div>
+
+
+
+
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="OpenGis.Util.IGenericName.html#OpenGis_Util_IGenericName_Scope">IGenericName.Scope</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Util.IGenericName.html#OpenGis_Util_IGenericName_Depth">IGenericName.Depth</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Util.IGenericName.html#OpenGis_Util_IGenericName_ParsedNames">IGenericName.ParsedNames</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Util.IGenericName.html#OpenGis_Util_IGenericName_Tip">IGenericName.Tip</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Util.IGenericName.html#OpenGis_Util_IGenericName_ToFullyQualifiedName">IGenericName.ToFullyQualifiedName()</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Util.IGenericName.html#OpenGis_Util_IGenericName_Push_OpenGis_Util_IGenericName_">IGenericName.Push(IGenericName)</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Util.IGenericName.html#OpenGis_Util_IGenericName_ToInternationalString">IGenericName.ToInternationalString()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.icomparable-1.compareto">IComparable&lt;IGenericName&gt;.CompareTo(IGenericName)</a>
+    </div>
+  </dd></dl>
+
+
+
+
+  <h2 id="OpenGis_Util_IScopedName_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>
+For example, if this name is <code>"org.opengis.util.Record"</code>, then the <a class="xref" href="OpenGis.Util.IScopedName.html#OpenGis_Util_IScopedName_Head">Head</a> is <code>"org"</code>,
+the <a class="xref" href="OpenGis.Util.IScopedName.html#OpenGis_Util_IScopedName_Tail">Tail</a> is <code>"opengis.util.Record"</code>, the <a class="xref" href="OpenGis.Util.IScopedName.html#OpenGis_Util_IScopedName_Path">Path</a> is <code>"org.opengis.util"</code>
+and the <a class="xref" href="OpenGis.Util.IGenericName.html#OpenGis_Util_IGenericName_Tip">Tip</a> is <code>"Record"</code>.
+</p>
+<p>
+This definition allows for iteration. The tail may be either a local name or another scoped name.
+If it is a scoped name, then another step towards a remote local name is taken.
+In this way, a scoped name may represent an arbitrarily distant local name simply by the number of times
+the <a class="xref" href="OpenGis.Util.IScopedName.html#OpenGis_Util_IScopedName_Tail">Tail</a> property evaluates to a scoped name before finally terminating on a local name.
+</p>
+<p>
+A scoped name is the means by which fully qualified names are expressed. However, a scoped name is not,
+in itself, what is commonly thought of as a <i>fully qualified</i> name: it is one link in the chain,
+not the entire chain. A scoped name is a fully qualified name only if its
+<a class="xref" href="OpenGis.Util.IGenericName.html#OpenGis_Util_IGenericName_Scope">scope</a> is <a class="xref" href="OpenGis.Util.INameSpace.html#OpenGis_Util_INameSpace_IsGlobal">global</a>.
+</p>
+</div>
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="OpenGis_Util_IScopedName_Head_" data-uid="OpenGis.Util.IScopedName.Head*" data-overload></a>
+
+  <h3 id="OpenGis_Util_IScopedName_Head" data-uid="OpenGis.Util.IScopedName.Head">
+    <span dir="auto">Head</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Util/IScopedName.cs#L56"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the first element in the sequence of <a class="xref" href="OpenGis.Util.IGenericName.html#OpenGis_Util_IGenericName_ParsedNames">parsed names</a>.
+The head element must exist in the same <a class="xref" href="OpenGis.Util.INameSpace.html">namespace</a> as this scoped name.
+In other words, <code>Head.Scope</code> must be equal to <code>this.Scope</code>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;head&quot;, Obligation.Mandatory, Specification.Iso19103)]
+ILocalName Head { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.ILocalName.html">ILocalName</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+  <h4 class="section" id="OpenGis_Util_IScopedName_Head_examples">Examples</h4>
+  <p>If this name is <code>&quot;org.opengis.util.Record&quot;</code>, then the head is <code>&quot;org&quot;</code>.</p>
+
+
+
+
+
+
+  <a id="OpenGis_Util_IScopedName_Path_" data-uid="OpenGis.Util.IScopedName.Path*" data-overload></a>
+
+  <h3 id="OpenGis_Util_IScopedName_Path" data-uid="OpenGis.Util.IScopedName.Path">
+    <span dir="auto">Path</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Util/IScopedName.cs#L79"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets every element in the sequence of <a class="xref" href="OpenGis.Util.IGenericName.html#OpenGis_Util_IGenericName_ParsedNames">parsed names</a>
+except for the <a class="xref" href="OpenGis.Util.IGenericName.html#OpenGis_Util_IGenericName_Tip">tip</a>. In other words, <code>Path.ParsedNames</code> is equal to
+<code>this.ParsedNames</code> without its last element.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">IGenericName Path { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.IGenericName.html">IGenericName</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="OpenGis_Util_IScopedName_Path_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>GeoAPI departure (ease of use): this property is not part of the ISO specification.
+It has been added as a complement of the ISO <code>tail</code> property.</p>
+</div>
+
+
+
+
+  <a id="OpenGis_Util_IScopedName_Tail_" data-uid="OpenGis.Util.IScopedName.Tail*" data-overload></a>
+
+  <h3 id="OpenGis_Util_IScopedName_Tail" data-uid="OpenGis.Util.IScopedName.Tail">
+    <span dir="auto">Tail</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Util/IScopedName.cs#L67"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets every element in the sequence of <a class="xref" href="OpenGis.Util.IGenericName.html#OpenGis_Util_IGenericName_ParsedNames">parsed names</a>
+except for the <a class="xref" href="OpenGis.Util.IScopedName.html#OpenGis_Util_IScopedName_Head">Head</a>. In other words, <code>Tail.ParsedNames</code> is equal to
+<code>this.ParsedNames</code> without its first element.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;tail&quot;, Obligation.Mandatory, Specification.Iso19103)]
+IGenericName Tail { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.IGenericName.html">IGenericName</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="OpenGis_Util_IScopedName_ToString_" data-uid="OpenGis.Util.IScopedName.ToString*" data-overload></a>
+
+  <h3 id="OpenGis_Util_IScopedName_ToString" data-uid="OpenGis.Util.IScopedName.ToString">
+    <span dir="auto">ToString()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Util/IScopedName.cs#L90"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns a culture-independent string representation of this scoped name.
+This method encapsulates the domain logic which formats the <a class="xref" href="OpenGis.Util.IGenericName.html#OpenGis_Util_IGenericName_ParsedNames">parsed names</a>
+into a legal string representation of the name. There will be variants on this theme.
+XML aficionados may require URIs. For .NET types, a dotted notation is more appropriate,
+for C++, a double colon, for directories, a forward or reverse slash, and for coordinate reference systems,
+it will depend on the mode of expression: URN or <code>Authority:Identifier</code> notation.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;scopedName&quot;, Obligation.Mandatory, Specification.Iso19103)]
+string ToString()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The culture-independent string representation of this name.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          Copyright © 2026 Open Geospatial Consortium, Inc. Licensed under the Apache License, Version 2.0. Snapshot: may change at any time before release.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

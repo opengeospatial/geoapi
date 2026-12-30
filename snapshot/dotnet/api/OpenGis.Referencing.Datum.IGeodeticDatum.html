@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Interface IGeodeticDatum | GeoAPI for .NET (4.0-SNAPSHOT) </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Interface IGeodeticDatum | GeoAPI for .NET (4.0-SNAPSHOT) ">
+      
+      <meta name="description" content="Position, scale and orientation of a geocentric Cartesian 3D coordinate system relative to the planet. It may also identify a defined ellipsoid (or sphere) that approximates the shape of the planet and which is centred on and aligned to this geocentric coordinate system.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/opengeospatial/geoapi/new/master/apiSpec/new?filename=OpenGis_Referencing_Datum_IGeodeticDatum.md&amp;value=---%0Auid%3A%20OpenGis.Referencing.Datum.IGeodeticDatum%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="GeoAPI for .NET">
+            GeoAPI for .NET
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="OpenGis.Referencing.Datum.IGeodeticDatum">
+
+
+
+  <h1 id="OpenGis_Referencing_Datum_IGeodeticDatum" data-uid="OpenGis.Referencing.Datum.IGeodeticDatum" class="text-break">
+    <span dir="auto">Interface IGeodeticDatum</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Datum/IGeodeticDatum.cs#L32"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">OpenGis</span>.<a class="xref" href="OpenGis.Referencing.html">Referencing</a>.<a class="xref" href="OpenGis.Referencing.Datum.html">Datum</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>OpenGis.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Position, scale and orientation of a geocentric Cartesian 3D coordinate system relative to the planet.
+It may also identify a defined ellipsoid (or sphere) that approximates the shape of the planet
+and which is centred on and aligned to this geocentric coordinate system.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;GeodeticReferenceFrame&quot;, Specification.Iso19111)]
+public interface IGeodeticDatum : IDatum, IIdentifiedObject</code></pre>
+  </div>
+
+
+
+
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.Datum.IDatum.html#OpenGis_Referencing_Datum_IDatum_AnchorDefinitionKey">IDatum.AnchorDefinitionKey</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.Datum.IDatum.html#OpenGis_Referencing_Datum_IDatum_AnchorEpochKey">IDatum.AnchorEpochKey</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.Datum.IDatum.html#OpenGis_Referencing_Datum_IDatum_PublicationDateKey">IDatum.PublicationDateKey</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.Datum.IDatum.html#OpenGis_Referencing_Datum_IDatum_ConventionalRSKey">IDatum.ConventionalRSKey</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.Datum.IDatum.html#OpenGis_Referencing_Datum_IDatum_AnchorDefinition">IDatum.AnchorDefinition</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.Datum.IDatum.html#OpenGis_Referencing_Datum_IDatum_ConventionalRS">IDatum.ConventionalRS</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_NameKey">IIdentifiedObject.NameKey</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_AliasKey">IIdentifiedObject.AliasKey</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_IdentifiersKey">IIdentifiedObject.IdentifiersKey</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_DomainsKey">IIdentifiedObject.DomainsKey</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_RemarksKey">IIdentifiedObject.RemarksKey</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Name">IIdentifiedObject.Name</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Aliases">IIdentifiedObject.Aliases</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Identifiers">IIdentifiedObject.Identifiers</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Domains">IIdentifiedObject.Domains</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Remarks">IIdentifiedObject.Remarks</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_ToWkt">IIdentifiedObject.ToWkt()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="OpenGis_Referencing_Datum_IGeodeticDatum_Ellipsoid_" data-uid="OpenGis.Referencing.Datum.IGeodeticDatum.Ellipsoid*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Datum_IGeodeticDatum_Ellipsoid" data-uid="OpenGis.Referencing.Datum.IGeodeticDatum.Ellipsoid">
+    <span dir="auto">Ellipsoid</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Datum/IGeodeticDatum.cs#L52"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets an approximation of the surface of the geoid.
+May be <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> if this frame is not used with ellipsoidal coordinate systems.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;ellipsoid&quot;, Obligation.Conditional, Specification.Iso19111)]
+IEllipsoid Ellipsoid { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Datum.IEllipsoid.html">IEllipsoid</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_Datum_IGeodeticDatum_Ellipsoid_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>
+Because of the area for which the approximation is valid — traditionally regionally, but with the advent of
+satellite positioning often globally — the ellipsoid is typically associated with geographic and projected CRS.
+</p>
+<p>
+If the CRS using this frame is associated to an <a class="xref" href="OpenGis.Referencing.Cs.IEllipsoidalCs.html">IEllipsoidalCs</a>, then the ellipsoid is mandatory.
+This is the case of all geographic CRS. But if the CRS is associated to an <a class="xref" href="OpenGis.Referencing.Cs.ICartesianCs.html">ICartesianCs</a> or
+<a class="xref" href="OpenGis.Referencing.Cs.ISphericalCs.html">ISphericalCs</a>, then the ellipsoid is optional and this property may be <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a>
+despite its non-nullable type. However, if there is a recommended reference ellipsoid for the reference frame,
+then it is advised to return that ellipsoid.
+</p>
+</div>
+
+
+
+
+  <a id="OpenGis_Referencing_Datum_IGeodeticDatum_PrimeMeridian_" data-uid="OpenGis.Referencing.Datum.IGeodeticDatum.PrimeMeridian*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Datum_IGeodeticDatum_PrimeMeridian" data-uid="OpenGis.Referencing.Datum.IGeodeticDatum.PrimeMeridian">
+    <span dir="auto">PrimeMeridian</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Datum/IGeodeticDatum.cs#L59"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the origin from which longitude values are specified.
+Most geodetic reference frames use Greenwich as their prime meridian.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;primeMeridian&quot;, Obligation.Mandatory, Specification.Iso19111)]
+IPrimeMeridian PrimeMeridian { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Datum.IPrimeMeridian.html">IPrimeMeridian</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 id="seealso">See Also</h2>
+  <div class="seealso">
+      <div><a class="xref" href="OpenGis.Referencing.Datum.IEllipsoid.html">IEllipsoid</a></div>
+      <div><a class="xref" href="OpenGis.Referencing.Datum.IPrimeMeridian.html">IPrimeMeridian</a></div>
+      <div><a class="xref" href="OpenGis.Referencing.Datum.IDatumAuthorityFactory.html#OpenGis_Referencing_Datum_IDatumAuthorityFactory_CreateGeodeticDatum_System_String_">CreateGeodeticDatum</a>(<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>)</div>
+      <div><a class="xref" href="OpenGis.Referencing.Datum.IDatumFactory.html#OpenGis_Referencing_Datum_IDatumFactory_CreateGeodeticDatum_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__OpenGis_Referencing_Datum_IEllipsoid_OpenGis_Referencing_Datum_IPrimeMeridian_">CreateGeodeticDatum</a>(<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2">IReadOnlyDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>&gt;, <a class="xref" href="OpenGis.Referencing.Datum.IEllipsoid.html">IEllipsoid</a>, <a class="xref" href="OpenGis.Referencing.Datum.IPrimeMeridian.html">IPrimeMeridian</a>)</div>
+  </div>
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          Copyright © 2026 Open Geospatial Consortium, Inc. Licensed under the Apache License, Version 2.0. Snapshot: may change at any time before release.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
