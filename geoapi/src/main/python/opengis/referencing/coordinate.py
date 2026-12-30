@@ -74,7 +74,7 @@ class CoordinateMetadata(ABC):
 
     @property
     @abstractmethod
-    def coordinate_referencea_system(self) -> crs.CoordinateReferenceSystem:
+    def coordinate_reference_system(self) -> crs.CoordinateReferenceSystem:
         """
         Identifier of the coordinate reference system to which a coordinate
         set is referenced.

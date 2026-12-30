@@ -40,7 +40,7 @@ import static org.opengis.annotation.Specification.*;
  * @see DatumAuthorityFactory#createGeodeticDatum(String)
  * @see DatumFactory#createGeodeticDatum(Map, Ellipsoid, PrimeMeridian)
  */
-@UML(identifier="GeodeticReferenceFram", specification=ISO_19111)
+@UML(identifier="GeodeticReferenceFrame", specification=ISO_19111)
 public interface GeodeticDatum extends Datum {
     /**
      * Returns an approximation of the surface of the geoid.
