@@ -64,8 +64,6 @@ public sealed class UmlMappingTest
         "ValueClass=GC_ParameterInfo.type:M@Ogc01004, ValueType=DQM_Parameter.valueType:M@Iso19157")]
     [InlineData(typeof(IParameterDescriptorGroup), "OperationParameterGroup@Iso19111", null,
         "Descriptors=parameter:M")]
-    [InlineData(typeof(IParameterDescriptor<>), "none", null,
-        "ValueClass=GC_ParameterInfo.type:M@Ogc01004")]
     [InlineData(typeof(IParameterValue), "OperationParameterValue@Iso19111", Stereotype.Union,
         "BooleanValue=ParameterValue.booleanValue:C, Descriptor=parameter:M, " +
         "DoubleValue=ParameterValue.value:C, DoubleValueList=ParameterValue.valueList:C, " +
@@ -74,8 +72,6 @@ public sealed class UmlMappingTest
         "ValueFile=ParameterValue.valueFile:C")]
     [InlineData(typeof(IParameterValueGroup), "ParameterValueGroup@Iso19111", null,
         "Descriptor=group:M, Values=parameterValue:M")]
-    [InlineData(typeof(IParameterValue<>), "none", null,
-        "Descriptor=parameter:M@Iso19111")]
     [InlineData(typeof(InvalidParameterNameException), "GC_InvalidParameterName@Ogc01004", null,
         "")]
     [InlineData(typeof(InvalidParameterValueException), "GC_InvalidParameterValue@Ogc01004", null,
@@ -169,7 +165,7 @@ public sealed class UmlMappingTest
         "SemiMedianAxis=semiMedianAxis:O, SemiMinorAxis=secondDefiningParameter.semiMinorAxis:C")]
     [InlineData(typeof(IEngineeringDatum), "EngineeringDatum@Iso19111", null,
         "")]
-    [InlineData(typeof(IGeodeticDatum), "GeodeticReferenceFram@Iso19111", null,
+    [InlineData(typeof(IGeodeticDatum), "GeodeticReferenceFrame@Iso19111", null,
         "Ellipsoid=ellipsoid:C, PrimeMeridian=primeMeridian:M")]
     [InlineData(typeof(IParametricDatum), "ParametricDatum@Iso19111", null,
         "DatumDefiningParameter=datumDefiningParameter:O")]

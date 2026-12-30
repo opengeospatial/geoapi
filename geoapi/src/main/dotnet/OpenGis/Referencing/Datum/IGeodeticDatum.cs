@@ -29,8 +29,7 @@ namespace OpenGis.Referencing.Datum;
 /// <seealso cref="IPrimeMeridian"/>
 /// <seealso cref="IDatumAuthorityFactory.CreateGeodeticDatum"/>
 /// <seealso cref="IDatumFactory.CreateGeodeticDatum"/>
-// TODO(SWG): the identifier is copied from the Java @UML annotation. The final "e" of "Frame" seems to be missing.
-[Uml("GeodeticReferenceFram", Specification.Iso19111)]
+[Uml("GeodeticReferenceFrame", Specification.Iso19111)]
 public interface IGeodeticDatum : IDatum
 {
     /// <summary>

@@ -62,7 +62,6 @@ namespace OpenGis.Parameter;
 /// <para>
 /// The type and constraints on parameter values are given by the <see cref="Descriptor">descriptor</see>.
 /// Instances are created by the <see cref="IParameterDescriptor.CreateValue"/> method.
-/// The <see cref="IParameterValue{T}"/> sub-interface can be used when the type is known at compile time.
 /// </para>
 /// <para>
 /// <b>Departure from ISO 19111 (integration):</b> this interface merges the <c>OperationParameterValue</c> interface
