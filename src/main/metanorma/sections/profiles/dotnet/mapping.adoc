@@ -13,10 +13,17 @@ adapted to the conventions of the .NET platform as described below:
 * Multi-valued properties have the `IReadOnlyCollection<T>` type,
   or `IReadOnlyList<T>` or `IReadOnlySet<T>` when elements are ordered or unique.
   Those collections are never null.
+* Parameters are described and stored by non-generic interfaces, with values of type `object` (<<parameter_departures>>).
+* Sets of coordinate tuples (`ICoordinate­Set`) can be enumerated as `IEnumerable<IDirectPosition>`.
 * Coordinate tuples are read by math transforms from `ReadOnlySpan<double>` and written to `Span<double>`.
 * Code lists are sealed classes derived from `CodeList<T>`, with a static `ValueOf(string)` method.
 * Exceptions such as `FactoryException` and `TransformException` are concrete classes.
 * GeoAPI members without UML equivalent (<<derived_properties>>) may have a default implementation in the interface.
+* Factory methods creating referencing objects are optional.
+  Their default implementation throws `Unimplemented­Service­Exception`.
+
+Properties that contain a date or an epoch, for example the coordinate epoch, are not yet available in the .NET profile.
+#TODO(SWG): add those properties after the choice of .NET date and time types (<<datetime>>).#
 
 When a sub-interface restricts the type of an inherited property,
 the property is redeclared with the `new` modifier

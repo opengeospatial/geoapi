@@ -1,0 +1,23 @@
+[[dotnet_code_list]]
+==== Code list at runtime
+
+Controlled vocabularies (<<controlled_vocabulary>>) can take the form of enumerations or code lists.
+These two types are implemented in .NET by `enum` types and by the `OpenGis​.Util​.Code­List<T>` class respectively.
+The following example is the .NET equivalent of the Java example in <<java_code_list>>:
+
+[source,csharp]
+---------------------------------------------------------------------------------------------
+AxisDirection north;
+north = AxisDirection.North;             // Compile-time value (safest).
+north = AxisDirection.ValueOf("North");  // Runtime value (more dynamic).
+---------------------------------------------------------------------------------------------
+
+The `Value­Of(string)` method creates a new value if none exists for the given name.
+The comparison of names ignores cases and characters other than letters and digits,
+so `"North"` and `"NORTH"` identify the same value.
+The list of all elements, including new elements created by `Value­Of(string)`, can be obtained as below:
+
+[source,csharp]
+------------------------------------------------------------
+IReadOnlyList<AxisDirection> elements = AxisDirection.Values;
+------------------------------------------------------------

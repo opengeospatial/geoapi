@@ -34,3 +34,9 @@ This section provides code snippets in the C# language for the .NET platform,
 for aspects discussed in the Geospatial API overview (<<overview>>).
 
 include::../code/dotnet/annotation.adoc[]
+
+include::../code/dotnet/code_list.adoc[]
+
+include::../code/dotnet/create_crs.adoc[]
+
+include::../code/dotnet/coordinate_operation.adoc[]
