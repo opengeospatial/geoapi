@@ -294,7 +294,7 @@ public interface ParameterValue<T> extends GeneralParameterValue {
                 }
             }
         } catch (IncommensurableException cause) {
-            throw new InvalidParameterTypeException(cause, getName());
+            throw new IllegalArgumentException(cannotConvert(unit), cause);
         }
         return values;
     }
