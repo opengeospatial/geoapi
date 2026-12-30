@@ -38,7 +38,7 @@ The GeoAPI 3.0 stable release requires only Java 8.
   are built as a Java Archive File (JAR) with `mvn install`.\
   The output file will be created in the `geoapi/target/` directory.
 * **[.NET interfaces](https://www.geoapi.org/snapshot/dotnet/index.html)**
-  Have [specific build instructions](./src/main/dotnet/README.md).
+  Have specific build instructions in the `geoapi/src/main/dotnet` sub-directory.
 * **[Python interfaces](https://www.geoapi.org/snapshot/python/index.html)**
   are located in the `geoapi/src/main/python` sub-directory
   and do not need to be built.
