@@ -181,9 +181,10 @@ public sealed class CrsTest
             new CompoundCrs("PVT", new CompoundCrs("PV", new ProjectedCrs(new GeographicCrs()), new VerticalCrs()), new TemporalCrs()),
             "compoundProjectedVerticalTemporal"
         },
-        // As in Java, the more general "engineering" value is first, before "engineeringImage" and "linear".
-        { new EngineeringCrs(new LinearCs()), "engineering" },
-        { new EngineeringCrs(new CartesianCs(AxisDirection.ColumnPositive, AxisDirection.RowPositive)), "engineering" },
+        // "engineering" is the most general value, used only if the other engineering types do not match.
+        { new EngineeringCrs(new LinearCs()), "linear" },
+        { new EngineeringCrs(new CartesianCs(AxisDirection.ColumnPositive, AxisDirection.RowPositive)), "engineeringImage" },
+        { new EngineeringCrs(new CartesianCs(AxisDirection.East, AxisDirection.North)), "engineering" },
     };
 
     [Theory]

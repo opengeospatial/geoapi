@@ -30,22 +30,22 @@ namespace OpenGis.Tests.Parameter;
 /// </summary>
 public sealed class ParameterTest
 {
-    private sealed class Descriptor<T>(string name) : Named(name), IParameterDescriptor<T>
+    private sealed class Descriptor(string name) : Named(name), IParameterDescriptor
     {
         public ITypeName ValueType => throw new NotSupportedException();
-        public Type ValueClass => typeof(T);
-        public IParameterValue<T> CreateValue() => new Parameter<T>(Name.Code, default);
+        public Type ValueClass => typeof(object);
+        public IParameterValue CreateValue() => new Parameter(Name.Code, null);
     }
 
-    private sealed class Parameter<T>(string name, T? value, IUnitOfMeasure? unit = null) : IParameterValue<T>
+    private sealed class Parameter(string name, object? value, IUnitOfMeasure? unit = null) : IParameterValue
     {
-        public IParameterDescriptor<T> Descriptor { get; } = new Descriptor<T>(name);
-        public T? Value { get; private set; } = value;
+        public IParameterDescriptor Descriptor { get; } = new Descriptor(name);
+        public object? Value { get; private set; } = value;
         public IUnitOfMeasure? Unit { get; private set; } = unit;
-        public void SetValue(IReadOnlyList<double> values, IUnitOfMeasure unit) => (Value, Unit) = ((T)values, unit);
-        public void SetValue(double value, IUnitOfMeasure unit) => (Value, Unit) = ((T)(object)value, unit);
-        public void SetValue(object? value) => Value = (T?)value;
-        public IParameterValue<T> Clone() => new Parameter<T>(Descriptor.Name.Code, Value, Unit);
+        public void SetValue(IReadOnlyList<double> values, IUnitOfMeasure unit) => (Value, Unit) = (values, unit);
+        public void SetValue(double value, IUnitOfMeasure unit) => (Value, Unit) = (value, unit);
+        public void SetValue(object? value) => Value = value;
+        public IParameterValue Clone() => new Parameter(Descriptor.Name.Code, Value, Unit);
     }
 
     private static readonly int[] Integers = [1, 2];
@@ -54,14 +54,14 @@ public sealed class ParameterTest
     // Clone() returns the interface type, which gives access to the default members.
     private static IParameterValue Create(object? value, IUnitOfMeasure? unit = null)
     {
-        IParameterValue parameter = new Parameter<object>("p", value, unit);
+        IParameterValue parameter = new Parameter("p", value, unit);
         return parameter.Clone();
     }
 
     [Fact]
     public void DescriptorDefaults()
     {
-        IParameterDescriptor descriptor = new Descriptor<double>("Scale factor");
+        IParameterDescriptor descriptor = new Descriptor("Scale factor");
         Assert.Equal(ParameterDirection.In, descriptor.Direction);
         Assert.Equal((1, 1), (descriptor.MinimumOccurs, descriptor.MaximumOccurs));
         Assert.Null(descriptor.Description);
@@ -75,12 +75,11 @@ public sealed class ParameterTest
     [Fact]
     public void SpecializedMembersAreVisibleFromParents()
     {
-        var parameter = new Parameter<string>("p", "text");
+        var parameter = new Parameter("p", "text");
         IGeneralParameterValue general = parameter;
         Assert.Same(parameter.Descriptor, general.Descriptor);
-        Assert.Equal("text", ((IParameterValue)parameter).Value);
-        Assert.Equal("text", Assert.IsType<Parameter<string>>(general.Clone()).Value);
-        Assert.IsType<Parameter<string>>(general.Descriptor.CreateValue());
+        Assert.Equal("text", Assert.IsType<Parameter>(general.Clone()).Value);
+        Assert.IsType<Parameter>(general.Descriptor.CreateValue());
     }
 
     [Fact]

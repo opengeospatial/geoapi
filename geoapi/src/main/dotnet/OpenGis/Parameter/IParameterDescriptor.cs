@@ -43,8 +43,7 @@ namespace OpenGis.Parameter;
 ///     <see cref="MaximumValue">maximum value</see> or a set of <see cref="ValidValues">valid values</see>.</item>
 /// </list>
 /// <para>
-/// This interface gives values as <see cref="object"/>, for the common case where the type is unknown at compile time.
-/// The <see cref="IParameterDescriptor{T}"/> sub-interface can be used when the type is known.
+/// This interface gives values as <see cref="object"/>, because their type is usually unknown at compile time.
 /// </para>
 /// <para>
 /// <b>Departure from ISO 19111 (rename):</b> GeoAPI uses a name which contains the "Descriptor" word

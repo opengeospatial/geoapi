@@ -87,7 +87,7 @@ Done (merged in PR #119):
 
 ## Phase 1: ISO 19111 referencing (dependency order)
 
-### [~] 1.1 `OpenGis.Metadata` subset
+### [x] 1.1 `OpenGis.Metadata` subset
 
 Only the members referencing needs.
 
@@ -99,7 +99,7 @@ Only the members referencing needs.
 | `metadata/quality/PositionalAccuracy` | `IPositionalAccuracy`, with `IElement`, `IResult` |
 | `util/Factory`, `util/NameFactory`, `util/UnimplementedServiceException` | `IFactory`, `INameFactory`, `UnimplementedServiceException` (moved from 0.3: need `ICitation`) |
 
-Done (in review):
+Done (merged in PR #120):
 - Namespaces `OpenGis.Metadata`, `.Citation`, `.Extent`, `.Quality`, as in the specification's package mapping table.
 - Omitted members all have a default in Java, so adding them later does not break implementers:
   - `IExtent.VerticalElements`: added in step 1.5 (`IVerticalExtent` needs `IVerticalCrs`).
@@ -111,7 +111,7 @@ Done (in review):
 - `INameFactory` takes `string` where Java takes `CharSequence` (string or international string).
 - `UnimplementedServiceException` has the 3 standard .NET constructors plus Java's two with factory and type.
 
-### [~] 1.2 `OpenGis.Referencing`
+### [x] 1.2 `OpenGis.Referencing`
 
 | Java (`referencing/`) | C# |
 | --- | --- |
@@ -121,7 +121,7 @@ Done (in review):
 | `AuthorityFactory`, `ObjectFactory` | `IAuthorityFactory`, `IObjectFactory` |
 | `NoSuchAuthorityCodeException` | `NoSuchAuthorityCodeException` |
 
-Done (in review):
+Done (merged in PR #120):
 - `ReferenceSystemType` and `IReferenceSystem.ReferenceSystemType` moved to 1.5: `IsInstance` tests CRS and CS types.
 - `IRegisterOperations` moved to 1.7: its abstract methods need `ICoordinateReferenceSystem` and `ICoordinateOperation`.
 - `getAlias()` -> `Aliases` (plural, as other .NET collections); `[Uml("alias")]` and the `"alias"` key are unchanged.
@@ -130,7 +130,7 @@ Done (in review):
 - `IObjectFactory` property values: collections (including arrays) where Java requires arrays; keys unchanged.
 - `NoSuchAuthorityCodeException` has the 3 standard .NET constructors plus Java's three.
 
-### [~] 1.3 `OpenGis.Referencing.Cs`
+### [x] 1.3 `OpenGis.Referencing.Cs`
 
 Java `referencing/cs/`: `CoordinateSystem`, `CoordinateSystemAxis`, `AffineCS`, `CartesianCS`,
 `CylindricalCS`, `EllipsoidalCS`, `LinearCS`, `ParametricCS`, `PolarCS`, `SphericalCS`, `TimeCS`,
@@ -141,7 +141,7 @@ Java `referencing/cs/`: `CoordinateSystem`, `CoordinateSystemAxis`, `AffineCS`, 
 - `AxisDirection.Opposite` kept.
 - `TODO(SWG)` Q4: `GetAxis(int)` + `Dimension` vs `Axes` list.
 
-Done (in review):
+Done (merged in PR #120):
 - `GetAxis(int)` + `Dimension` used pending Q4. An `Axes` list could be added later with a default implementation.
 - `TimeCS` -> `ITemporalCs`, the ISO 19111:2019 name (`[Uml("TemporalCS")]`); factory methods are `CreateTemporalCs`.
 - `TimeUnit` (package-private helper) and `TimeCS.getTemporalUnit()` not ported: conversion to `java.time`, no UML identifier.
@@ -150,7 +150,7 @@ Done (in review):
 - `ICsAuthorityFactory.CreateUnit` keeps the Java `@UML` identifier, which holds two names in one string.
 - Internal class `Errors` holds the messages and type check shared by factory defaults (also for 1.4 to 1.7).
 
-### [~] 1.4 `OpenGis.Referencing.Datum`
+### [x] 1.4 `OpenGis.Referencing.Datum`
 
 Java `referencing/datum/`: `Datum`, `DatumEnsemble`, `DynamicReferenceFrame`, `Ellipsoid`,
 `EngineeringDatum`, `GeodeticDatum`, `ParametricDatum`, `PrimeMeridian`, `TemporalDatum`,
@@ -158,18 +158,17 @@ Java `referencing/datum/`: `Datum`, `DatumEnsemble`, `DynamicReferenceFrame`, `E
 
 - `IEllipsoid` exposes `SemiMinorAxis`, `InverseFlattening`, `IsIvfDefinitive`.
 - `IGeodeticDatum.Ellipsoid` non-nullable with documented null case.
-- Flag: Java `GeodeticDatum` `@UML` identifier `"GeodeticReferenceFram"` (missing "e").
 - `TemporalDatum` origin type: `TODO(SWG)` Q2 if it uses `Temporal`/`Instant`.
 
-Done (in review):
+Done (merged in PR #120):
 - Omitted, `TODO(SWG)` Q2: `IDatum.AnchorEpoch` and `PublicationDate` (key constants kept), `IDynamicReferenceFrame.FrameReferenceEpoch`,
   `ITemporalDatum.Origin`, `IDatumFactory.CreateTemporalDatum` and the dynamic datum overloads. `FrameReferenceEpoch` and `Origin`
   are mandatory: adding them later will break implementers.
 - `DatumEnsemble<?>` -> `IDatumEnsemble<IDatum>`; the interface is covariant (`out TDatum`).
 - `getConventionalRS()` -> `ConventionalRS` (`RS` has two letters, so it stays upper case).
-- `"GeodeticReferenceFram"` copied as is, with a `TODO(SWG)`.
+- Fixed in Java and C# after PR #120: `"GeodeticReferenceFrame"`.
 
-### [~] 1.5 `OpenGis.Referencing.Crs`
+### [x] 1.5 `OpenGis.Referencing.Crs`
 
 Java `referencing/crs/`: `CoordinateReferenceSystem`, `SingleCRS`, `CompoundCRS`, `CompoundCS`,
 `DerivedCRS`, `EngineeringCRS`, `GeodeticCRS`, `GeographicCRS`, `ParametricCRS`, `ProjectedCRS`,
@@ -182,7 +181,7 @@ Java `referencing/crs/`: `CoordinateReferenceSystem`, `SingleCRS`, `CompoundCRS`
 - From 1.1: `IVerticalExtent` and `IExtent.VerticalElements`.
 - `CompoundCS` lives in Java `crs` package: confirm C# namespace (`Crs` as in Java, or `Cs`).
 
-Done (in review):
+Done (merged in PR #120):
 - `Datum` and `DatumEnsemble` are nullable (conditional: one or the other).
 - `CompoundCs` is an internal class in namespace `Crs`, as in Java.
 - A class implementing both `IDerivedCrs` and, for example, `IGeodeticCrs` must implement `ISingleCrs.Datum` and
@@ -190,13 +189,13 @@ Done (in review):
 - `CreateDerivedCrs` takes an `ISingleCrs` base (Java announces this change). Component lists are `params IReadOnlyList<…>`.
 - `ReferenceSystemType.GeographicIdentifier` has no condition: the ISO 19112 types are not ported.
 - `referencing/gazetteer` (ISO 19112) is not in the plan and not ported.
-- To report in Java:
-  - `CompoundCRS.flatten` throws "Recursive components detected" when a compound CRS has two nested compound components. Fixed in C#.
-  - `ProjectedCRS.getDatum()` and `getDatumEnsemble()` are both `MANDATORY`, but only one can be present. Copied as is.
-  - `ReferenceSystem.getReferenceSystemType()` never returns `ENGINEERING_IMAGE` or `LINEAR`, because `ENGINEERING` is tested first.
-    Same behavior in C#.
+- Reported in PR #120:
+  - `CompoundCRS.flatten` throws "Recursive components detected" when a compound CRS has two nested compound components. Fixed in Java; C# never had the bug.
+  - `ProjectedCRS.getDatum()` and `getDatumEnsemble()` are both `MANDATORY`, but only one can be present. Confirmed as an error; the correction depends on Q7.
+  - `ReferenceSystem.getReferenceSystemType()` never returned `ENGINEERING_IMAGE` or `LINEAR`, because `ENGINEERING` was tested first.
+    Fixed in Java and C#: `Engineering` is now after `Linear`, `EngineeringImage` and `EngineeringDesign`.
 
-### [~] 1.6 `OpenGis.Parameter`
+### [x] 1.6 `OpenGis.Parameter`
 
 Java `parameter/`: `GeneralParameterDescriptor`, `GeneralParameterValue`, `ParameterDescriptor`,
 `ParameterDescriptorGroup`, `ParameterValue`, `ParameterValueGroup`, `ParameterDirection`, and
@@ -204,21 +203,21 @@ exceptions `InvalidParameterCardinalityException`, `InvalidParameterNameExceptio
 `InvalidParameterTypeException`, `InvalidParameterValueException`, `ParameterNotFoundException`.
 
 - Unified parameter framework (`OperationParameter` -> `IParameterDescriptor`).
-- Generic `ParameterDescriptor<T>` / `ParameterValue<T>` -> `IParameterDescriptor<T>` / `IParameterValue<T>`.
+- `ParameterDescriptor<T>` / `ParameterValue<T>` -> `IParameterDescriptor` / `IParameterValue` (not generic).
 
-Done (in review):
-- Non-generic `IParameterDescriptor` and `IParameterValue` added as parents of the generic ones (Java uses `ParameterValue<?>`).
-  Default, minimum, maximum and valid values are only in the non-generic descriptor.
+Done (merged in PR #120):
+- Generic interfaces removed after the PR #120 review: their type safety does not justify two interfaces.
+  Values are given as `object`, or by typed getters.
 - `getValueType()` -> `ValueType` (`ITypeName`); `getValueClass()` -> `ValueClass` (`Type`).
 - Getters that may fail are methods: `DoubleValue()`, `IntegerValue()`, `IntegerValueList()`, `BooleanValue()`, `StringValue()`, `ValueFile()`.
 - `descriptor(name)`, `parameter(name)`, `groups(name)` -> `GetDescriptor`, `GetParameter`, `GetGroups`. Lists are read-only.
 - Unit conversion: `IUnitOfMeasure` converts only to the system unit, so the default assumes a linear target unit, verifies the
   result, and throws `ArgumentException` otherwise.
 - Exceptions extend `ArgumentException` or `InvalidOperationException` (Java `IllegalArgumentException`, `IllegalStateException`).
-- To report in Java: `doubleValueList(Unit)` throws `InvalidParameterTypeException` for incompatible units, but its Javadoc says
-  `IllegalArgumentException`. C# follows the Javadoc.
+- Reported in PR #120, fixed in Java: `doubleValueList(Unit)` threw `InvalidParameterTypeException` for incompatible units, but its Javadoc said
+  `IllegalArgumentException`. C# followed the Javadoc.
 
-### [~] 1.7 `OpenGis.Referencing.Operation` and `OpenGis.Geometry` (two types)
+### [x] 1.7 `OpenGis.Referencing.Operation` and `OpenGis.Geometry` (two types)
 
 Java `referencing/operation/`: `CoordinateOperation`, `SingleOperation`, `ConcatenatedOperation`,
 `Conversion`, `Transformation`, `PassThroughOperation`, `PointMotionOperation`, `OperationMethod`,
@@ -233,7 +232,7 @@ Java `referencing/operation/`: `CoordinateOperation`, `SingleOperation`, `Concat
 
 Java `geometry/`: `DirectPosition` -> `OpenGis.Geometry.IDirectPosition`, `Envelope` -> `IEnvelope`. Nothing else from geometry.
 
-Done (in review):
+Done (merged in PR #120):
 - Omitted, `TODO(SWG)` Q2: `SourceEpoch` and `TargetEpoch` of operations. They are mandatory in `IPointMotionOperation`: adding
   them later will break implementers.
 - `CoordinateOperation.transform(CoordinateSet)` added in step 1.8.
@@ -246,7 +245,7 @@ Done (in review):
   `GetFactory(Class)` -> `GetFactory<T>()`. Discovery left to the application pending Q3.
 - `UmlMappingTest` verifies the identifiers, obligations and stereotypes of all types of 1.4 to 1.7.
 
-### [~] 1.8 `OpenGis.Coordinate`
+### [x] 1.8 `OpenGis.Coordinate`
 
 Added to the plan after 1.7. Java `coordinate/`: `CoordinateSet`, `CoordinateMetadata`,
 `MismatchedCoordinateMetadataException`, `MismatchedDimensionException`. `BufferToPoint` is an internal Java helper.
@@ -260,15 +259,16 @@ Added to the plan after 1.7. Java `coordinate/`: `CoordinateSet`, `CoordinateMet
 | `MismatchedCoordinateMetadataException`, `MismatchedDimensionException` | same names, extending `ArgumentException` |
 | `CoordinateOperation.transform(CoordinateSet)` | `ICoordinateOperation.Transform(ICoordinateSet)` |
 
-Done (in review):
+Done (merged in PR #120):
 - Omitted, `TODO(SWG)` Q2: `ICoordinateMetadata.CoordinateEpoch` (conditional, will have a default). Everything else is independent of Q2.
 - `stream()` not ported: `IEnumerable<T>` provides LINQ, and `AsParallel()` for parallel processing.
 - `asDoubleBuffers()` -> `IEnumerable<ReadOnlyMemory<double>>? AsDoubleBuffers()`. Null means "not available", empty means "no coordinates".
 - `asFloatBuffers()` not ported, as the `float` transforms. Could be added later with a default.
 - `Transform(ICoordinateSet)` is mandatory without default. `TransformException` may be thrown during enumeration (documented).
 - `IMathTransform` documents `MismatchedDimensionException` for positions; the span method keeps `ArgumentException`.
-- To report in Python: `coordinate_referencea_system` (typo), and the module is `opengis.referencing.coordinate`
-  while Java and the specification use a top-level package.
+- Python: `coordinate_referencea_system` (typo) reported in PR #120 and fixed. Not yet reported: the module is
+  `opengis.referencing.coordinate` while Java and the specification use a top-level package.
+- The ISO 19111 expert group may rename `CoordinateSet` (PR #120). No change for now.
 
 ## SWG deliverables (only when requested)
 
@@ -301,6 +301,7 @@ Done (in review):
 | Q4 | `GetAxis(int)` + `Dimension` vs `Axes` list | 1.3 |
 | Q5 | ~~Whether the `CodeList<T>` registry lives in the base class~~ Closed in PR #119: in each subclass, as in Java | 0.3 |
 | Q6 | Replacement for the `GenericName` family, removed from ISO 19103:2024. Waits for the ISO 19111 revision; revisit last (PR #119) | 0.3, 1.2 (`Aliases`), 1.6 (parameter names) |
+| Q7 | Anticipate the ISO 19111 revision: a single mandatory `datum` property, no `datumEnsemble`, and `DatumEnsemble` as a subtype of `Datum`. Proposed by Martin in PR #120 for the next SWG meeting; not yet approved by ISO or OGC | 1.4 (`IDatumEnsemble`), 1.5 (every `ISingleCrs`), conformance validators |
 
 Also open from DESIGN.md: NuGet under OGC account; where adapters live; `netstandard2.1` support.
 Closed: attribute name is `[Uml]` (`UmlAttribute`).
