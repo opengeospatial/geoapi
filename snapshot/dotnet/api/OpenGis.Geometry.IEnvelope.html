@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Interface IEnvelope | GeoAPI for .NET (4.0-SNAPSHOT) </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Interface IEnvelope | GeoAPI for .NET (4.0-SNAPSHOT) ">
+      
+      <meta name="description" content="A minimum bounding box or rectangle. Regardless of dimension, an envelope can be represented without ambiguity as two direct positions (coordinate points).">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/opengeospatial/geoapi/new/master/apiSpec/new?filename=OpenGis_Geometry_IEnvelope.md&amp;value=---%0Auid%3A%20OpenGis.Geometry.IEnvelope%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="GeoAPI for .NET">
+            GeoAPI for .NET
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="OpenGis.Geometry.IEnvelope">
+
+
+
+  <h1 id="OpenGis_Geometry_IEnvelope" data-uid="OpenGis.Geometry.IEnvelope" class="text-break">
+    <span dir="auto">Interface IEnvelope</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Geometry/IEnvelope.cs#L47"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">OpenGis</span>.<a class="xref" href="OpenGis.Geometry.html">Geometry</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>OpenGis.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>A minimum bounding box or rectangle. Regardless of dimension, an envelope can be represented
+without ambiguity as two direct positions (coordinate points).</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Classifier(Stereotype.DataType)]
+[Uml(&quot;GM_Envelope&quot;, Specification.Iso19107, Version = 2003)]
+public interface IEnvelope</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+  <h2 id="OpenGis_Geometry_IEnvelope_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>
+<b>Crossing the anti-meridian of a geographic CRS.</b> The Web Coverage Service (WCS) 1.1 specification uses an
+extended interpretation of the bounding box definition. In a WCS 1.1 data structure, the
+<a class="xref" href="OpenGis.Geometry.IEnvelope.html#OpenGis_Geometry_IEnvelope_UpperCorner">upper corner</a> defines the edges region in the directions of <em>increasing</em>
+coordinate values in the envelope CRS, while the <a class="xref" href="OpenGis.Geometry.IEnvelope.html#OpenGis_Geometry_IEnvelope_LowerCorner">lower corner</a> defines the edges region
+in the direction of <em>decreasing</em> coordinate values. They are usually the algebraic maximum and minimum
+coordinates respectively, but not always. For example, an envelope crossing the anti-meridian could have an upper
+corner longitude less than the lower corner longitude. Whether an envelope supports the extended bounding box
+interpretation or not is implementation-dependent. If supported, the extended interpretation is applicable only to
+axes having a <a class="xref" href="OpenGis.Referencing.Cs.RangeMeaning.html#OpenGis_Referencing_Cs_RangeMeaning_Wraparound">Wraparound</a> range meaning, which is usually the longitude axis.
+</p>
+<p>
+<b>Departure from ISO 19107 (ease of use):</b> the ISO specification defines this interface in the <code>coordinate</code>
+sub-package. GeoAPI moved this interface into the root geometry namespace for convenience,
+because it is extensively used.
+</p>
+</div>
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="OpenGis_Geometry_IEnvelope_CoordinateReferenceSystem_" data-uid="OpenGis.Geometry.IEnvelope.CoordinateReferenceSystem*" data-overload></a>
+
+  <h3 id="OpenGis_Geometry_IEnvelope_CoordinateReferenceSystem" data-uid="OpenGis.Geometry.IEnvelope.CoordinateReferenceSystem">
+    <span dir="auto">CoordinateReferenceSystem</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Geometry/IEnvelope.cs#L61"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the envelope coordinate reference system, or <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> if unknown.
+If non-null, it shall be the same as the CRS of the <a class="xref" href="OpenGis.Geometry.IEnvelope.html#OpenGis_Geometry_IEnvelope_LowerCorner">lower corner</a>
+and <a class="xref" href="OpenGis.Geometry.IEnvelope.html#OpenGis_Geometry_IEnvelope_UpperCorner">upper corner</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">ICoordinateReferenceSystem? CoordinateReferenceSystem { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Crs.ICoordinateReferenceSystem.html">ICoordinateReferenceSystem</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="OpenGis_Geometry_IEnvelope_CoordinateReferenceSystem_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p><b>Departure from ISO 19107 (ease of use):</b> ISO does not define this property. The CRS can be obtained only
+through one of the corners. GeoAPI adds this property as a more direct way of obtaining the information
+and to free the user from the need to choose an arbitrary corner.</p>
+</div>
+
+
+
+
+  <a id="OpenGis_Geometry_IEnvelope_Dimension_" data-uid="OpenGis.Geometry.IEnvelope.Dimension*" data-overload></a>
+
+  <h3 id="OpenGis_Geometry_IEnvelope_Dimension" data-uid="OpenGis.Geometry.IEnvelope.Dimension">
+    <span dir="auto">Dimension</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Geometry/IEnvelope.cs#L72"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the length of the coordinate sequence (the number of entries) in this envelope.
+Mandatory even when the <a class="xref" href="OpenGis.Geometry.IEnvelope.html#OpenGis_Geometry_IEnvelope_CoordinateReferenceSystem">coordinate reference system</a> is unknown.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">int Dimension { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="OpenGis_Geometry_IEnvelope_Dimension_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p><b>Departure from ISO 19107 (ease of use):</b> ISO does not define this property. The dimension can be obtained
+only through one of the corners. GeoAPI adds this property for the same reasons as
+<a class="xref" href="OpenGis.Geometry.IEnvelope.html#OpenGis_Geometry_IEnvelope_CoordinateReferenceSystem">CoordinateReferenceSystem</a>.</p>
+</div>
+
+
+
+
+  <a id="OpenGis_Geometry_IEnvelope_LowerCorner_" data-uid="OpenGis.Geometry.IEnvelope.LowerCorner*" data-overload></a>
+
+  <h3 id="OpenGis_Geometry_IEnvelope_LowerCorner" data-uid="OpenGis.Geometry.IEnvelope.LowerCorner">
+    <span dir="auto">LowerCorner</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Geometry/IEnvelope.cs#L84"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the limits in the direction of decreasing coordinate values for each dimension.
+This is typically a coordinate position consisting of all the minimal coordinates
+for each dimension for all points within the envelope.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;lowerCorner&quot;, Obligation.Mandatory, Specification.Iso19107, Version = 2003)]
+IDirectPosition LowerCorner { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Geometry.IDirectPosition.html">IDirectPosition</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="OpenGis_Geometry_IEnvelope_LowerCorner_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>This is usually the algebraic minimal coordinates, but not always. For example, an envelope crossing
+the anti-meridian could have a lower corner longitude greater than the <a class="xref" href="OpenGis.Geometry.IEnvelope.html#OpenGis_Geometry_IEnvelope_UpperCorner">UpperCorner</a> longitude,
+if this envelope supports the extended interpretation described in <a class="xref" href="OpenGis.Geometry.IEnvelope.html">IEnvelope</a>.</p>
+</div>
+
+
+
+
+  <a id="OpenGis_Geometry_IEnvelope_UpperCorner_" data-uid="OpenGis.Geometry.IEnvelope.UpperCorner*" data-overload></a>
+
+  <h3 id="OpenGis_Geometry_IEnvelope_UpperCorner" data-uid="OpenGis.Geometry.IEnvelope.UpperCorner">
+    <span dir="auto">UpperCorner</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Geometry/IEnvelope.cs#L97"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the limits in the direction of increasing coordinate values for each dimension.
+This is typically a coordinate position consisting of all the maximal coordinates
+for each dimension for all points within the envelope.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;upperCorner&quot;, Obligation.Mandatory, Specification.Iso19107, Version = 2003)]
+IDirectPosition UpperCorner { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Geometry.IDirectPosition.html">IDirectPosition</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="OpenGis_Geometry_IEnvelope_UpperCorner_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>This is usually the algebraic maximal coordinates, but not always. For example, an envelope crossing
+the anti-meridian could have an upper corner longitude less than the <a class="xref" href="OpenGis.Geometry.IEnvelope.html#OpenGis_Geometry_IEnvelope_LowerCorner">LowerCorner</a> longitude,
+if this envelope supports the extended interpretation described in <a class="xref" href="OpenGis.Geometry.IEnvelope.html">IEnvelope</a>.</p>
+</div>
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="OpenGis_Geometry_IEnvelope_GetMaximum_" data-uid="OpenGis.Geometry.IEnvelope.GetMaximum*" data-overload></a>
+
+  <h3 id="OpenGis_Geometry_IEnvelope_GetMaximum_System_Int32_" data-uid="OpenGis.Geometry.IEnvelope.GetMaximum(System.Int32)">
+    <span dir="auto">GetMaximum(int)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Geometry/IEnvelope.cs#L142"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns the maximal coordinate value for the specified dimension.
+In the typical case of envelopes not crossing the anti-meridian, this is the upper corner coordinate.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">double GetMaximum(int dimension)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dimension</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The dimension for which to obtain the value.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd><p>The maximal coordinate at the given dimension.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Geometry_IEnvelope_GetMaximum_System_Int32__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>
+If the upper corner coordinate is less than the lower corner coordinate (see <a class="xref" href="OpenGis.Geometry.IEnvelope.html">IEnvelope</a>), then
+implementations shall select some value such that maximum &gt; minimum (ignoring NaN). It may be the
+<a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html#OpenGis_Referencing_Cs_ICoordinateSystemAxis_MaximumValue">axis maximum value</a>, positive infinity, NaN
+or other value, at implementer choice.
+</p>
+<p>
+<b>Departure from ISO 19107 (ease of use):</b> this method is not part of the ISO specification.
+GeoAPI adds this method for convenience and efficiency.
+</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentoutofrangeexception">ArgumentOutOfRangeException</a></dt>
+    <dd><p>The given index is negative or is equal or greater
+than the <a class="xref" href="OpenGis.Geometry.IEnvelope.html#OpenGis_Geometry_IEnvelope_Dimension">number of dimensions</a>.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Geometry_IEnvelope_GetMedian_" data-uid="OpenGis.Geometry.IEnvelope.GetMedian*" data-overload></a>
+
+  <h3 id="OpenGis_Geometry_IEnvelope_GetMedian_System_Int32_" data-uid="OpenGis.Geometry.IEnvelope.GetMedian(System.Int32)">
+    <span dir="auto">GetMedian(int)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Geometry/IEnvelope.cs#L164"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns the median coordinate along the specified dimension.
+In most cases, the result is equal (minus rounding error) to (minimum + maximum) / 2.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">double GetMedian(int dimension)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dimension</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The dimension for which to obtain the value.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd><p>The median coordinate at the given dimension.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Geometry_IEnvelope_GetMedian_System_Int32__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>
+If the upper corner coordinate is less than the lower corner coordinate (see <a class="xref" href="OpenGis.Geometry.IEnvelope.html">IEnvelope</a>), then the
+corner coordinates may be used instead of the minimum and maximum values, with the periodicity (360° for
+longitudes) added to the upper value before performing the calculation.
+Implementations are free to use variants of this algorithm.
+</p>
+<p>
+<b>Departure from ISO 19107 (ease of use):</b> this method is not part of the ISO specification.
+GeoAPI adds this method for convenience and efficiency.
+</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentoutofrangeexception">ArgumentOutOfRangeException</a></dt>
+    <dd><p>The given index is negative or is equal or greater
+than the <a class="xref" href="OpenGis.Geometry.IEnvelope.html#OpenGis_Geometry_IEnvelope_Dimension">number of dimensions</a>.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Geometry_IEnvelope_GetMinimum_" data-uid="OpenGis.Geometry.IEnvelope.GetMinimum*" data-overload></a>
+
+  <h3 id="OpenGis_Geometry_IEnvelope_GetMinimum_System_Int32_" data-uid="OpenGis.Geometry.IEnvelope.GetMinimum(System.Int32)">
+    <span dir="auto">GetMinimum(int)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Geometry/IEnvelope.cs#L120"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns the minimal coordinate value for the specified dimension.
+In the typical case of envelopes not crossing the anti-meridian, this is the lower corner coordinate.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">double GetMinimum(int dimension)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dimension</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The dimension for which to obtain the value.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd><p>The minimal coordinate at the given dimension.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Geometry_IEnvelope_GetMinimum_System_Int32__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>
+If the lower corner coordinate is greater than the upper corner coordinate (see <a class="xref" href="OpenGis.Geometry.IEnvelope.html">IEnvelope</a>), then
+implementations shall select some value such that minimum &lt; maximum (ignoring NaN). It may be the
+<a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html#OpenGis_Referencing_Cs_ICoordinateSystemAxis_MinimumValue">axis minimum value</a>, negative infinity, NaN
+or other value, at implementer choice.
+</p>
+<p>
+<b>Departure from ISO 19107 (ease of use):</b> this method is not part of the ISO specification.
+GeoAPI adds this method for convenience and efficiency.
+</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentoutofrangeexception">ArgumentOutOfRangeException</a></dt>
+    <dd><p>The given index is negative or is equal or greater
+than the <a class="xref" href="OpenGis.Geometry.IEnvelope.html#OpenGis_Geometry_IEnvelope_Dimension">number of dimensions</a>.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Geometry_IEnvelope_GetSpan_" data-uid="OpenGis.Geometry.IEnvelope.GetSpan*" data-overload></a>
+
+  <h3 id="OpenGis_Geometry_IEnvelope_GetSpan_System_Int32_" data-uid="OpenGis.Geometry.IEnvelope.GetSpan(System.Int32)">
+    <span dir="auto">GetSpan(int)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Geometry/IEnvelope.cs#L186"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns the envelope span (typically width or height) along the specified dimension.
+In most cases, the result is equal (minus rounding error) to maximum - minimum.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">double GetSpan(int dimension)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dimension</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The dimension for which to obtain the value.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd><p>The span at the given dimension.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Geometry_IEnvelope_GetSpan_System_Int32__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>
+If the upper corner coordinate is less than the lower corner coordinate (see <a class="xref" href="OpenGis.Geometry.IEnvelope.html">IEnvelope</a>), then the
+corner coordinates may be used instead of the minimum and maximum values, with the periodicity (360° for
+longitudes) added to the upper value before performing the calculation.
+Implementations are free to use variants of this algorithm.
+</p>
+<p>
+<b>Departure from ISO 19107 (ease of use):</b> this method is not part of the ISO specification.
+GeoAPI adds this method for convenience and efficiency.
+</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentoutofrangeexception">ArgumentOutOfRangeException</a></dt>
+    <dd><p>The given index is negative or is equal or greater
+than the <a class="xref" href="OpenGis.Geometry.IEnvelope.html#OpenGis_Geometry_IEnvelope_Dimension">number of dimensions</a>.</p>
+</dd>
+  </dl>
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          Copyright © 2026 Open Geospatial Consortium, Inc. Licensed under the Apache License, Version 2.0. Snapshot: may change at any time before release.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

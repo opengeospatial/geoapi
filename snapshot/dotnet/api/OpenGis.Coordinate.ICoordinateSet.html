@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Interface ICoordinateSet | GeoAPI for .NET (4.0-SNAPSHOT) </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Interface ICoordinateSet | GeoAPI for .NET (4.0-SNAPSHOT) ">
+      
+      <meta name="description" content="A collection of coordinate tuples referenced to the same coordinate reference system (CRS). If the CRS is dynamic, the metadata of the coordinate set also contains a coordinate epoch. Operations on the geometry of the tuples within the coordinate set are valid only if all tuples are referenced to the same coordinate epoch.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/opengeospatial/geoapi/new/master/apiSpec/new?filename=OpenGis_Coordinate_ICoordinateSet.md&amp;value=---%0Auid%3A%20OpenGis.Coordinate.ICoordinateSet%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="GeoAPI for .NET">
+            GeoAPI for .NET
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="OpenGis.Coordinate.ICoordinateSet">
+
+
+
+  <h1 id="OpenGis_Coordinate_ICoordinateSet" data-uid="OpenGis.Coordinate.ICoordinateSet" class="text-break">
+    <span dir="auto">Interface ICoordinateSet</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Coordinate/ICoordinateSet.cs#L39"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">OpenGis</span>.<a class="xref" href="OpenGis.Coordinate.html">Coordinate</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>OpenGis.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>A collection of coordinate tuples referenced to the same coordinate reference system (CRS).
+If the CRS is dynamic, the metadata of the coordinate set also contains a coordinate epoch.
+Operations on the geometry of the tuples within the coordinate set are valid only if all
+tuples are referenced to the same coordinate epoch.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;CoordinateSet&quot;, Specification.Iso19111)]
+public interface ICoordinateSet : IEnumerable&lt;IDirectPosition&gt;, IEnumerable</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+  <h2 id="OpenGis_Coordinate_ICoordinateSet_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>Coordinate sets referenced to one CRS may be referenced to another CRS through the application
+of a <a class="xref" href="OpenGis.Referencing.Operation.ICoordinateOperation.html">coordinate operation</a>. If the CRS is dynamic, the coordinate set may be
+converted to another coordinate epoch through a point motion coordinate operation that includes time evolution.</p>
+</div>
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="OpenGis_Coordinate_ICoordinateSet_CoordinateMetadata_" data-uid="OpenGis.Coordinate.ICoordinateSet.CoordinateMetadata*" data-overload></a>
+
+  <h3 id="OpenGis_Coordinate_ICoordinateSet_CoordinateMetadata" data-uid="OpenGis.Coordinate.ICoordinateSet.CoordinateMetadata">
+    <span dir="auto">CoordinateMetadata</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Coordinate/ICoordinateSet.cs#L47"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the coordinate metadata to which this coordinate set is referenced.
+Coordinate metadata includes a coordinate reference system (CRS) and,
+if the CRS is dynamic, a coordinate epoch.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;coordinateMetadata&quot;, Obligation.Mandatory, Specification.Iso19111)]
+ICoordinateMetadata CoordinateMetadata { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Coordinate.ICoordinateMetadata.html">ICoordinateMetadata</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="OpenGis_Coordinate_ICoordinateSet_Dimension_" data-uid="OpenGis.Coordinate.ICoordinateSet.Dimension*" data-overload></a>
+
+  <h3 id="OpenGis_Coordinate_ICoordinateSet_Dimension" data-uid="OpenGis.Coordinate.ICoordinateSet.Dimension">
+    <span dir="auto">Dimension</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Coordinate/ICoordinateSet.cs#L58"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the number of dimensions of coordinate tuples. This is determined by the
+<a class="xref" href="OpenGis.Coordinate.ICoordinateMetadata.html#OpenGis_Coordinate_ICoordinateMetadata_CoordinateReferenceSystem">coordinate reference system</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">int Dimension { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="OpenGis_Coordinate_ICoordinateSet_Dimension_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p><b>Departure from ISO 19111 (ease of use):</b> this shortcut has been added
+because this is a frequently used information.</p>
+</div>
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="OpenGis_Coordinate_ICoordinateSet_AsDoubleBuffers_" data-uid="OpenGis.Coordinate.ICoordinateSet.AsDoubleBuffers*" data-overload></a>
+
+  <h3 id="OpenGis_Coordinate_ICoordinateSet_AsDoubleBuffers" data-uid="OpenGis.Coordinate.ICoordinateSet.AsDoubleBuffers">
+    <span dir="auto">AsDoubleBuffers()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Coordinate/ICoordinateSet.cs#L120"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>If the coordinates are packed in sequences of double-precision floating point values, returns views over
+those sequences. Otherwise returns <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a>. For example, if the number of dimensions is 3,
+then the coordinates can be packed in this order: (x₀, y₀, z₀, x₁, y₁, z₁, …).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">IEnumerable&lt;ReadOnlyMemory&lt;double&gt;&gt;? AsDoubleBuffers()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.readonlymemory-1">ReadOnlyMemory</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>&gt;&gt;</dt>
+    <dd><p>Views over the sequences of coordinates as double-precision floating point values,
+or <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> if not available.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Coordinate_ICoordinateSet_AsDoubleBuffers_examples">Examples</h4>
+  <p>For an implementation with all coordinates packed in a single array:</p>
+<pre><code class="lang-csharp">private readonly double[] coordinates = …;
+
+public IEnumerable&lt;ReadOnlyMemory&lt;double&gt;&gt;? AsDoubleBuffers() =&gt; [coordinates];</code></pre>
+
+
+  <h4 class="section" id="OpenGis_Coordinate_ICoordinateSet_AsDoubleBuffers_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>
+The coordinates may be packed in a single buffer, or may be partitioned in many buffers. For each buffer,
+the number of coordinate tuples is <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.readonlymemory-1.length">Length</a> / <a class="xref" href="OpenGis.Coordinate.ICoordinateSet.html#OpenGis_Coordinate_ICoordinateSet_Dimension">Dimension</a>.
+Each buffer may have a different number of coordinate tuples. Each buffer should be a <em>view</em>
+over an underlying coordinate array, those arrays should not be copied.
+</p>
+<p>
+Null and empty are not synonymous. A null value means that this coordinate set is not backed by sequences of
+double-precision values, or that those values are not packed in the way described above, or are not accessible
+for any reason. An empty sequence means that the coordinates are accessible by this method, but there is none
+(i.e., this coordinate set is empty). The default implementation returns <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a>.
+</p>
+<p>
+<b>Departure from ISO 19111 (integration):</b> added for allowing developers to access coordinate tuples
+efficiently, including the case where the coordinate values are in the memory of a native application.
+</p>
+</div>
+
+
+  <dl class="typelist seealso">
+    <dt>See Also</dt>
+    <dd>
+    <div><a class="xref" href="OpenGis.Referencing.Operation.IMathTransform.html#OpenGis_Referencing_Operation_IMathTransform_Transform_System_ReadOnlySpan_System_Double__System_Span_System_Double__">Transform</a>(<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.readonlyspan-1">ReadOnlySpan</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>&gt;, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.span-1">Span</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>&gt;)</div>
+    </dd>
+  </dl>
+
+
+  <a id="OpenGis_Coordinate_ICoordinateSet_GetEnumerator_" data-uid="OpenGis.Coordinate.ICoordinateSet.GetEnumerator*" data-overload></a>
+
+  <h3 id="OpenGis_Coordinate_ICoordinateSet_GetEnumerator" data-uid="OpenGis.Coordinate.ICoordinateSet.GetEnumerator">
+    <span dir="auto">GetEnumerator()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Coordinate/ICoordinateSet.cs#L77"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns an enumerator over the positions described by coordinate tuples.
+The positions shall be in a well-defined encounter order.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;coordinateTuple&quot;, Obligation.Mandatory, Specification.Iso19111)]
+IEnumerator&lt;IDirectPosition&gt; GetEnumerator()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerator-1">IEnumerator</a>&lt;<a class="xref" href="OpenGis.Geometry.IDirectPosition.html">IDirectPosition</a>&gt;</dt>
+    <dd><p>A new enumerator over the positions described by coordinate tuples.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Coordinate_ICoordinateSet_GetEnumerator_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>For each element, the following constraints shall be met:</p>
+<ul><li><a class="xref" href="OpenGis.Geometry.IDirectPosition.html#OpenGis_Geometry_IDirectPosition_Dimension">Dimension</a> is equal to <a class="xref" href="OpenGis.Coordinate.ICoordinateSet.html#OpenGis_Coordinate_ICoordinateSet_Dimension">Dimension</a>.</li><li><a class="xref" href="OpenGis.Geometry.IDirectPosition.html#OpenGis_Geometry_IDirectPosition_CoordinateReferenceSystem">CoordinateReferenceSystem</a> is null or equal to
+    <a class="xref" href="OpenGis.Coordinate.ICoordinateMetadata.html#OpenGis_Coordinate_ICoordinateMetadata_CoordinateReferenceSystem">CoordinateReferenceSystem</a>.</li></ul>
+<p>
+If the coordinates are computed on-the-fly by a coordinate operation, then the enumeration
+may throw a <a class="xref" href="OpenGis.Referencing.Operation.TransformException.html">TransformException</a>.
+</p>
+</div>
+
+
+
+
+  <h2 id="seealso">See Also</h2>
+  <div class="seealso">
+      <div><a class="xref" href="OpenGis.Referencing.Operation.ICoordinateOperation.html#OpenGis_Referencing_Operation_ICoordinateOperation_Transform_OpenGis_Coordinate_ICoordinateSet_">Transform</a>(<a class="xref" href="OpenGis.Coordinate.ICoordinateSet.html">ICoordinateSet</a>)</div>
+  </div>
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          Copyright © 2026 Open Geospatial Consortium, Inc. Licensed under the Apache License, Version 2.0. Snapshot: may change at any time before release.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

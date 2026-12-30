@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Interface IIdentifiedObject | GeoAPI for .NET (4.0-SNAPSHOT) </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Interface IIdentifiedObject | GeoAPI for .NET (4.0-SNAPSHOT) ">
+      
+      <meta name="description" content="Identification and remarks information for a reference system or CRS-related object.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/opengeospatial/geoapi/new/master/apiSpec/new?filename=OpenGis_Referencing_IIdentifiedObject.md&amp;value=---%0Auid%3A%20OpenGis.Referencing.IIdentifiedObject%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="GeoAPI for .NET">
+            GeoAPI for .NET
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="OpenGis.Referencing.IIdentifiedObject">
+
+
+
+  <h1 id="OpenGis_Referencing_IIdentifiedObject" data-uid="OpenGis.Referencing.IIdentifiedObject" class="text-break">
+    <span dir="auto">Interface IIdentifiedObject</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/IIdentifiedObject.cs#L50"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">OpenGis</span>.<a class="xref" href="OpenGis.Referencing.html">Referencing</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>OpenGis.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Identification and remarks information for a reference system or CRS-related object.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Classifier(Stereotype.Abstract)]
+[Uml(&quot;IdentifiedObject&quot;, Specification.Iso19111)]
+public interface IIdentifiedObject</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+  <h2 id="OpenGis_Referencing_IIdentifiedObject_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>Identified objects contain the following properties:</p>
+<ul><li>A <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Name">name</a> (e.g. "North American Datum of 1983").</li><li>Alternative names or <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Aliases">aliases</a> (e.g. "NAD83" abbreviation).</li><li><a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Identifiers">Identifiers</a> allocated by authorities (e.g. a register of geodetic codes
+    and parameters might give the NAD83 datum a unique code of "6269").</li><li><a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Remarks">Remarks</a> about this object, including data source information.</li></ul>
+<p>
+Some typical sub-types are geodetic reference frame (e.g. "World Geodetic System 1984"), operation method
+(e.g. "Mercator (variant A)") and coordinate reference system (e.g. "WGS 84 / World Mercator").
+</p>
+<p>
+When an authority factory is used to create an object, the <a class="xref" href="OpenGis.Metadata.IIdentifier.html#OpenGis_Metadata_IIdentifier_Authority">authority</a>
+and <a class="xref" href="OpenGis.Metadata.IIdentifier.html#OpenGis_Metadata_IIdentifier_Code">authority code</a> values shall be set to the authority name of the factory
+object, and the authority code supplied by the client, respectively. The other values may or may not be set.
+If the authority is EPSG, the implementer may consider using the corresponding metadata values in the EPSG tables.
+</p>
+</div>
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="OpenGis_Referencing_IIdentifiedObject_AliasKey" data-uid="OpenGis.Referencing.IIdentifiedObject.AliasKey">
+    <span dir="auto">AliasKey</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/IIdentifiedObject.cs#L64"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Key for the <code>&quot;alias&quot;</code> property to be given to the <a class="xref" href="OpenGis.Referencing.IObjectFactory.html">IObjectFactory</a> <code>Create(…)</code> methods.
+It sets the value to be returned by <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Aliases">Aliases</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string AliasKey = &quot;alias&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_IIdentifiedObject_DomainsKey" data-uid="OpenGis.Referencing.IIdentifiedObject.DomainsKey">
+    <span dir="auto">DomainsKey</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/IIdentifiedObject.cs#L76"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Key for the <code>&quot;domains&quot;</code> property to be given to the <a class="xref" href="OpenGis.Referencing.IObjectFactory.html">IObjectFactory</a> <code>Create(…)</code> methods.
+It sets the value to be returned by <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Domains">Domains</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string DomainsKey = &quot;domains&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_IIdentifiedObject_IdentifiersKey" data-uid="OpenGis.Referencing.IIdentifiedObject.IdentifiersKey">
+    <span dir="auto">IdentifiersKey</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/IIdentifiedObject.cs#L70"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Key for the <code>&quot;identifiers&quot;</code> property to be given to the <a class="xref" href="OpenGis.Referencing.IObjectFactory.html">IObjectFactory</a> <code>Create(…)</code>
+methods. It sets the value to be returned by <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Identifiers">Identifiers</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string IdentifiersKey = &quot;identifiers&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_IIdentifiedObject_NameKey" data-uid="OpenGis.Referencing.IIdentifiedObject.NameKey">
+    <span dir="auto">NameKey</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/IIdentifiedObject.cs#L58"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Key for the <code>&quot;name&quot;</code> property to be given to the <a class="xref" href="OpenGis.Referencing.IObjectFactory.html">IObjectFactory</a> <code>Create(…)</code> methods.
+It sets the value to be returned by <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Name">Name</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string NameKey = &quot;name&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_IIdentifiedObject_RemarksKey" data-uid="OpenGis.Referencing.IIdentifiedObject.RemarksKey">
+    <span dir="auto">RemarksKey</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/IIdentifiedObject.cs#L82"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Key for the <code>&quot;remarks&quot;</code> property to be given to the <a class="xref" href="OpenGis.Referencing.IObjectFactory.html">IObjectFactory</a> <code>Create(…)</code> methods.
+It sets the value to be returned by <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Remarks">Remarks</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string RemarksKey = &quot;remarks&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="OpenGis_Referencing_IIdentifiedObject_Aliases_" data-uid="OpenGis.Referencing.IIdentifiedObject.Aliases*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_IIdentifiedObject_Aliases" data-uid="OpenGis.Referencing.IIdentifiedObject.Aliases">
+    <span dir="auto">Aliases</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/IIdentifiedObject.cs#L95"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the alternative names and abbreviations by which this object is identified,
+or an empty collection if none.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;alias&quot;, Obligation.Optional, Specification.Iso19111)]
+IReadOnlyCollection&lt;IGenericName&gt; Aliases { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlycollection-1">IReadOnlyCollection</a>&lt;<a class="xref" href="OpenGis.Util.IGenericName.html">IGenericName</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="OpenGis_Referencing_IIdentifiedObject_Domains_" data-uid="OpenGis.Referencing.IIdentifiedObject.Domains*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_IIdentifiedObject_Domains" data-uid="OpenGis.Referencing.IIdentifiedObject.Domains">
+    <span dir="auto">Domains</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/IIdentifiedObject.cs#L124"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the usages of this CRS-related object, or an empty collection if none.
+A domain includes a scope (description of the primary purpose of this object) together with
+a domain of validity (spatial and temporal extent in which the object can be used).
+Those properties are paired together for facilitating descriptions of usage such as
+&quot;Purpose 1 in area A, purpose 2 in area B&quot;.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;ObjectUsage.domain&quot;, Obligation.Optional, Specification.Iso19111)]
+IReadOnlyCollection&lt;IObjectDomain&gt; Domains { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlycollection-1">IReadOnlyCollection</a>&lt;<a class="xref" href="OpenGis.Referencing.IObjectDomain.html">IObjectDomain</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_IIdentifiedObject_Domains_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p><b>Departure from ISO 19111 (generalization):</b> ISO 19111 defines this property in an <code>ObjectUsage</code>
+subtype, so that only datum, coordinate reference system and coordinate operation inherit it.
+GeoAPI relaxes this restriction for two reasons:</p>
+<ul><li>A need to specify a scope can also occur in other subtypes. For example, a Minkowski coordinate system
+    may want to specify the "For objects moving at relativistic speed" scope.</li><li>The <code>ObjectUsage</code> type name is at odds with the semantics of subclassing as an "is type of"
+    hierarchy. A CRS is not a type of object usage; it <em>contains</em> a description of object usage.</li></ul>
+</div>
+
+
+
+
+  <a id="OpenGis_Referencing_IIdentifiedObject_Identifiers_" data-uid="OpenGis.Referencing.IIdentifiedObject.Identifiers*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_IIdentifiedObject_Identifiers" data-uid="OpenGis.Referencing.IIdentifiedObject.Identifiers">
+    <span dir="auto">Identifiers</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/IIdentifiedObject.cs#L103"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the identifiers which reference elsewhere the object's defining information,
+or an empty set if none.
+Alternatively, identifiers by which this object can be referenced.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;identifier&quot;, Obligation.Optional, Specification.Iso19111)]
+IReadOnlySet&lt;IIdentifier&gt; Identifiers { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlyset-1">IReadOnlySet</a>&lt;<a class="xref" href="OpenGis.Metadata.IIdentifier.html">IIdentifier</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="OpenGis_Referencing_IIdentifiedObject_Name_" data-uid="OpenGis.Referencing.IIdentifiedObject.Name*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_IIdentifiedObject_Name" data-uid="OpenGis.Referencing.IIdentifiedObject.Name">
+    <span dir="auto">Name</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/IIdentifiedObject.cs#L87"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the primary name by which this object is identified.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;name&quot;, Obligation.Mandatory, Specification.Iso19111)]
+IIdentifier Name { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Metadata.IIdentifier.html">IIdentifier</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="OpenGis_Referencing_IIdentifiedObject_Remarks_" data-uid="OpenGis.Referencing.IIdentifiedObject.Remarks*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_IIdentifiedObject_Remarks" data-uid="OpenGis.Referencing.IIdentifiedObject.Remarks">
+    <span dir="auto">Remarks</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/IIdentifiedObject.cs#L131"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets comments on or information about this object, including data source information,
+or <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> if none.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;remarks&quot;, Obligation.Optional, Specification.Iso19111)]
+IInternationalString? Remarks { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.IInternationalString.html">IInternationalString</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="OpenGis_Referencing_IIdentifiedObject_ToWkt_" data-uid="OpenGis.Referencing.IIdentifiedObject.ToWkt*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_IIdentifiedObject_ToWkt" data-uid="OpenGis.Referencing.IIdentifiedObject.ToWkt">
+    <span dir="auto">ToWkt()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/IIdentifiedObject.cs#L155"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Formats a <i>Well-Known Text</i> (WKT) for this object.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">string ToWkt()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The Well-Known Text (WKT) for this object.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_IIdentifiedObject_ToWkt_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Well-Known Texts may come in two formats:</p>
+<ul><li>The current standard, WKT 2, is defined by <a class="xref" href="OpenGis.Annotation.Specification.html#OpenGis_Annotation_Specification_Iso19162">ISO 19162</a>.</li><li>The legacy format, WKT 1, was defined by <a class="xref" href="OpenGis.Annotation.Specification.html#OpenGis_Annotation_Specification_Ogc01009">OGC 01-009</a>.</li></ul>
+<p>
+Implementations are encouraged to format according to the most recent standard.
+This operation may fail if unsupported or if this instance contains elements that do not have
+a WKT representation. The default implementation always throws <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.notsupportedexception">NotSupportedException</a>.
+</p>
+<p>
+<b>Departure (extension):</b> this method is not part of the OGC specification. It has been added in order
+to provide the converse of the creation of a CRS from a WKT, which is defined in OGC 01-009.
+</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.notsupportedexception">NotSupportedException</a></dt>
+    <dd><p>This object cannot be formatted as WKT.</p>
+</dd>
+  </dl>
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          Copyright © 2026 Open Geospatial Consortium, Inc. Licensed under the Apache License, Version 2.0. Snapshot: may change at any time before release.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

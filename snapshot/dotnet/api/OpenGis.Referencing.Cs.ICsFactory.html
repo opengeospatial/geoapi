@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Interface ICsFactory | GeoAPI for .NET (4.0-SNAPSHOT) </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Interface ICsFactory | GeoAPI for .NET (4.0-SNAPSHOT) ">
+      
+      <meta name="description" content="Builds up complex coordinate systems from simpler objects or values.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/opengeospatial/geoapi/new/master/apiSpec/new?filename=OpenGis_Referencing_Cs_ICsFactory.md&amp;value=---%0Auid%3A%20OpenGis.Referencing.Cs.ICsFactory%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="GeoAPI for .NET">
+            GeoAPI for .NET
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="OpenGis.Referencing.Cs.ICsFactory">
+
+
+
+  <h1 id="OpenGis_Referencing_Cs_ICsFactory" data-uid="OpenGis.Referencing.Cs.ICsFactory" class="text-break">
+    <span dir="auto">Interface ICsFactory</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/ICsFactory.cs#L44"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">OpenGis</span>.<a class="xref" href="OpenGis.Referencing.html">Referencing</a>.<a class="xref" href="OpenGis.Referencing.Cs.html">Cs</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>OpenGis.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Builds up complex coordinate systems from simpler objects or values.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public interface ICsFactory : IObjectFactory, IFactory</code></pre>
+  </div>
+
+
+
+
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="OpenGis.Util.IFactory.html#OpenGis_Util_IFactory_Vendor">IFactory.Vendor</a>
+    </div>
+  </dd></dl>
+
+
+
+
+  <h2 id="OpenGis_Referencing_Cs_ICsFactory_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>
+This factory allows applications to make coordinate systems that cannot be created by an
+<a class="xref" href="OpenGis.Referencing.Cs.ICsAuthorityFactory.html">ICsAuthorityFactory</a>. This factory is very flexible, whereas the authority factory is easier to use.
+So <a class="xref" href="OpenGis.Referencing.Cs.ICsAuthorityFactory.html">ICsAuthorityFactory</a> can be used to make "standard" coordinate systems,
+and <a class="xref" href="OpenGis.Referencing.Cs.ICsFactory.html">ICsFactory</a> can be used to make "special" coordinate systems.
+</p>
+<p>
+<b>Metadata.</b> All factory methods expect metadata as key-value pairs in a dictionary argument, followed by
+one or more arguments of specific types. The standard keys are listed in <a class="xref" href="OpenGis.Referencing.IObjectFactory.html">IObjectFactory</a>.
+</p>
+<p>
+<b>Default methods.</b> All <code>Create(…)</code> methods in this interface are optional.
+If a method is not implemented, the default is to throw an <a class="xref" href="OpenGis.Util.UnimplementedServiceException.html">UnimplementedServiceException</a>
+with a message saying that the type or service is not supported.
+</p>
+</div>
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="OpenGis_Referencing_Cs_ICsFactory_CreateAffineCs_" data-uid="OpenGis.Referencing.Cs.ICsFactory.CreateAffineCs*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Cs_ICsFactory_CreateAffineCs_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__OpenGis_Referencing_Cs_ICoordinateSystemAxis_OpenGis_Referencing_Cs_ICoordinateSystemAxis_" data-uid="OpenGis.Referencing.Cs.ICsFactory.CreateAffineCs(System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object},OpenGis.Referencing.Cs.ICoordinateSystemAxis,OpenGis.Referencing.Cs.ICoordinateSystemAxis)">
+    <span dir="auto">CreateAffineCs(IReadOnlyDictionary&lt;string, object&gt;, ICoordinateSystemAxis, ICoordinateSystemAxis)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/ICsFactory.cs#L105"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a two-dimensional affine coordinate system from the given pair of axes.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">IAffineCs CreateAffineCs(IReadOnlyDictionary&lt;string, object&gt; properties, ICoordinateSystemAxis axis0, ICoordinateSystemAxis axis1)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>properties</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2">IReadOnlyDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>&gt;</dt>
+    <dd><p>The name and other properties to give to the new object.
+The available properties are listed in <a class="xref" href="OpenGis.Referencing.IObjectFactory.html">IObjectFactory</a>.</p>
+</dd>
+    <dt><code>axis0</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html">ICoordinateSystemAxis</a></dt>
+    <dd><p>The first axis.</p>
+</dd>
+    <dt><code>axis1</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html">ICoordinateSystemAxis</a></dt>
+    <dd><p>The second axis.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.IAffineCs.html">IAffineCs</a></dt>
+    <dd><p>The coordinate system for the given properties and axes.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Cs_ICsFactory_CreateAffineCs_" data-uid="OpenGis.Referencing.Cs.ICsFactory.CreateAffineCs*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Cs_ICsFactory_CreateAffineCs_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__OpenGis_Referencing_Cs_ICoordinateSystemAxis_OpenGis_Referencing_Cs_ICoordinateSystemAxis_OpenGis_Referencing_Cs_ICoordinateSystemAxis_" data-uid="OpenGis.Referencing.Cs.ICsFactory.CreateAffineCs(System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object},OpenGis.Referencing.Cs.ICoordinateSystemAxis,OpenGis.Referencing.Cs.ICoordinateSystemAxis,OpenGis.Referencing.Cs.ICoordinateSystemAxis)">
+    <span dir="auto">CreateAffineCs(IReadOnlyDictionary&lt;string, object&gt;, ICoordinateSystemAxis, ICoordinateSystemAxis, ICoordinateSystemAxis)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/ICsFactory.cs#L121"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a three-dimensional affine coordinate system from the given set of axes.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">IAffineCs CreateAffineCs(IReadOnlyDictionary&lt;string, object&gt; properties, ICoordinateSystemAxis axis0, ICoordinateSystemAxis axis1, ICoordinateSystemAxis axis2)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>properties</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2">IReadOnlyDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>&gt;</dt>
+    <dd><p>The name and other properties to give to the new object.
+The available properties are listed in <a class="xref" href="OpenGis.Referencing.IObjectFactory.html">IObjectFactory</a>.</p>
+</dd>
+    <dt><code>axis0</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html">ICoordinateSystemAxis</a></dt>
+    <dd><p>The first axis.</p>
+</dd>
+    <dt><code>axis1</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html">ICoordinateSystemAxis</a></dt>
+    <dd><p>The second axis.</p>
+</dd>
+    <dt><code>axis2</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html">ICoordinateSystemAxis</a></dt>
+    <dd><p>The third axis.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.IAffineCs.html">IAffineCs</a></dt>
+    <dd><p>The coordinate system for the given properties and axes.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Cs_ICsFactory_CreateCartesianCs_" data-uid="OpenGis.Referencing.Cs.ICsFactory.CreateCartesianCs*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Cs_ICsFactory_CreateCartesianCs_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__OpenGis_Referencing_Cs_ICoordinateSystemAxis_OpenGis_Referencing_Cs_ICoordinateSystemAxis_" data-uid="OpenGis.Referencing.Cs.ICsFactory.CreateCartesianCs(System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object},OpenGis.Referencing.Cs.ICoordinateSystemAxis,OpenGis.Referencing.Cs.ICoordinateSystemAxis)">
+    <span dir="auto">CreateCartesianCs(IReadOnlyDictionary&lt;string, object&gt;, ICoordinateSystemAxis, ICoordinateSystemAxis)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/ICsFactory.cs#L73"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a two-dimensional Cartesian coordinate system from the given pair of axes.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">ICartesianCs CreateCartesianCs(IReadOnlyDictionary&lt;string, object&gt; properties, ICoordinateSystemAxis axis0, ICoordinateSystemAxis axis1)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>properties</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2">IReadOnlyDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>&gt;</dt>
+    <dd><p>The name and other properties to give to the new object.
+The available properties are listed in <a class="xref" href="OpenGis.Referencing.IObjectFactory.html">IObjectFactory</a>.</p>
+</dd>
+    <dt><code>axis0</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html">ICoordinateSystemAxis</a></dt>
+    <dd><p>The first axis.</p>
+</dd>
+    <dt><code>axis1</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html">ICoordinateSystemAxis</a></dt>
+    <dd><p>The second axis.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.ICartesianCs.html">ICartesianCs</a></dt>
+    <dd><p>The coordinate system for the given properties and axes.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Cs_ICsFactory_CreateCartesianCs_" data-uid="OpenGis.Referencing.Cs.ICsFactory.CreateCartesianCs*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Cs_ICsFactory_CreateCartesianCs_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__OpenGis_Referencing_Cs_ICoordinateSystemAxis_OpenGis_Referencing_Cs_ICoordinateSystemAxis_OpenGis_Referencing_Cs_ICoordinateSystemAxis_" data-uid="OpenGis.Referencing.Cs.ICsFactory.CreateCartesianCs(System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object},OpenGis.Referencing.Cs.ICoordinateSystemAxis,OpenGis.Referencing.Cs.ICoordinateSystemAxis,OpenGis.Referencing.Cs.ICoordinateSystemAxis)">
+    <span dir="auto">CreateCartesianCs(IReadOnlyDictionary&lt;string, object&gt;, ICoordinateSystemAxis, ICoordinateSystemAxis, ICoordinateSystemAxis)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/ICsFactory.cs#L89"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a three-dimensional Cartesian coordinate system from the given set of axes.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">ICartesianCs CreateCartesianCs(IReadOnlyDictionary&lt;string, object&gt; properties, ICoordinateSystemAxis axis0, ICoordinateSystemAxis axis1, ICoordinateSystemAxis axis2)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>properties</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2">IReadOnlyDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>&gt;</dt>
+    <dd><p>The name and other properties to give to the new object.
+The available properties are listed in <a class="xref" href="OpenGis.Referencing.IObjectFactory.html">IObjectFactory</a>.</p>
+</dd>
+    <dt><code>axis0</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html">ICoordinateSystemAxis</a></dt>
+    <dd><p>The first axis.</p>
+</dd>
+    <dt><code>axis1</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html">ICoordinateSystemAxis</a></dt>
+    <dd><p>The second axis.</p>
+</dd>
+    <dt><code>axis2</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html">ICoordinateSystemAxis</a></dt>
+    <dd><p>The third axis.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.ICartesianCs.html">ICartesianCs</a></dt>
+    <dd><p>The coordinate system for the given properties and axes.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Cs_ICsFactory_CreateCoordinateSystemAxis_" data-uid="OpenGis.Referencing.Cs.ICsFactory.CreateCoordinateSystemAxis*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Cs_ICsFactory_CreateCoordinateSystemAxis_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__System_String_OpenGis_Referencing_Cs_AxisDirection_OpenGis_Util_Measure_IUnitOfMeasure_" data-uid="OpenGis.Referencing.Cs.ICsFactory.CreateCoordinateSystemAxis(System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object},System.String,OpenGis.Referencing.Cs.AxisDirection,OpenGis.Util.Measure.IUnitOfMeasure)">
+    <span dir="auto">CreateCoordinateSystemAxis(IReadOnlyDictionary&lt;string, object&gt;, string, AxisDirection, IUnitOfMeasure?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/ICsFactory.cs#L57"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a coordinate system axis from an abbreviation and a unit.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">ICoordinateSystemAxis CreateCoordinateSystemAxis(IReadOnlyDictionary&lt;string, object&gt; properties, string abbreviation, AxisDirection direction, IUnitOfMeasure? unit)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>properties</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2">IReadOnlyDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>&gt;</dt>
+    <dd><p>The name and other properties to give to the new object.
+The available properties are listed in <a class="xref" href="OpenGis.Referencing.IObjectFactory.html">IObjectFactory</a>.</p>
+</dd>
+    <dt><code>abbreviation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The coordinate axis abbreviation.</p>
+</dd>
+    <dt><code>direction</code> <a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd><p>The axis direction.</p>
+</dd>
+    <dt><code>unit</code> <a class="xref" href="OpenGis.Util.Measure.IUnitOfMeasure.html">IUnitOfMeasure</a></dt>
+    <dd><p>The coordinate axis unit. May be <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> only in the cases
+documented in <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html#OpenGis_Referencing_Cs_ICoordinateSystemAxis_Unit">Unit</a>.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html">ICoordinateSystemAxis</a></dt>
+    <dd><p>The axis for the given properties.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Cs_ICsFactory_CreateCylindricalCs_" data-uid="OpenGis.Referencing.Cs.ICsFactory.CreateCylindricalCs*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Cs_ICsFactory_CreateCylindricalCs_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__OpenGis_Referencing_Cs_ICoordinateSystemAxis_OpenGis_Referencing_Cs_ICoordinateSystemAxis_OpenGis_Referencing_Cs_ICoordinateSystemAxis_" data-uid="OpenGis.Referencing.Cs.ICsFactory.CreateCylindricalCs(System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object},OpenGis.Referencing.Cs.ICoordinateSystemAxis,OpenGis.Referencing.Cs.ICoordinateSystemAxis,OpenGis.Referencing.Cs.ICoordinateSystemAxis)">
+    <span dir="auto">CreateCylindricalCs(IReadOnlyDictionary&lt;string, object&gt;, ICoordinateSystemAxis, ICoordinateSystemAxis, ICoordinateSystemAxis)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/ICsFactory.cs#L153"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a cylindrical coordinate system from the given set of axes.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">ICylindricalCs CreateCylindricalCs(IReadOnlyDictionary&lt;string, object&gt; properties, ICoordinateSystemAxis axis0, ICoordinateSystemAxis axis1, ICoordinateSystemAxis axis2)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>properties</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2">IReadOnlyDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>&gt;</dt>
+    <dd><p>The name and other properties to give to the new object.
+The available properties are listed in <a class="xref" href="OpenGis.Referencing.IObjectFactory.html">IObjectFactory</a>.</p>
+</dd>
+    <dt><code>axis0</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html">ICoordinateSystemAxis</a></dt>
+    <dd><p>The first axis.</p>
+</dd>
+    <dt><code>axis1</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html">ICoordinateSystemAxis</a></dt>
+    <dd><p>The second axis.</p>
+</dd>
+    <dt><code>axis2</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html">ICoordinateSystemAxis</a></dt>
+    <dd><p>The third axis.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.ICylindricalCs.html">ICylindricalCs</a></dt>
+    <dd><p>The coordinate system for the given properties and axes.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Cs_ICsFactory_CreateEllipsoidalCs_" data-uid="OpenGis.Referencing.Cs.ICsFactory.CreateEllipsoidalCs*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Cs_ICsFactory_CreateEllipsoidalCs_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__OpenGis_Referencing_Cs_ICoordinateSystemAxis_OpenGis_Referencing_Cs_ICoordinateSystemAxis_" data-uid="OpenGis.Referencing.Cs.ICsFactory.CreateEllipsoidalCs(System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object},OpenGis.Referencing.Cs.ICoordinateSystemAxis,OpenGis.Referencing.Cs.ICoordinateSystemAxis)">
+    <span dir="auto">CreateEllipsoidalCs(IReadOnlyDictionary&lt;string, object&gt;, ICoordinateSystemAxis, ICoordinateSystemAxis)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/ICsFactory.cs#L203"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates an ellipsoidal coordinate system without ellipsoidal height.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">IEllipsoidalCs CreateEllipsoidalCs(IReadOnlyDictionary&lt;string, object&gt; properties, ICoordinateSystemAxis axis0, ICoordinateSystemAxis axis1)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>properties</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2">IReadOnlyDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>&gt;</dt>
+    <dd><p>The name and other properties to give to the new object.
+The available properties are listed in <a class="xref" href="OpenGis.Referencing.IObjectFactory.html">IObjectFactory</a>.</p>
+</dd>
+    <dt><code>axis0</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html">ICoordinateSystemAxis</a></dt>
+    <dd><p>The first axis.</p>
+</dd>
+    <dt><code>axis1</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html">ICoordinateSystemAxis</a></dt>
+    <dd><p>The second axis.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.IEllipsoidalCs.html">IEllipsoidalCs</a></dt>
+    <dd><p>The coordinate system for the given properties and axes.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Cs_ICsFactory_CreateEllipsoidalCs_" data-uid="OpenGis.Referencing.Cs.ICsFactory.CreateEllipsoidalCs*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Cs_ICsFactory_CreateEllipsoidalCs_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__OpenGis_Referencing_Cs_ICoordinateSystemAxis_OpenGis_Referencing_Cs_ICoordinateSystemAxis_OpenGis_Referencing_Cs_ICoordinateSystemAxis_" data-uid="OpenGis.Referencing.Cs.ICsFactory.CreateEllipsoidalCs(System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object},OpenGis.Referencing.Cs.ICoordinateSystemAxis,OpenGis.Referencing.Cs.ICoordinateSystemAxis,OpenGis.Referencing.Cs.ICoordinateSystemAxis)">
+    <span dir="auto">CreateEllipsoidalCs(IReadOnlyDictionary&lt;string, object&gt;, ICoordinateSystemAxis, ICoordinateSystemAxis, ICoordinateSystemAxis)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/ICsFactory.cs#L219"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates an ellipsoidal coordinate system with ellipsoidal height.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">IEllipsoidalCs CreateEllipsoidalCs(IReadOnlyDictionary&lt;string, object&gt; properties, ICoordinateSystemAxis axis0, ICoordinateSystemAxis axis1, ICoordinateSystemAxis axis2)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>properties</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2">IReadOnlyDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>&gt;</dt>
+    <dd><p>The name and other properties to give to the new object.
+The available properties are listed in <a class="xref" href="OpenGis.Referencing.IObjectFactory.html">IObjectFactory</a>.</p>
+</dd>
+    <dt><code>axis0</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html">ICoordinateSystemAxis</a></dt>
+    <dd><p>The first axis.</p>
+</dd>
+    <dt><code>axis1</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html">ICoordinateSystemAxis</a></dt>
+    <dd><p>The second axis.</p>
+</dd>
+    <dt><code>axis2</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html">ICoordinateSystemAxis</a></dt>
+    <dd><p>The third axis.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.IEllipsoidalCs.html">IEllipsoidalCs</a></dt>
+    <dd><p>The coordinate system for the given properties and axes.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Cs_ICsFactory_CreateLinearCs_" data-uid="OpenGis.Referencing.Cs.ICsFactory.CreateLinearCs*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Cs_ICsFactory_CreateLinearCs_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__OpenGis_Referencing_Cs_ICoordinateSystemAxis_" data-uid="OpenGis.Referencing.Cs.ICsFactory.CreateLinearCs(System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object},OpenGis.Referencing.Cs.ICoordinateSystemAxis)">
+    <span dir="auto">CreateLinearCs(IReadOnlyDictionary&lt;string, object&gt;, ICoordinateSystemAxis)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/ICsFactory.cs#L273"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a linear coordinate system.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">ILinearCs CreateLinearCs(IReadOnlyDictionary&lt;string, object&gt; properties, ICoordinateSystemAxis axis)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>properties</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2">IReadOnlyDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>&gt;</dt>
+    <dd><p>The name and other properties to give to the new object.
+The available properties are listed in <a class="xref" href="OpenGis.Referencing.IObjectFactory.html">IObjectFactory</a>.</p>
+</dd>
+    <dt><code>axis</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html">ICoordinateSystemAxis</a></dt>
+    <dd><p>The axis.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.ILinearCs.html">ILinearCs</a></dt>
+    <dd><p>The coordinate system for the given properties and axes.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Cs_ICsFactory_CreateParametricCs_" data-uid="OpenGis.Referencing.Cs.ICsFactory.CreateParametricCs*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Cs_ICsFactory_CreateParametricCs_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__OpenGis_Referencing_Cs_ICoordinateSystemAxis_" data-uid="OpenGis.Referencing.Cs.ICsFactory.CreateParametricCs(System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object},OpenGis.Referencing.Cs.ICoordinateSystemAxis)">
+    <span dir="auto">CreateParametricCs(IReadOnlyDictionary&lt;string, object&gt;, ICoordinateSystemAxis)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/ICsFactory.cs#L260"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a parametric coordinate system.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">IParametricCs CreateParametricCs(IReadOnlyDictionary&lt;string, object&gt; properties, ICoordinateSystemAxis axis)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>properties</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2">IReadOnlyDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>&gt;</dt>
+    <dd><p>The name and other properties to give to the new object.
+The available properties are listed in <a class="xref" href="OpenGis.Referencing.IObjectFactory.html">IObjectFactory</a>.</p>
+</dd>
+    <dt><code>axis</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html">ICoordinateSystemAxis</a></dt>
+    <dd><p>The axis.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.IParametricCs.html">IParametricCs</a></dt>
+    <dd><p>The coordinate system for the given properties and axes.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Cs_ICsFactory_CreatePolarCs_" data-uid="OpenGis.Referencing.Cs.ICsFactory.CreatePolarCs*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Cs_ICsFactory_CreatePolarCs_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__OpenGis_Referencing_Cs_ICoordinateSystemAxis_OpenGis_Referencing_Cs_ICoordinateSystemAxis_" data-uid="OpenGis.Referencing.Cs.ICsFactory.CreatePolarCs(System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object},OpenGis.Referencing.Cs.ICoordinateSystemAxis,OpenGis.Referencing.Cs.ICoordinateSystemAxis)">
+    <span dir="auto">CreatePolarCs(IReadOnlyDictionary&lt;string, object&gt;, ICoordinateSystemAxis, ICoordinateSystemAxis)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/ICsFactory.cs#L137"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a polar coordinate system from the given pair of axes.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">IPolarCs CreatePolarCs(IReadOnlyDictionary&lt;string, object&gt; properties, ICoordinateSystemAxis axis0, ICoordinateSystemAxis axis1)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>properties</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2">IReadOnlyDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>&gt;</dt>
+    <dd><p>The name and other properties to give to the new object.
+The available properties are listed in <a class="xref" href="OpenGis.Referencing.IObjectFactory.html">IObjectFactory</a>.</p>
+</dd>
+    <dt><code>axis0</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html">ICoordinateSystemAxis</a></dt>
+    <dd><p>The first axis.</p>
+</dd>
+    <dt><code>axis1</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html">ICoordinateSystemAxis</a></dt>
+    <dd><p>The second axis.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.IPolarCs.html">IPolarCs</a></dt>
+    <dd><p>The coordinate system for the given properties and axes.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Cs_ICsFactory_CreateSphericalCs_" data-uid="OpenGis.Referencing.Cs.ICsFactory.CreateSphericalCs*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Cs_ICsFactory_CreateSphericalCs_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__OpenGis_Referencing_Cs_ICoordinateSystemAxis_OpenGis_Referencing_Cs_ICoordinateSystemAxis_" data-uid="OpenGis.Referencing.Cs.ICsFactory.CreateSphericalCs(System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object},OpenGis.Referencing.Cs.ICoordinateSystemAxis,OpenGis.Referencing.Cs.ICoordinateSystemAxis)">
+    <span dir="auto">CreateSphericalCs(IReadOnlyDictionary&lt;string, object&gt;, ICoordinateSystemAxis, ICoordinateSystemAxis)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/ICsFactory.cs#L170"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a spherical coordinate system without radius.
+The two axes shall use angular units.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">ISphericalCs CreateSphericalCs(IReadOnlyDictionary&lt;string, object&gt; properties, ICoordinateSystemAxis axis0, ICoordinateSystemAxis axis1)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>properties</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2">IReadOnlyDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>&gt;</dt>
+    <dd><p>The name and other properties to give to the new object.
+The available properties are listed in <a class="xref" href="OpenGis.Referencing.IObjectFactory.html">IObjectFactory</a>.</p>
+</dd>
+    <dt><code>axis0</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html">ICoordinateSystemAxis</a></dt>
+    <dd><p>The first axis.</p>
+</dd>
+    <dt><code>axis1</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html">ICoordinateSystemAxis</a></dt>
+    <dd><p>The second axis.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.ISphericalCs.html">ISphericalCs</a></dt>
+    <dd><p>The coordinate system for the given properties and axes.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Cs_ICsFactory_CreateSphericalCs_" data-uid="OpenGis.Referencing.Cs.ICsFactory.CreateSphericalCs*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Cs_ICsFactory_CreateSphericalCs_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__OpenGis_Referencing_Cs_ICoordinateSystemAxis_OpenGis_Referencing_Cs_ICoordinateSystemAxis_OpenGis_Referencing_Cs_ICoordinateSystemAxis_" data-uid="OpenGis.Referencing.Cs.ICsFactory.CreateSphericalCs(System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object},OpenGis.Referencing.Cs.ICoordinateSystemAxis,OpenGis.Referencing.Cs.ICoordinateSystemAxis,OpenGis.Referencing.Cs.ICoordinateSystemAxis)">
+    <span dir="auto">CreateSphericalCs(IReadOnlyDictionary&lt;string, object&gt;, ICoordinateSystemAxis, ICoordinateSystemAxis, ICoordinateSystemAxis)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/ICsFactory.cs#L187"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a spherical coordinate system from the given set of axes.
+Two axes shall use angular units and one axis shall use linear units.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">ISphericalCs CreateSphericalCs(IReadOnlyDictionary&lt;string, object&gt; properties, ICoordinateSystemAxis axis0, ICoordinateSystemAxis axis1, ICoordinateSystemAxis axis2)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>properties</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2">IReadOnlyDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>&gt;</dt>
+    <dd><p>The name and other properties to give to the new object.
+The available properties are listed in <a class="xref" href="OpenGis.Referencing.IObjectFactory.html">IObjectFactory</a>.</p>
+</dd>
+    <dt><code>axis0</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html">ICoordinateSystemAxis</a></dt>
+    <dd><p>The first axis.</p>
+</dd>
+    <dt><code>axis1</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html">ICoordinateSystemAxis</a></dt>
+    <dd><p>The second axis.</p>
+</dd>
+    <dt><code>axis2</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html">ICoordinateSystemAxis</a></dt>
+    <dd><p>The third axis.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.ISphericalCs.html">ISphericalCs</a></dt>
+    <dd><p>The coordinate system for the given properties and axes.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Cs_ICsFactory_CreateTemporalCs_" data-uid="OpenGis.Referencing.Cs.ICsFactory.CreateTemporalCs*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Cs_ICsFactory_CreateTemporalCs_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__OpenGis_Referencing_Cs_ICoordinateSystemAxis_" data-uid="OpenGis.Referencing.Cs.ICsFactory.CreateTemporalCs(System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object},OpenGis.Referencing.Cs.ICoordinateSystemAxis)">
+    <span dir="auto">CreateTemporalCs(IReadOnlyDictionary&lt;string, object&gt;, ICoordinateSystemAxis)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/ICsFactory.cs#L247"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a temporal coordinate system.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">ITemporalCs CreateTemporalCs(IReadOnlyDictionary&lt;string, object&gt; properties, ICoordinateSystemAxis axis)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>properties</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2">IReadOnlyDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>&gt;</dt>
+    <dd><p>The name and other properties to give to the new object.
+The available properties are listed in <a class="xref" href="OpenGis.Referencing.IObjectFactory.html">IObjectFactory</a>.</p>
+</dd>
+    <dt><code>axis</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html">ICoordinateSystemAxis</a></dt>
+    <dd><p>The axis.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.ITemporalCs.html">ITemporalCs</a></dt>
+    <dd><p>The coordinate system for the given properties and axes.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Cs_ICsFactory_CreateVerticalCs_" data-uid="OpenGis.Referencing.Cs.ICsFactory.CreateVerticalCs*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Cs_ICsFactory_CreateVerticalCs_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__OpenGis_Referencing_Cs_ICoordinateSystemAxis_" data-uid="OpenGis.Referencing.Cs.ICsFactory.CreateVerticalCs(System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object},OpenGis.Referencing.Cs.ICoordinateSystemAxis)">
+    <span dir="auto">CreateVerticalCs(IReadOnlyDictionary&lt;string, object&gt;, ICoordinateSystemAxis)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/ICsFactory.cs#L234"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a vertical coordinate system.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">IVerticalCs CreateVerticalCs(IReadOnlyDictionary&lt;string, object&gt; properties, ICoordinateSystemAxis axis)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>properties</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2">IReadOnlyDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>&gt;</dt>
+    <dd><p>The name and other properties to give to the new object.
+The available properties are listed in <a class="xref" href="OpenGis.Referencing.IObjectFactory.html">IObjectFactory</a>.</p>
+</dd>
+    <dt><code>axis</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html">ICoordinateSystemAxis</a></dt>
+    <dd><p>The axis.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.IVerticalCs.html">IVerticalCs</a></dt>
+    <dd><p>The coordinate system for the given properties and axes.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed.</p>
+</dd>
+  </dl>
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          Copyright © 2026 Open Geospatial Consortium, Inc. Licensed under the Apache License, Version 2.0. Snapshot: may change at any time before release.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

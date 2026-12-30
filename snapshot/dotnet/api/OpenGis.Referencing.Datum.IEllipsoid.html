@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Interface IEllipsoid | GeoAPI for .NET (4.0-SNAPSHOT) </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Interface IEllipsoid | GeoAPI for .NET (4.0-SNAPSHOT) ">
+      
+      <meta name="description" content="Geometric figure that can be used to describe the approximate shape of a planet. For the Earth the ellipsoid is bi-axial with rotation about the polar axis. For other planets, the ellipsoid may be tri-axial.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/opengeospatial/geoapi/new/master/apiSpec/new?filename=OpenGis_Referencing_Datum_IEllipsoid.md&amp;value=---%0Auid%3A%20OpenGis.Referencing.Datum.IEllipsoid%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="GeoAPI for .NET">
+            GeoAPI for .NET
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="OpenGis.Referencing.Datum.IEllipsoid">
+
+
+
+  <h1 id="OpenGis_Referencing_Datum_IEllipsoid" data-uid="OpenGis.Referencing.Datum.IEllipsoid" class="text-break">
+    <span dir="auto">Interface IEllipsoid</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Datum/IEllipsoid.cs#L52"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">OpenGis</span>.<a class="xref" href="OpenGis.Referencing.html">Referencing</a>.<a class="xref" href="OpenGis.Referencing.Datum.html">Datum</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>OpenGis.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Geometric figure that can be used to describe the approximate shape of a planet.
+For the Earth the ellipsoid is bi-axial with rotation about the polar axis.
+For other planets, the ellipsoid may be tri-axial.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;Ellipsoid&quot;, Specification.Iso19111)]
+public interface IEllipsoid : IIdentifiedObject</code></pre>
+  </div>
+
+
+
+
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_NameKey">IIdentifiedObject.NameKey</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_AliasKey">IIdentifiedObject.AliasKey</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_IdentifiersKey">IIdentifiedObject.IdentifiersKey</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_DomainsKey">IIdentifiedObject.DomainsKey</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_RemarksKey">IIdentifiedObject.RemarksKey</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Name">IIdentifiedObject.Name</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Aliases">IIdentifiedObject.Aliases</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Identifiers">IIdentifiedObject.Identifiers</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Domains">IIdentifiedObject.Domains</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_Remarks">IIdentifiedObject.Remarks</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html#OpenGis_Referencing_IIdentifiedObject_ToWkt">IIdentifiedObject.ToWkt()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+  <h2 id="OpenGis_Referencing_Datum_IEllipsoid_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>An ellipsoid requires two or three defining parameters:</p>
+<ul><li>The <a class="xref" href="OpenGis.Referencing.Datum.IEllipsoid.html#OpenGis_Referencing_Datum_IEllipsoid_SemiMajorAxis">semi-major axis</a>.</li><li>Either the <a class="xref" href="OpenGis.Referencing.Datum.IEllipsoid.html#OpenGis_Referencing_Datum_IEllipsoid_SemiMinorAxis">semi-minor axis</a> or the
+    <a class="xref" href="OpenGis.Referencing.Datum.IEllipsoid.html#OpenGis_Referencing_Datum_IEllipsoid_InverseFlattening">inverse flattening</a>.</li><li>Optionally a <a class="xref" href="OpenGis.Referencing.Datum.IEllipsoid.html#OpenGis_Referencing_Datum_IEllipsoid_SemiMedianAxis">semi-median axis</a> (for planetary applications).</li></ul>
+<p>
+For some applications, for example small-scale mapping in atlases, a spherical approximation
+of the geoid's surface is used, requiring only the radius of the sphere to be specified.
+</p>
+<p>
+<b>Departure from ISO 19111 (constraint):</b> ISO 19111 defines the union named <code>secondDefiningParameter</code>
+as being either <code>semiMinorAxis</code> or <code>inverseFlattening</code>. The union construct does not exist in C#.
+GeoAPI requires both ellipsoidal parameters, as was done in OGC 01-009. However, implementers could readily permit
+users to only provide one of the two parameters by creating a class which calculates the second parameter
+from the first. For precision, GeoAPI imports the <a class="xref" href="OpenGis.Referencing.Datum.IEllipsoid.html#OpenGis_Referencing_Datum_IEllipsoid_IsIvfDefinitive">IsIvfDefinitive</a> attribute from OGC 01-009
+to enable the user to establish which of the two parameters was used to define the instance.
+</p>
+</div>
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="OpenGis_Referencing_Datum_IEllipsoid_AxisUnit_" data-uid="OpenGis.Referencing.Datum.IEllipsoid.AxisUnit*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Datum_IEllipsoid_AxisUnit" data-uid="OpenGis.Referencing.Datum.IEllipsoid.AxisUnit">
+    <span dir="auto">AxisUnit</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Datum/IEllipsoid.cs#L58"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the linear unit of the semi-major, semi-minor and semi-median axis values.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;getAxisUnit&quot;, Obligation.Mandatory, Specification.Ogc01009)]
+IUnitOfMeasure AxisUnit { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.Measure.IUnitOfMeasure.html">IUnitOfMeasure</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="OpenGis_Referencing_Datum_IEllipsoid_InverseFlattening_" data-uid="OpenGis.Referencing.Datum.IEllipsoid.InverseFlattening*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Datum_IEllipsoid_InverseFlattening" data-uid="OpenGis.Referencing.Datum.IEllipsoid.InverseFlattening">
+    <span dir="auto">InverseFlattening</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Datum/IEllipsoid.cs#L90"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the value of the inverse of the flattening constant.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;secondDefiningParameter.inverseFlattening&quot;, Obligation.Conditional, Specification.Iso19111)]
+double InverseFlattening { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_Datum_IEllipsoid_InverseFlattening_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>The inverse flattening is related to the equatorial and polar radius by the formula
+<code>ivf = equatorial / (equatorial - polar)</code>. For perfect spheres (i.e. if <a class="xref" href="OpenGis.Referencing.Datum.IEllipsoid.html#OpenGis_Referencing_Datum_IEllipsoid_IsSphere">IsSphere</a>
+is <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/bool">true</a>), the <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double.positiveinfinity">PositiveInfinity</a> value is used.</p>
+</div>
+
+
+
+
+  <a id="OpenGis_Referencing_Datum_IEllipsoid_IsIvfDefinitive_" data-uid="OpenGis.Referencing.Datum.IEllipsoid.IsIvfDefinitive*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Datum_IEllipsoid_IsIvfDefinitive" data-uid="OpenGis.Referencing.Datum.IEllipsoid.IsIvfDefinitive">
+    <span dir="auto">IsIvfDefinitive</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Datum/IEllipsoid.cs#L102"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets whether the <a class="xref" href="OpenGis.Referencing.Datum.IEllipsoid.html#OpenGis_Referencing_Datum_IEllipsoid_InverseFlattening">inverse flattening</a> (IVF) is definitive for this ellipsoid.
+If <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/bool">false</a>, then the <a class="xref" href="OpenGis.Referencing.Datum.IEllipsoid.html#OpenGis_Referencing_Datum_IEllipsoid_SemiMinorAxis">polar radius</a> is definitive.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;CS_Ellipsoid.isIvfDefinitive&quot;, Obligation.Mandatory, Specification.Ogc01009)]
+bool IsIvfDefinitive { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_Datum_IEllipsoid_IsIvfDefinitive_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Some ellipsoids use the IVF as the defining value, and calculate the polar radius whenever asked.
+Other ellipsoids use the polar radius to calculate the IVF whenever asked.
+This distinction can be important to avoid floating-point rounding errors.</p>
+</div>
+
+
+
+
+  <a id="OpenGis_Referencing_Datum_IEllipsoid_IsSphere_" data-uid="OpenGis.Referencing.Datum.IEllipsoid.IsSphere*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Datum_IEllipsoid_IsSphere" data-uid="OpenGis.Referencing.Datum.IEllipsoid.IsSphere">
+    <span dir="auto">IsSphere</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Datum/IEllipsoid.cs#L110"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets whether the ellipsoid is degenerate and is actually a sphere.
+The sphere is completely defined by the <a class="xref" href="OpenGis.Referencing.Datum.IEllipsoid.html#OpenGis_Referencing_Datum_IEllipsoid_SemiMajorAxis">semi-major axis</a>,
+which is the radius of the sphere.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;secondDefiningParameter.isSphere&quot;, Obligation.Conditional, Specification.Iso19111)]
+bool IsSphere { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="OpenGis_Referencing_Datum_IEllipsoid_SemiMajorAxis_" data-uid="OpenGis.Referencing.Datum.IEllipsoid.SemiMajorAxis*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Datum_IEllipsoid_SemiMajorAxis" data-uid="OpenGis.Referencing.Datum.IEllipsoid.SemiMajorAxis">
+    <span dir="auto">SemiMajorAxis</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Datum/IEllipsoid.cs#L65"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the length of the semi-major axis of the ellipsoid.
+This is the equatorial radius in <a class="xref" href="OpenGis.Referencing.Datum.IEllipsoid.html#OpenGis_Referencing_Datum_IEllipsoid_AxisUnit">axis linear unit</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;semiMajorAxis&quot;, Obligation.Mandatory, Specification.Iso19111)]
+double SemiMajorAxis { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="OpenGis_Referencing_Datum_IEllipsoid_SemiMedianAxis_" data-uid="OpenGis.Referencing.Datum.IEllipsoid.SemiMedianAxis*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Datum_IEllipsoid_SemiMedianAxis" data-uid="OpenGis.Referencing.Datum.IEllipsoid.SemiMedianAxis">
+    <span dir="auto">SemiMedianAxis</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Datum/IEllipsoid.cs#L72"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the length of the semi-median axis of a triaxial ellipsoid,
+or <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> if the ellipsoid is biaxial.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;semiMedianAxis&quot;, Obligation.Optional, Specification.Iso19111)]
+double? SemiMedianAxis { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="OpenGis_Referencing_Datum_IEllipsoid_SemiMinorAxis_" data-uid="OpenGis.Referencing.Datum.IEllipsoid.SemiMinorAxis*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Datum_IEllipsoid_SemiMinorAxis" data-uid="OpenGis.Referencing.Datum.IEllipsoid.SemiMinorAxis">
+    <span dir="auto">SemiMinorAxis</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Datum/IEllipsoid.cs#L79"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the length of the semi-minor axis of the ellipsoid.
+This is the polar radius in <a class="xref" href="OpenGis.Referencing.Datum.IEllipsoid.html#OpenGis_Referencing_Datum_IEllipsoid_AxisUnit">axis linear unit</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;secondDefiningParameter.semiMinorAxis&quot;, Obligation.Conditional, Specification.Iso19111)]
+double SemiMinorAxis { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 id="seealso">See Also</h2>
+  <div class="seealso">
+      <div><a class="xref" href="OpenGis.Referencing.Datum.IDatumAuthorityFactory.html#OpenGis_Referencing_Datum_IDatumAuthorityFactory_CreateEllipsoid_System_String_">CreateEllipsoid</a>(<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>)</div>
+      <div><a class="xref" href="OpenGis.Referencing.Datum.IDatumFactory.html#OpenGis_Referencing_Datum_IDatumFactory_CreateEllipsoid_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__System_Double_System_Double_OpenGis_Util_Measure_IUnitOfMeasure_">CreateEllipsoid</a>(<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2">IReadOnlyDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>&gt;, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>, <a class="xref" href="OpenGis.Util.Measure.IUnitOfMeasure.html">IUnitOfMeasure</a>)</div>
+      <div><a class="xref" href="OpenGis.Referencing.Datum.IDatumFactory.html#OpenGis_Referencing_Datum_IDatumFactory_CreateFlattenedSphere_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__System_Double_System_Double_OpenGis_Util_Measure_IUnitOfMeasure_">CreateFlattenedSphere</a>(<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2">IReadOnlyDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>&gt;, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>, <a class="xref" href="OpenGis.Util.Measure.IUnitOfMeasure.html">IUnitOfMeasure</a>)</div>
+  </div>
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          Copyright © 2026 Open Geospatial Consortium, Inc. Licensed under the Apache License, Version 2.0. Snapshot: may change at any time before release.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

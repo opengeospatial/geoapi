@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Interface ICoordinateOperationAuthorityFactory | GeoAPI for .NET (4.0-SNAPSHOT) </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Interface ICoordinateOperationAuthorityFactory | GeoAPI for .NET (4.0-SNAPSHOT) ">
+      
+      <meta name="description" content="Creates  objects using authority codes.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/opengeospatial/geoapi/new/master/apiSpec/new?filename=OpenGis_Referencing_Operation_ICoordinateOperationAuthorityFactory.md&amp;value=---%0Auid%3A%20OpenGis.Referencing.Operation.ICoordinateOperationAuthorityFactory%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="GeoAPI for .NET">
+            GeoAPI for .NET
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="OpenGis.Referencing.Operation.ICoordinateOperationAuthorityFactory">
+
+
+
+  <h1 id="OpenGis_Referencing_Operation_ICoordinateOperationAuthorityFactory" data-uid="OpenGis.Referencing.Operation.ICoordinateOperationAuthorityFactory" class="text-break">
+    <span dir="auto">Interface ICoordinateOperationAuthorityFactory</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Operation/ICoordinateOperationAuthorityFactory.cs#L40"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">OpenGis</span>.<a class="xref" href="OpenGis.Referencing.html">Referencing</a>.<a class="xref" href="OpenGis.Referencing.Operation.html">Operation</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>OpenGis.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Creates <a class="xref" href="OpenGis.Referencing.Operation.ICoordinateOperation.html">coordinate operation</a> objects using authority codes.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;CT_CoordinateTransformationAuthorityFactory&quot;, Specification.Ogc01009)]
+public interface ICoordinateOperationAuthorityFactory : IAuthorityFactory, IFactory</code></pre>
+  </div>
+
+
+
+
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IAuthorityFactory.html#OpenGis_Referencing_IAuthorityFactory_Authority">IAuthorityFactory.Authority</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IAuthorityFactory.html#OpenGis_Referencing_IAuthorityFactory_GetAuthorityCodes_System_Type_">IAuthorityFactory.GetAuthorityCodes(Type)</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Referencing.IAuthorityFactory.html#OpenGis_Referencing_IAuthorityFactory_GetDescriptionText_System_Type_System_String_">IAuthorityFactory.GetDescriptionText(Type, string)</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Util.IFactory.html#OpenGis_Util_IFactory_Vendor">IFactory.Vendor</a>
+    </div>
+  </dd></dl>
+
+
+
+
+  <h2 id="OpenGis_Referencing_Operation_ICoordinateOperationAuthorityFactory_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>
+External authorities are used to manage definitions of objects used in this interface.
+The definitions of these objects are referenced using code strings.
+A commonly used authority is the <a href="https://epsg.org">EPSG geodetic registry</a>.
+</p>
+<p>
+<b>Default methods.</b> All <code>Create(…)</code> methods in this interface are optional.
+If a method is not implemented, the default is to return an empty set when possible,
+or otherwise to throw an <a class="xref" href="OpenGis.Util.UnimplementedServiceException.html">UnimplementedServiceException</a>.
+</p>
+</div>
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="OpenGis_Referencing_Operation_ICoordinateOperationAuthorityFactory_CreateCoordinateOperation_" data-uid="OpenGis.Referencing.Operation.ICoordinateOperationAuthorityFactory.CreateCoordinateOperation*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Operation_ICoordinateOperationAuthorityFactory_CreateCoordinateOperation_System_String_" data-uid="OpenGis.Referencing.Operation.ICoordinateOperationAuthorityFactory.CreateCoordinateOperation(System.String)">
+    <span dir="auto">CreateCoordinateOperation(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Operation/ICoordinateOperationAuthorityFactory.cs#L75"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns a coordinate operation from a code.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;createFromTransformationCode&quot;, Obligation.Mandatory, Specification.Ogc01009)]
+ICoordinateOperation CreateCoordinateOperation(string code)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>code</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The value allocated by the authority.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Operation.ICoordinateOperation.html">ICoordinateOperation</a></dt>
+    <dd><p>The operation for the given code.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_Operation_ICoordinateOperationAuthorityFactory_CreateCoordinateOperation_System_String__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>This method is for advanced applications.
+The preferred interface for extracting a coordinate operation is <a class="xref" href="OpenGis.Referencing.IRegisterOperations.html">IRegisterOperations</a>.</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.NoSuchAuthorityCodeException.html">NoSuchAuthorityCodeException</a></dt>
+    <dd><p>The specified code was not found.</p>
+</dd>
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed for some other reason.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Operation_ICoordinateOperationAuthorityFactory_CreateFromCoordinateReferenceSystemCodes_" data-uid="OpenGis.Referencing.Operation.ICoordinateOperationAuthorityFactory.CreateFromCoordinateReferenceSystemCodes*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Operation_ICoordinateOperationAuthorityFactory_CreateFromCoordinateReferenceSystemCodes_System_String_System_String_" data-uid="OpenGis.Referencing.Operation.ICoordinateOperationAuthorityFactory.CreateFromCoordinateReferenceSystemCodes(System.String,System.String)">
+    <span dir="auto">CreateFromCoordinateReferenceSystemCodes(string, string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Operation/ICoordinateOperationAuthorityFactory.cs#L94"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns the registered operations between two coordinate reference system (CRS) codes.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;createFromCoordinateSystemCodes&quot;, Obligation.Mandatory, Specification.Ogc01009)]
+IReadOnlySet&lt;ICoordinateOperation&gt; CreateFromCoordinateReferenceSystemCodes(string sourceCrs, string targetCrs)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>sourceCrs</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The coded value of the source coordinate reference system.</p>
+</dd>
+    <dt><code>targetCrs</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The coded value of the target coordinate reference system.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlyset-1">IReadOnlySet</a>&lt;<a class="xref" href="OpenGis.Referencing.Operation.ICoordinateOperation.html">ICoordinateOperation</a>&gt;</dt>
+    <dd><p>The operations from <code class="paramref">sourceCrs</code> to <code class="paramref">targetCrs</code>.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_Operation_ICoordinateOperationAuthorityFactory_CreateFromCoordinateReferenceSystemCodes_System_String_System_String__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>This method returns only the operations declared by the authority, with preferred operations first.
+This method does not need to compute operations from source to target CRS if no such operations were explicitly
+defined in the authority database. Computation of arbitrary operations can be performed by
+<a class="xref" href="OpenGis.Referencing.IRegisterOperations.html#OpenGis_Referencing_IRegisterOperations_FindCoordinateOperations_OpenGis_Referencing_Crs_ICoordinateReferenceSystem_OpenGis_Referencing_Crs_ICoordinateReferenceSystem_">FindCoordinateOperations(ICoordinateReferenceSystem, ICoordinateReferenceSystem)</a> instead.
+The default implementation returns an empty set.</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.NoSuchAuthorityCodeException.html">NoSuchAuthorityCodeException</a></dt>
+    <dd><p>A specified code was not found.</p>
+</dd>
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed for some other reason.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Operation_ICoordinateOperationAuthorityFactory_CreateOperationMethod_" data-uid="OpenGis.Referencing.Operation.ICoordinateOperationAuthorityFactory.CreateOperationMethod*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Operation_ICoordinateOperationAuthorityFactory_CreateOperationMethod_System_String_" data-uid="OpenGis.Referencing.Operation.ICoordinateOperationAuthorityFactory.CreateOperationMethod(System.String)">
+    <span dir="auto">CreateOperationMethod(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Operation/ICoordinateOperationAuthorityFactory.cs#L61"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns an operation method from a code.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">IOperationMethod CreateOperationMethod(string code)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>code</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The value allocated by the authority.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Operation.IOperationMethod.html">IOperationMethod</a></dt>
+    <dd><p>The operation method for the given code.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_Operation_ICoordinateOperationAuthorityFactory_CreateOperationMethod_System_String__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>
+This method returns details based on the content of the registry. The operation method may or may not be supported
+by the implementation for performing the actual coordinate operations.
+For operations supported by the implementation, see <a class="xref" href="OpenGis.Referencing.Operation.IMathTransformFactory.html">IMathTransformFactory</a>.
+</p>
+<p>
+<b>Departure from OGC 01-009 (extension):</b> this method has been added because OGC 01-009
+does not define a factory method for creating operation methods.
+</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.NoSuchAuthorityCodeException.html">NoSuchAuthorityCodeException</a></dt>
+    <dd><p>The specified code was not found.</p>
+</dd>
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed for some other reason.</p>
+</dd>
+  </dl>
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          Copyright © 2026 Open Geospatial Consortium, Inc. Licensed under the Apache License, Version 2.0. Snapshot: may change at any time before release.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

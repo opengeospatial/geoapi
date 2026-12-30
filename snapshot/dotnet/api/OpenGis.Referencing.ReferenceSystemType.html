@@ -1,0 +1,1521 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class ReferenceSystemType | GeoAPI for .NET (4.0-SNAPSHOT) </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class ReferenceSystemType | GeoAPI for .NET (4.0-SNAPSHOT) ">
+      
+      <meta name="description" content="Defines the type of reference system used.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/opengeospatial/geoapi/new/master/apiSpec/new?filename=OpenGis_Referencing_ReferenceSystemType.md&amp;value=---%0Auid%3A%20OpenGis.Referencing.ReferenceSystemType%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="GeoAPI for .NET">
+            GeoAPI for .NET
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="OpenGis.Referencing.ReferenceSystemType">
+
+
+
+  <h1 id="OpenGis_Referencing_ReferenceSystemType" data-uid="OpenGis.Referencing.ReferenceSystemType" class="text-break">
+    <span dir="auto">Class ReferenceSystemType</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L32"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">OpenGis</span>.<a class="xref" href="OpenGis.Referencing.html">Referencing</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>OpenGis.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Defines the type of reference system used.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;MD_ReferenceSystemTypeCode&quot;, Specification.Iso19115)]
+public sealed class ReferenceSystemType : CodeList&lt;ReferenceSystemType&gt;</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="OpenGis.Util.CodeList-1.html">CodeList</a>&lt;<a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a>&gt;</div>
+      <div><span class="xref">ReferenceSystemType</span></div>
+    </dd>
+  </dl>
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="OpenGis.Util.CodeList-1.html#OpenGis_Util_CodeList_1_Name">CodeList&lt;ReferenceSystemType&gt;.Name</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Util.CodeList-1.html#OpenGis_Util_CodeList_1_Identifier">CodeList&lt;ReferenceSystemType&gt;.Identifier</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Util.CodeList-1.html#OpenGis_Util_CodeList_1_Names">CodeList&lt;ReferenceSystemType&gt;.Names</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Util.CodeList-1.html#OpenGis_Util_CodeList_1_Ordinal">CodeList&lt;ReferenceSystemType&gt;.Ordinal</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Util.CodeList-1.html#OpenGis_Util_CodeList_1_ToString">CodeList&lt;ReferenceSystemType&gt;.ToString()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_CompoundEngineeringParametric" data-uid="OpenGis.Referencing.ReferenceSystemType.CompoundEngineeringParametric">
+    <span dir="auto">CompoundEngineeringParametric</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L51"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Compound spatio-parametric coordinate reference system containing an
+engineering coordinate reference system and a parametric reference system.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;compoundEngineeringParametric&quot;, Obligation.Conditional, Specification.Iso19115)]
+public static readonly ReferenceSystemType CompoundEngineeringParametric</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_ReferenceSystemType_CompoundEngineeringParametric_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Example: x, y, pressure.</p>
+</div>
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_CompoundEngineeringParametricTemporal" data-uid="OpenGis.Referencing.ReferenceSystemType.CompoundEngineeringParametricTemporal">
+    <span dir="auto">CompoundEngineeringParametricTemporal</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L60"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Compound spatio-parametric-temporal coordinate reference system containing an
+engineering, a parametric and a temporal coordinate reference system.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;compoundEngineeringParametricTemporal&quot;, Obligation.Conditional, Specification.Iso19115)]
+public static readonly ReferenceSystemType CompoundEngineeringParametricTemporal</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_ReferenceSystemType_CompoundEngineeringParametricTemporal_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Example: x, y, pressure, time.</p>
+</div>
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_CompoundEngineeringTemporal" data-uid="OpenGis.Referencing.ReferenceSystemType.CompoundEngineeringTemporal">
+    <span dir="auto">CompoundEngineeringTemporal</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L69"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Compound spatio-temporal coordinate reference system containing an
+engineering coordinate reference system and a temporal reference system.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;compoundEngineeringTemporal&quot;, Obligation.Conditional, Specification.Iso19115)]
+public static readonly ReferenceSystemType CompoundEngineeringTemporal</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_ReferenceSystemType_CompoundEngineeringTemporal_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Example: x, y, time.</p>
+</div>
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_CompoundEngineeringVertical" data-uid="OpenGis.Referencing.ReferenceSystemType.CompoundEngineeringVertical">
+    <span dir="auto">CompoundEngineeringVertical</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L78"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Compound spatial reference system containing a horizontal engineering
+coordinate reference system and a vertical coordinate reference system.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;compoundEngineeringVertical&quot;, Obligation.Conditional, Specification.Iso19115)]
+public static readonly ReferenceSystemType CompoundEngineeringVertical</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_ReferenceSystemType_CompoundEngineeringVertical_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Example: x, y, height.</p>
+</div>
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_CompoundEngineeringVerticalTemporal" data-uid="OpenGis.Referencing.ReferenceSystemType.CompoundEngineeringVerticalTemporal">
+    <span dir="auto">CompoundEngineeringVerticalTemporal</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L87"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Compound spatio-temporal coordinate reference system containing an
+engineering, a vertical, and a temporal coordinate reference system.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;compoundEngineeringVerticalTemporal&quot;, Obligation.Conditional, Specification.Iso19115)]
+public static readonly ReferenceSystemType CompoundEngineeringVerticalTemporal</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_ReferenceSystemType_CompoundEngineeringVerticalTemporal_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Example: x, y, height, time.</p>
+</div>
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_CompoundGeographic2DParametric" data-uid="OpenGis.Referencing.ReferenceSystemType.CompoundGeographic2DParametric">
+    <span dir="auto">CompoundGeographic2DParametric</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L96"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Compound spatio-parametric coordinate reference system containing a 2D
+geographic horizontal coordinate reference system and a parametric reference system.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;compoundGeographic2DParametric&quot;, Obligation.Conditional, Specification.Iso19115)]
+public static readonly ReferenceSystemType CompoundGeographic2DParametric</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_ReferenceSystemType_CompoundGeographic2DParametric_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Example: latitude, longitude, pressure.</p>
+</div>
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_CompoundGeographic2DParametricTemporal" data-uid="OpenGis.Referencing.ReferenceSystemType.CompoundGeographic2DParametricTemporal">
+    <span dir="auto">CompoundGeographic2DParametricTemporal</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L105"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Compound spatio-parametric-temporal coordinate reference system containing a 2D
+geographic horizontal, a parametric and a temporal coordinate reference system.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;compoundGeographic2DParametricTemporal&quot;, Obligation.Conditional, Specification.Iso19115)]
+public static readonly ReferenceSystemType CompoundGeographic2DParametricTemporal</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_ReferenceSystemType_CompoundGeographic2DParametricTemporal_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Example: latitude, longitude, pressure, time.</p>
+</div>
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_CompoundGeographic2DTemporal" data-uid="OpenGis.Referencing.ReferenceSystemType.CompoundGeographic2DTemporal">
+    <span dir="auto">CompoundGeographic2DTemporal</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L114"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Compound spatio-temporal coordinate reference system containing a 2D geographic horizontal
+coordinate reference system and a temporal reference system.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;compoundGeographic2DTemporal&quot;, Obligation.Conditional, Specification.Iso19115)]
+public static readonly ReferenceSystemType CompoundGeographic2DTemporal</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_ReferenceSystemType_CompoundGeographic2DTemporal_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Example: latitude, longitude, time.</p>
+</div>
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_CompoundGeographic2DVertical" data-uid="OpenGis.Referencing.ReferenceSystemType.CompoundGeographic2DVertical">
+    <span dir="auto">CompoundGeographic2DVertical</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L124"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Compound coordinate reference system in which one constituent coordinate
+reference system is a horizontal geodetic coordinate reference system
+and one is a vertical coordinate reference system.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;compoundGeographic2DVertical&quot;, Obligation.Conditional, Specification.Iso19115)]
+public static readonly ReferenceSystemType CompoundGeographic2DVertical</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_ReferenceSystemType_CompoundGeographic2DVertical_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Example: latitude, longitude, [gravity related] height or depth.</p>
+</div>
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_CompoundGeographic2DVerticalTemporal" data-uid="OpenGis.Referencing.ReferenceSystemType.CompoundGeographic2DVerticalTemporal">
+    <span dir="auto">CompoundGeographic2DVerticalTemporal</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L133"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Compound spatio-temporal coordinate reference system containing a 2D
+geographic horizontal, a vertical, and a temporal coordinate reference system.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;compoundGeographic2DVerticalTemporal&quot;, Obligation.Conditional, Specification.Iso19115)]
+public static readonly ReferenceSystemType CompoundGeographic2DVerticalTemporal</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_ReferenceSystemType_CompoundGeographic2DVerticalTemporal_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Example: latitude, longitude, height, time.</p>
+</div>
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_CompoundGeographic3DTemporal" data-uid="OpenGis.Referencing.ReferenceSystemType.CompoundGeographic3DTemporal">
+    <span dir="auto">CompoundGeographic3DTemporal</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L142"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Compound spatio-temporal coordinate reference system containing a 3D
+geographic and temporal coordinate reference system.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;compoundGeographic3DTemporal&quot;, Obligation.Conditional, Specification.Iso19115)]
+public static readonly ReferenceSystemType CompoundGeographic3DTemporal</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_ReferenceSystemType_CompoundGeographic3DTemporal_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Example: latitude, longitude, ellipsoidal height, time.</p>
+</div>
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_CompoundProjected2DParametric" data-uid="OpenGis.Referencing.ReferenceSystemType.CompoundProjected2DParametric">
+    <span dir="auto">CompoundProjected2DParametric</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L151"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Compound spatio-parametric coordinate reference system containing a
+projected horizontal coordinate reference system and a parametric reference system.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;compoundProjected2DParametric&quot;, Obligation.Conditional, Specification.Iso19115)]
+public static readonly ReferenceSystemType CompoundProjected2DParametric</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_ReferenceSystemType_CompoundProjected2DParametric_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Example: easting, northing, density.</p>
+</div>
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_CompoundProjected2DParametricTemporal" data-uid="OpenGis.Referencing.ReferenceSystemType.CompoundProjected2DParametricTemporal">
+    <span dir="auto">CompoundProjected2DParametricTemporal</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L160"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Compound spatio-parametric-temporal coordinate reference system containing
+a projected horizontal, a parametric, and a temporal coordinate reference system.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;compoundProjected2DParametricTemporal&quot;, Obligation.Conditional, Specification.Iso19115)]
+public static readonly ReferenceSystemType CompoundProjected2DParametricTemporal</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_ReferenceSystemType_CompoundProjected2DParametricTemporal_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Example: easting, northing, density, time.</p>
+</div>
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_CompoundProjectedTemporal" data-uid="OpenGis.Referencing.ReferenceSystemType.CompoundProjectedTemporal">
+    <span dir="auto">CompoundProjectedTemporal</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L169"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Compound spatio-temporal reference system containing a projected horizontal and a temporal coordinate
+reference system.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;compoundProjectedTemporal&quot;, Obligation.Conditional, Specification.Iso19115)]
+public static readonly ReferenceSystemType CompoundProjectedTemporal</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_ReferenceSystemType_CompoundProjectedTemporal_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Example: easting, northing, time.</p>
+</div>
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_CompoundProjectedVertical" data-uid="OpenGis.Referencing.ReferenceSystemType.CompoundProjectedVertical">
+    <span dir="auto">CompoundProjectedVertical</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L178"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Compound spatial reference system containing a horizontal projected coordinate
+reference system and a vertical coordinate reference.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;compoundProjectedVertical&quot;, Obligation.Conditional, Specification.Iso19115)]
+public static readonly ReferenceSystemType CompoundProjectedVertical</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_ReferenceSystemType_CompoundProjectedVertical_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Example: easting, northing, height or depth.</p>
+</div>
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_CompoundProjectedVerticalTemporal" data-uid="OpenGis.Referencing.ReferenceSystemType.CompoundProjectedVerticalTemporal">
+    <span dir="auto">CompoundProjectedVerticalTemporal</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L187"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Compound spatio-temporal coordinate reference system containing a projected horizontal,
+a vertical, and a temporal coordinate reference system.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;compoundProjectedVerticalTemporal&quot;, Obligation.Conditional, Specification.Iso19115)]
+public static readonly ReferenceSystemType CompoundProjectedVerticalTemporal</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_ReferenceSystemType_CompoundProjectedVerticalTemporal_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Example: easting, northing, height, time.</p>
+</div>
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_Engineering" data-uid="OpenGis.Referencing.ReferenceSystemType.Engineering">
+    <span dir="auto">Engineering</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L195"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Coordinate reference system based on an engineering datum (datum describing
+the relationship of a coordinate system to a local reference).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;engineering&quot;, Obligation.Conditional, Specification.Iso19115)]
+public static readonly ReferenceSystemType Engineering</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_EngineeringDesign" data-uid="OpenGis.Referencing.ReferenceSystemType.EngineeringDesign">
+    <span dir="auto">EngineeringDesign</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L203"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Engineering coordinate reference system in which the base representation
+of a moving object is specified.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;engineeringDesign&quot;, Obligation.Conditional, Specification.Iso19115)]
+public static readonly ReferenceSystemType EngineeringDesign</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_EngineeringImage" data-uid="OpenGis.Referencing.ReferenceSystemType.EngineeringImage">
+    <span dir="auto">EngineeringImage</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L212"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Coordinate reference system based on an image datum (engineering datum which
+defines the relationship of a coordinate reference system to an image).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;engineeringImage&quot;, Obligation.Conditional, Specification.Iso19115)]
+public static readonly ReferenceSystemType EngineeringImage</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_ReferenceSystemType_EngineeringImage_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Example: row, column.</p>
+</div>
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_GeodeticGeocentric" data-uid="OpenGis.Referencing.ReferenceSystemType.GeodeticGeocentric">
+    <span dir="auto">GeodeticGeocentric</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L220"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Geodetic CRS having a 3D Cartesian coordinate system.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;geodeticGeocentric&quot;, Obligation.Conditional, Specification.Iso19115)]
+public static readonly ReferenceSystemType GeodeticGeocentric</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_ReferenceSystemType_GeodeticGeocentric_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Example: [geocentric] X, Y, Z.</p>
+</div>
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_GeodeticGeographic2D" data-uid="OpenGis.Referencing.ReferenceSystemType.GeodeticGeographic2D">
+    <span dir="auto">GeodeticGeographic2D</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L227"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Geodetic CRS having an ellipsoidal 2D coordinate system.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;geodeticGeographic2D&quot;, Obligation.Conditional, Specification.Iso19115)]
+public static readonly ReferenceSystemType GeodeticGeographic2D</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_GeodeticGeographic3D" data-uid="OpenGis.Referencing.ReferenceSystemType.GeodeticGeographic3D">
+    <span dir="auto">GeodeticGeographic3D</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L234"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Geodetic CRS having an ellipsoidal 3D coordinate system.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;geodeticGeographic3D&quot;, Obligation.Conditional, Specification.Iso19115)]
+public static readonly ReferenceSystemType GeodeticGeographic3D</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_GeographicIdentifier" data-uid="OpenGis.Referencing.ReferenceSystemType.GeographicIdentifier">
+    <span dir="auto">GeographicIdentifier</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L243"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Spatial reference in the form of a label or code that identifies a location.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;geographicIdentifier&quot;, Obligation.Conditional, Specification.Iso19115)]
+public static readonly ReferenceSystemType GeographicIdentifier</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_ReferenceSystemType_GeographicIdentifier_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Example: post code.</p>
+</div>
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_Linear" data-uid="OpenGis.Referencing.ReferenceSystemType.Linear">
+    <span dir="auto">Linear</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L253"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Set of Linear Referencing Methods and the policies, records and procedures
+for implementing them reference system that identifies a location by reference
+to a segment of a linear geographic feature and distance along that segment from a given point.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;linear&quot;, Obligation.Conditional, Specification.Iso19115)]
+public static readonly ReferenceSystemType Linear</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_ReferenceSystemType_Linear_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Example: x km along road.</p>
+</div>
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_Parametric" data-uid="OpenGis.Referencing.ReferenceSystemType.Parametric">
+    <span dir="auto">Parametric</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L262"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Coordinate reference system based on a parametric datum (datum describing
+the relationship of parametric coordinate reference system to an object).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;parametric&quot;, Obligation.Conditional, Specification.Iso19115)]
+public static readonly ReferenceSystemType Parametric</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_ReferenceSystemType_Parametric_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Example: pressure.</p>
+</div>
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_Projected" data-uid="OpenGis.Referencing.ReferenceSystemType.Projected">
+    <span dir="auto">Projected</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L271"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Coordinate reference system derived from a two dimensional geodetic coordinate
+reference system by applying a map projection.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;projected&quot;, Obligation.Conditional, Specification.Iso19115)]
+public static readonly ReferenceSystemType Projected</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_ReferenceSystemType_Projected_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Example: easting, northing.</p>
+</div>
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_Temporal" data-uid="OpenGis.Referencing.ReferenceSystemType.Temporal">
+    <span dir="auto">Temporal</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L279"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Reference system against which time is measured.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;temporal&quot;, Obligation.Conditional, Specification.Iso19115)]
+public static readonly ReferenceSystemType Temporal</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_ReferenceSystemType_Temporal_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Example: time.</p>
+</div>
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_Vertical" data-uid="OpenGis.Referencing.ReferenceSystemType.Vertical">
+    <span dir="auto">Vertical</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L288"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>One-dimensional coordinate reference system based on a vertical datum.
+Vertical datums describe the relation of gravity-related heights or depths to the planet.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;vertical&quot;, Obligation.Conditional, Specification.Iso19115)]
+public static readonly ReferenceSystemType Vertical</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_ReferenceSystemType_Vertical_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Example: height or depths.</p>
+</div>
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="OpenGis_Referencing_ReferenceSystemType_Family_" data-uid="OpenGis.Referencing.ReferenceSystemType.Family*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_Family" data-uid="OpenGis.Referencing.ReferenceSystemType.Family">
+    <span dir="auto">Family</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L341"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets all values of the same type as this value, in ordinal order.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override IReadOnlyList&lt;ReferenceSystemType&gt; Family { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_ReferenceSystemType_Family_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>This gives the same result as the static <code>Values</code> property of the subclass,
+except that it does not require the type to be known at compile time.</p>
+</div>
+
+
+
+
+  <a id="OpenGis_Referencing_ReferenceSystemType_Values_" data-uid="OpenGis.Referencing.ReferenceSystemType.Values*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_Values" data-uid="OpenGis.Referencing.ReferenceSystemType.Values">
+    <span dir="auto">Values</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L338"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets all <a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a> values: the predefined ones,
+followed by those added by the <code>ValueOf(…)</code> and <a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html#OpenGis_Referencing_ReferenceSystemType_Compound_System_String_OpenGis_Referencing_ReferenceSystemType_">Compound(string, ReferenceSystemType)</a> methods.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static IReadOnlyList&lt;ReferenceSystemType&gt; Values { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="OpenGis_Referencing_ReferenceSystemType_Compound_" data-uid="OpenGis.Referencing.ReferenceSystemType.Compound*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_Compound_System_String_OpenGis_Referencing_ReferenceSystemType_" data-uid="OpenGis.Referencing.ReferenceSystemType.Compound(System.String,OpenGis.Referencing.ReferenceSystemType)">
+    <span dir="auto">Compound(string, ReferenceSystemType)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L410"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns the value that matches the given name and components, or creates a new value if there is no match.
+The <a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html#OpenGis_Referencing_ReferenceSystemType_IsInstance_OpenGis_Referencing_IReferenceSystem_">IsInstance(IReferenceSystem?)</a> method will return <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/bool">true</a> for instances of
+<a class="xref" href="OpenGis.Referencing.Crs.ICompoundCrs.html">ICompoundCrs</a> with the components identified by this value followed by the components
+identified by <code class="paramref">more</code>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ReferenceSystemType Compound(string name, ReferenceSystemType more)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The name of the value to get or create.</p>
+</dd>
+    <dt><code>more</code> <a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd><p>The components to append after the components of this type.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd><p>A value matching the given name and components.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.invalidoperationexception">InvalidOperationException</a></dt>
+    <dd><p>This value or <code class="paramref">more</code>
+does not have a condition.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></dt>
+    <dd><p>A value already exists for the given name
+but with a different condition.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_ReferenceSystemType_IsInstance_" data-uid="OpenGis.Referencing.ReferenceSystemType.IsInstance*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_IsInstance_OpenGis_Referencing_IReferenceSystem_" data-uid="OpenGis.Referencing.ReferenceSystemType.IsInstance(OpenGis.Referencing.IReferenceSystem)">
+    <span dir="auto">IsInstance(IReferenceSystem?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L449"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Checks whether the given reference system is an instance of this type.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsInstance(IReferenceSystem? candidate)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>candidate</code> <a class="xref" href="OpenGis.Referencing.IReferenceSystem.html">IReferenceSystem</a></dt>
+    <dd><p>The reference system to check, or <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a>.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p>Whether the given reference system is non-null and an instance of the type
+described by this value.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_ReferenceSystemType_IsInstance_OpenGis_Referencing_IReferenceSystem__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>
+This method always checks the type of the given reference system and, in the case of <a class="xref" href="OpenGis.Referencing.Crs.ICompoundCrs.html">ICompoundCrs</a>,
+the type of each component. It may also check the type and the number of dimensions of the coordinate system.
+Examples:
+</p>
+<ul><li>For <a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html#OpenGis_Referencing_ReferenceSystemType_Vertical">Vertical</a>, the candidate shall be an <a class="xref" href="OpenGis.Referencing.Crs.IVerticalCrs.html">IVerticalCrs</a>.</li><li>For <a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html#OpenGis_Referencing_ReferenceSystemType_GeodeticGeocentric">GeodeticGeocentric</a>, the candidate shall be an <a class="xref" href="OpenGis.Referencing.Crs.IGeodeticCrs.html">IGeodeticCrs</a>
+    and the coordinate system shall be a three-dimensional <a class="xref" href="OpenGis.Referencing.Cs.ICartesianCs.html">ICartesianCs</a>.</li><li>For <a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html#OpenGis_Referencing_ReferenceSystemType_GeodeticGeographic2D">GeodeticGeographic2D</a>, the candidate shall be an <a class="xref" href="OpenGis.Referencing.Crs.IGeodeticCrs.html">IGeodeticCrs</a>
+    and the coordinate system shall be a two-dimensional <a class="xref" href="OpenGis.Referencing.Cs.IEllipsoidalCs.html">IEllipsoidalCs</a>.</li><li>For <a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html#OpenGis_Referencing_ReferenceSystemType_CompoundGeographic2DVertical">CompoundGeographic2DVertical</a>, the candidate shall be an <a class="xref" href="OpenGis.Referencing.Crs.ICompoundCrs.html">ICompoundCrs</a>,
+    the first component shall match <a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html#OpenGis_Referencing_ReferenceSystemType_GeodeticGeographic2D">GeodeticGeographic2D</a>
+    and the second component shall match <a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html#OpenGis_Referencing_ReferenceSystemType_Vertical">Vertical</a>.</li></ul>
+</div>
+
+
+
+
+  <a id="OpenGis_Referencing_ReferenceSystemType_ValueOf_" data-uid="OpenGis.Referencing.ReferenceSystemType.ValueOf*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_ValueOf_System_String_" data-uid="OpenGis.Referencing.ReferenceSystemType.ValueOf(System.String)">
+    <span dir="auto">ValueOf(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L350"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns the value that matches the given name, or creates a new value if there is no match.
+The comparison ignores case and characters other than letters and digits.
+If a new value is created, <a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html#OpenGis_Referencing_ReferenceSystemType_IsInstance_OpenGis_Referencing_IReferenceSystem_">IsInstance(IReferenceSystem?)</a> always returns <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/bool">false</a> for that value.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static ReferenceSystemType ValueOf(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The name of the value to get or create.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd><p>A value matching the given name.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="OpenGis_Referencing_ReferenceSystemType_ValueOf_" data-uid="OpenGis.Referencing.ReferenceSystemType.ValueOf*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_ValueOf_System_String_System_Predicate_OpenGis_Referencing_IReferenceSystem__" data-uid="OpenGis.Referencing.ReferenceSystemType.ValueOf(System.String,System.Predicate{OpenGis.Referencing.IReferenceSystem})">
+    <span dir="auto">ValueOf(string, Predicate&lt;IReferenceSystem&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L363"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns the value that matches the given name and condition, or creates a new value if there is no match.
+The given predicate is executed by <a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html#OpenGis_Referencing_ReferenceSystemType_IsInstance_OpenGis_Referencing_IReferenceSystem_">IsInstance(IReferenceSystem?)</a> for deciding if a given reference system
+is an instance of the returned type.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static ReferenceSystemType ValueOf(string name, Predicate&lt;IReferenceSystem&gt; condition)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The name of the value to get or create.</p>
+</dd>
+    <dt><code>condition</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.predicate-1">Predicate</a>&lt;<a class="xref" href="OpenGis.Referencing.IReferenceSystem.html">IReferenceSystem</a>&gt;</dt>
+    <dd><p>The condition for checking whether an object is an instance of the type.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd><p>A value matching the given name and condition.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></dt>
+    <dd><p>A value already exists for the given name
+but with a different condition.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_ReferenceSystemType_ValueOf_" data-uid="OpenGis.Referencing.ReferenceSystemType.ValueOf*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_ReferenceSystemType_ValueOf_System_String_System_Type_" data-uid="OpenGis.Referencing.ReferenceSystemType.ValueOf(System.String,System.Type)">
+    <span dir="auto">ValueOf(string, Type)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/ReferenceSystemType.cs#L379"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns the value that matches the given name and interface, or creates a new value if there is no match.
+The <a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html#OpenGis_Referencing_ReferenceSystemType_IsInstance_OpenGis_Referencing_IReferenceSystem_">IsInstance(IReferenceSystem?)</a> method will return <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/bool">true</a> for all reference systems
+that are instances of the given interface.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static ReferenceSystemType ValueOf(string name, Type type)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The name of the value to get or create.</p>
+</dd>
+    <dt><code>type</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.type">Type</a></dt>
+    <dd><p>The interface that reference systems of the returned type shall implement.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.ReferenceSystemType.html">ReferenceSystemType</a></dt>
+    <dd><p>A value matching the given name and interface.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></dt>
+    <dd><p>A value already exists for the given name but with a different condition,
+or the given type is not assignable to <a class="xref" href="OpenGis.Referencing.IReferenceSystem.html">IReferenceSystem</a>.</p>
+</dd>
+  </dl>
+
+
+
+  <h2 id="seealso">See Also</h2>
+  <div class="seealso">
+      <div><a class="xref" href="OpenGis.Referencing.IReferenceSystem.html#OpenGis_Referencing_IReferenceSystem_ReferenceSystemType">ReferenceSystemType</a></div>
+  </div>
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          Copyright © 2026 Open Geospatial Consortium, Inc. Licensed under the Apache License, Version 2.0. Snapshot: may change at any time before release.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

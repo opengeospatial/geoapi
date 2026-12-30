@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Interface IMathTransformBuilder | GeoAPI for .NET (4.0-SNAPSHOT) </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Interface IMathTransformBuilder | GeoAPI for .NET (4.0-SNAPSHOT) ">
+      
+      <meta name="description" content="Builder of a parameterized math transform using a method identified by a name or code. A builder instance is created by a call to .">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/opengeospatial/geoapi/new/master/apiSpec/new?filename=OpenGis_Referencing_Operation_IMathTransformBuilder.md&amp;value=---%0Auid%3A%20OpenGis.Referencing.Operation.IMathTransformBuilder%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="GeoAPI for .NET">
+            GeoAPI for .NET
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="OpenGis.Referencing.Operation.IMathTransformBuilder">
+
+
+
+  <h1 id="OpenGis_Referencing_Operation_IMathTransformBuilder" data-uid="OpenGis.Referencing.Operation.IMathTransformBuilder" class="text-break">
+    <span dir="auto">Interface IMathTransformBuilder</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Operation/IMathTransformBuilder.cs#L62"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">OpenGis</span>.<a class="xref" href="OpenGis.Referencing.html">Referencing</a>.<a class="xref" href="OpenGis.Referencing.Operation.html">Operation</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>OpenGis.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Builder of a parameterized math transform using a method identified by a name or code.
+A builder instance is created by a call to <a class="xref" href="OpenGis.Referencing.Operation.IMathTransformFactory.html#OpenGis_Referencing_Operation_IMathTransformFactory_CreateBuilder_System_String_">CreateBuilder(string)</a>.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public interface IMathTransformBuilder</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+  <h2 id="OpenGis_Referencing_Operation_IMathTransformBuilder_examples">Examples</h2>
+  <pre><code class="lang-csharp">IMathTransformBuilder builder = factory.CreateBuilder("Transverse Mercator");
+IParameterValueGroup parameters = builder.Parameters;
+
+// Set the parameter values for UTM zone 54N.
+parameters.GetParameter("Longitude of natural origin").SetValue(141);
+parameters.GetParameter("Scale factor at natural origin").SetValue(0.9996);
+parameters.GetParameter("False easting").SetValue(500000);
+
+// Set indirectly the "semi_major" and "semi_minor" parameters.
+builder.SetSourceAxes(null, ellipsoid);
+IMathTransform transform = builder.Create();</code></pre>
+
+
+  <h2 id="OpenGis_Referencing_Operation_IMathTransformBuilder_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>
+The <a class="xref" href="OpenGis.Referencing.Operation.IMathTransformBuilder.html#OpenGis_Referencing_Operation_IMathTransformBuilder_Parameters">parameters</a> are set to default values and should be modified in-place by the caller.
+If the transform requires semi-major and semi-minor axis lengths, those parameters can be set directly
+or <a class="xref" href="OpenGis.Referencing.Operation.IMathTransformBuilder.html#OpenGis_Referencing_Operation_IMathTransformBuilder_SetSourceAxes_OpenGis_Referencing_Cs_ICoordinateSystem_OpenGis_Referencing_Datum_IEllipsoid_">indirectly</a>. Then, the transform is created by a call to <a class="xref" href="OpenGis.Referencing.Operation.IMathTransformBuilder.html#OpenGis_Referencing_Operation_IMathTransformBuilder_Create">Create()</a>.
+</p>
+<p>
+By default, the source and target axes of a parameterized transform are normalized to east, north, up (if applicable)
+directions in that order, with angular and linear units in degrees and meters respectively. However, this requirement
+becomes ambiguous when different axis orientations are embedded in operation methods such as "Transverse Mercator
+(South Orientated)" (EPSG:9808). For avoiding ambiguities, the source and target axes can be explicitly specified.
+</p>
+<p>
+The builder does <em>not</em> handle changes of prime meridian or anything else related to datum. Datum changes have
+dedicated operation methods, for example "Longitude rotation" (EPSG:9601) for changing the prime meridian.
+</p>
+</div>
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="OpenGis_Referencing_Operation_IMathTransformBuilder_Method_" data-uid="OpenGis.Referencing.Operation.IMathTransformBuilder.Method*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Operation_IMathTransformBuilder_Method" data-uid="OpenGis.Referencing.Operation.IMathTransformBuilder.Method">
+    <span dir="auto">Method</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Operation/IMathTransformBuilder.cs#L69"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the operation method used for creating the math transform from the parameter values,
+or <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> if unknown.
+This information may be known or accurate only after <a class="xref" href="OpenGis.Referencing.Operation.IMathTransformBuilder.html#OpenGis_Referencing_Operation_IMathTransformBuilder_Create">Create()</a> has been called.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">IOperationMethod? Method { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Operation.IOperationMethod.html">IOperationMethod</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="OpenGis_Referencing_Operation_IMathTransformBuilder_Parameters_" data-uid="OpenGis.Referencing.Operation.IMathTransformBuilder.Parameters*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Operation_IMathTransformBuilder_Parameters" data-uid="OpenGis.Referencing.Operation.IMathTransformBuilder.Parameters">
+    <span dir="auto">Parameters</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Operation/IMathTransformBuilder.cs#L76"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the parameter values of the transform to create.
+Those parameters are initialized to default values, which may depend on the implementation or method.
+User-supplied values should be set directly in this group.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">IParameterValueGroup Parameters { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Parameter.IParameterValueGroup.html">IParameterValueGroup</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="OpenGis_Referencing_Operation_IMathTransformBuilder_Create_" data-uid="OpenGis.Referencing.Operation.IMathTransformBuilder.Create*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Operation_IMathTransformBuilder_Create" data-uid="OpenGis.Referencing.Operation.IMathTransformBuilder.Create">
+    <span dir="auto">Create()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Operation/IMathTransformBuilder.cs#L161"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates the parameterized transform. The parameter values should have been set on the
+<a class="xref" href="OpenGis.Referencing.Operation.IMathTransformBuilder.html#OpenGis_Referencing_Operation_IMathTransformBuilder_Parameters">Parameters</a> group before calling this method.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;MathTransformFactory.createParameterizedTransform&quot;, Obligation.Mandatory, Specification.Ogc01009)]
+IMathTransform Create()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Operation.IMathTransform.html">IMathTransform</a></dt>
+    <dd><p>The parameterized transform.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_Operation_IMathTransformBuilder_Create_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>
+Cartographic projections are used by projected CRS to map geographic coordinates (e.g., longitude and latitude)
+into (easting, northing) coordinates.
+By default, cartographic projections created through this method will have the following properties:
+</p>
+<ul><li>Converts from (longitude, latitude) coordinates to (easting, northing).</li><li>All angles are assumed to be degrees, and all distances are assumed to be meters.</li><li>The domain shall be a subset of [-180, 180) × (-90, 90).</li><li>Axis directions are usually (<a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html#OpenGis_Referencing_Cs_AxisDirection_East">east</a>,
+    <a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html#OpenGis_Referencing_Cs_AxisDirection_North">north</a>), but exceptions may exist for some operation methods like
+    "Lambert Conic Conformal (West Orientated)" (EPSG:9826) or "Transverse Mercator (South Orientated)"
+    (EPSG:9808).</li></ul>
+<p>
+Some projected CRS have different properties. For example, in Europe some projected CRS use grads instead of
+degrees, and often the base geographic CRS is (latitude, longitude) instead of (longitude, latitude).
+This means that the cartographic projection is often used as a single step in a series of conversions, where the
+other steps change units and swap coordinates. If source and/or target axes have been specified,
+then this method shall concatenate those other steps.
+</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The transform creation failed. This exception is thrown if some
+required parameters have not been supplied, or have illegal values.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Operation_IMathTransformBuilder_SetSourceAxes_" data-uid="OpenGis.Referencing.Operation.IMathTransformBuilder.SetSourceAxes*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Operation_IMathTransformBuilder_SetSourceAxes_OpenGis_Referencing_Cs_ICoordinateSystem_OpenGis_Referencing_Datum_IEllipsoid_" data-uid="OpenGis.Referencing.Operation.IMathTransformBuilder.SetSourceAxes(OpenGis.Referencing.Cs.ICoordinateSystem,OpenGis.Referencing.Datum.IEllipsoid)">
+    <span dir="auto">SetSourceAxes(ICoordinateSystem?, IEllipsoid?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Operation/IMathTransformBuilder.cs#L101"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gives hints about axis lengths and their orientations in input coordinates.
+The default implementation does nothing.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">void SetSourceAxes(ICoordinateSystem? cs, IEllipsoid? ellipsoid)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>cs</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystem.html">ICoordinateSystem</a></dt>
+    <dd><p>The coordinate system defining source axis order and units,
+or <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> if none.</p>
+</dd>
+    <dt><code>ellipsoid</code> <a class="xref" href="OpenGis.Referencing.Datum.IEllipsoid.html">IEllipsoid</a></dt>
+    <dd><p>The ellipsoid providing source semi-axis lengths,
+or <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> if none.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_Operation_IMathTransformBuilder_SetSourceAxes_OpenGis_Referencing_Cs_ICoordinateSystem_OpenGis_Referencing_Datum_IEllipsoid__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>
+The action performed by this call depends on the <a class="xref" href="OpenGis.Referencing.Operation.IMathTransformBuilder.html#OpenGis_Referencing_Operation_IMathTransformBuilder_Method">operation method</a>. For map
+projections, the action may include setting the "semi_major" and "semi_minor" parameters to the axis lengths
+of the ellipsoid. For geodetic datum shifts, the action may be similar but with different parameter names:
+"src_semi_major" and "src_semi_minor".
+Other operation methods may ignore the arguments.
+</p>
+<p>
+By default, the source axes of a parameterized transform are normalized to east, north, up (if applicable)
+directions with units in degrees and meters. If this requirement is ambiguous, for example because the operation
+method uses incompatible axis directions or units, then the <code class="paramref">cs</code> argument should be non-null
+for allowing the implementation to resolve that ambiguity.
+</p>
+</div>
+
+
+
+
+  <a id="OpenGis_Referencing_Operation_IMathTransformBuilder_SetTargetAxes_" data-uid="OpenGis.Referencing.Operation.IMathTransformBuilder.SetTargetAxes*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Operation_IMathTransformBuilder_SetTargetAxes_OpenGis_Referencing_Cs_ICoordinateSystem_OpenGis_Referencing_Datum_IEllipsoid_" data-uid="OpenGis.Referencing.Operation.IMathTransformBuilder.SetTargetAxes(OpenGis.Referencing.Cs.ICoordinateSystem,OpenGis.Referencing.Datum.IEllipsoid)">
+    <span dir="auto">SetTargetAxes(ICoordinateSystem?, IEllipsoid?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Operation/IMathTransformBuilder.cs#L127"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gives hints about axis lengths and their orientations in output coordinates.
+The default implementation does nothing.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">void SetTargetAxes(ICoordinateSystem? cs, IEllipsoid? ellipsoid)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>cs</code> <a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystem.html">ICoordinateSystem</a></dt>
+    <dd><p>The coordinate system defining target axis order and units,
+or <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> if none.</p>
+</dd>
+    <dt><code>ellipsoid</code> <a class="xref" href="OpenGis.Referencing.Datum.IEllipsoid.html">IEllipsoid</a></dt>
+    <dd><p>The ellipsoid providing target semi-axis lengths,
+or <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> if none.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_Operation_IMathTransformBuilder_SetTargetAxes_OpenGis_Referencing_Cs_ICoordinateSystem_OpenGis_Referencing_Datum_IEllipsoid__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>
+The action performed by this call depends on the <a class="xref" href="OpenGis.Referencing.Operation.IMathTransformBuilder.html#OpenGis_Referencing_Operation_IMathTransformBuilder_Method">operation method</a>. For datum
+shifts, the action may include setting the "tgt_semi_major" and "tgt_semi_minor" parameters to the axis lengths
+of the ellipsoid.
+Other operation methods may ignore the arguments.
+</p>
+<p>
+By default, the target axes of a parameterized transform are normalized to east, north, up (if applicable)
+directions with units in degrees and meters. If this requirement is ambiguous, for example because the operation
+method uses incompatible axis directions or units, then the <code class="paramref">cs</code> argument should be non-null
+for allowing the implementation to resolve that ambiguity.
+</p>
+</div>
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          Copyright © 2026 Open Geospatial Consortium, Inc. Licensed under the Apache License, Version 2.0. Snapshot: may change at any time before release.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

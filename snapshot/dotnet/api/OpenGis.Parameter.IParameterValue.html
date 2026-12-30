@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Interface IParameterValue | GeoAPI for .NET (4.0-SNAPSHOT) </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Interface IParameterValue | GeoAPI for .NET (4.0-SNAPSHOT) ">
+      
+      <meta name="description" content="A single parameter value used by an operation method. Most parameter values are numeric and can be obtained by the  or  methods. But other types of parameter values are possible and can be handled by the more generic  property and  method.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/opengeospatial/geoapi/new/master/apiSpec/new?filename=OpenGis_Parameter_IParameterValue.md&amp;value=---%0Auid%3A%20OpenGis.Parameter.IParameterValue%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="GeoAPI for .NET">
+            GeoAPI for .NET
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="OpenGis.Parameter.IParameterValue">
+
+
+
+  <h1 id="OpenGis_Parameter_IParameterValue" data-uid="OpenGis.Parameter.IParameterValue" class="text-break">
+    <span dir="auto">Interface IParameterValue</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Parameter/IParameterValue.cs#L74"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">OpenGis</span>.<a class="xref" href="OpenGis.Parameter.html">Parameter</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>OpenGis.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>A single parameter value used by an operation method.
+Most parameter values are numeric and can be obtained by the <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_IntegerValue">IntegerValue()</a>
+or <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_DoubleValue">DoubleValue()</a> methods. But other types of parameter values are possible
+and can be handled by the more generic <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_Value">Value</a> property and <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_SetValue_System_Object_">SetValue(object?)</a> method.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Classifier(Stereotype.Union)]
+[Uml(&quot;OperationParameterValue&quot;, Specification.Iso19111)]
+public interface IParameterValue : IGeneralParameterValue</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+  <h2 id="OpenGis_Parameter_IParameterValue_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>
+All <code>FooValue()</code> methods in this interface are convenience methods converting the value from
+<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a> to some commonly used types. They are methods instead of properties because they fail
+if the value is of another type. Those types are specified in ISO 19111 as a union of attributes,
+listed below with the corresponding getter and setter methods:
+</p>
+<table><thead><tr><th class="term">ISO attribute</th><th class="description">Getter and setter</th></tr></thead><tbody><tr><td class="term">(any)</td><td class="description"><a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_Value">Value</a>, <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_SetValue_System_Object_">SetValue(object?)</a></td></tr><tr><td class="term"><code>stringValue</code></td><td class="description"><a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_StringValue">StringValue()</a>, <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_SetValue_System_Object_">SetValue(object?)</a></td></tr><tr><td class="term"><code>value</code></td><td class="description"><a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_DoubleValue">DoubleValue()</a>, <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_SetValue_System_Double_">SetValue(double)</a>, or
+    <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_DoubleValue_OpenGis_Util_Measure_IUnitOfMeasure_">DoubleValue(IUnitOfMeasure)</a>, <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_SetValue_System_Double_OpenGis_Util_Measure_IUnitOfMeasure_">SetValue(double, IUnitOfMeasure)</a></td></tr><tr><td class="term"><code>valueList</code></td><td class="description"><a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_DoubleValueList">DoubleValueList()</a>, <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_SetValue_System_Object_">SetValue(object?)</a>, or
+    <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_DoubleValueList_OpenGis_Util_Measure_IUnitOfMeasure_">DoubleValueList(IUnitOfMeasure)</a>,
+    <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_SetValue_System_Collections_Generic_IReadOnlyList_System_Double__OpenGis_Util_Measure_IUnitOfMeasure_">SetValue(IReadOnlyList&lt;double&gt;, IUnitOfMeasure)</a></td></tr><tr><td class="term"><code>integerValue</code></td><td class="description"><a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_IntegerValue">IntegerValue()</a>, <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_SetValue_System_Int32_">SetValue(int)</a></td></tr><tr><td class="term"><code>integerValueList</code></td><td class="description"><a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_IntegerValueList">IntegerValueList()</a>, <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_SetValue_System_Object_">SetValue(object?)</a></td></tr><tr><td class="term"><code>booleanValue</code></td><td class="description"><a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_BooleanValue">BooleanValue()</a>, <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_SetValue_System_Boolean_">SetValue(bool)</a></td></tr><tr><td class="term"><code>valueFile</code></td><td class="description"><a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_ValueFile">ValueFile()</a>, <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_SetValue_System_Object_">SetValue(object?)</a></td></tr><tr><td class="term"><code>valueFileCitation</code>, <code>geographicObject</code></td><td class="description"><a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_Value">Value</a>, <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_SetValue_System_Object_">SetValue(object?)</a></td></tr></tbody></table>
+<p>
+The type and constraints on parameter values are given by the <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_Descriptor">descriptor</a>.
+Instances are created by the <a class="xref" href="OpenGis.Parameter.IParameterDescriptor.html#OpenGis_Parameter_IParameterDescriptor_CreateValue">CreateValue()</a> method.
+</p>
+<p>
+<b>Departure from ISO 19111 (integration):</b> this interface merges the <code>OperationParameterValue</code> interface
+and the <code>ParameterValue</code> union. The <code>valueFileCitation</code> and <code>geographicObject</code> properties were
+omitted because those more complex objects can be specified by the <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_Value">Value</a> property.
+</p>
+</div>
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="OpenGis_Parameter_IParameterValue_Descriptor_" data-uid="OpenGis.Parameter.IParameterValue.Descriptor*" data-overload></a>
+
+  <h3 id="OpenGis_Parameter_IParameterValue_Descriptor" data-uid="OpenGis.Parameter.IParameterValue.Descriptor">
+    <span dir="auto">Descriptor</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Parameter/IParameterValue.cs#L81"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the abstract definition of this parameter value.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;parameter&quot;, Obligation.Mandatory, Specification.Iso19111)]
+IParameterDescriptor Descriptor { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Parameter.IParameterDescriptor.html">IParameterDescriptor</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="OpenGis_Parameter_IParameterValue_Unit_" data-uid="OpenGis.Parameter.IParameterValue.Unit*" data-overload></a>
+
+  <h3 id="OpenGis_Parameter_IParameterValue_Unit" data-uid="OpenGis.Parameter.IParameterValue.Unit">
+    <span dir="auto">Unit</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Parameter/IParameterValue.cs#L91"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the unit of measure of the parameter value, or <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> if the parameter value has no unit
+(for example because it is a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>). Note that &quot;no unit&quot; does not mean &quot;dimensionless&quot;.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">IUnitOfMeasure? Unit { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.Measure.IUnitOfMeasure.html">IUnitOfMeasure</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="OpenGis_Parameter_IParameterValue_Value_" data-uid="OpenGis.Parameter.IParameterValue.Value*" data-overload></a>
+
+  <h3 id="OpenGis_Parameter_IParameterValue_Value" data-uid="OpenGis.Parameter.IParameterValue.Value">
+    <span dir="auto">Value</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Parameter/IParameterValue.cs#L103"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the parameter value as an object, or <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> if no value has been set
+and there is no default value.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">object? Value { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="OpenGis_Parameter_IParameterValue_Value_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>The object type is typically (but not restricted to) <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>,
+<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.uri">Uri</a>, or an array of <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>
+or <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>. If no value has been set, then this property gives the
+<a class="xref" href="OpenGis.Parameter.IParameterDescriptor.html#OpenGis_Parameter_IParameterDescriptor_DefaultValue">default value</a>.</p>
+</div>
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="OpenGis_Parameter_IParameterValue_BooleanValue_" data-uid="OpenGis.Parameter.IParameterValue.BooleanValue*" data-overload></a>
+
+  <h3 id="OpenGis_Parameter_IParameterValue_BooleanValue" data-uid="OpenGis.Parameter.IParameterValue.BooleanValue">
+    <span dir="auto">BooleanValue()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Parameter/IParameterValue.cs#L163"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns the Boolean value of this parameter.
+A Boolean value does not have an associated unit of measure.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;ParameterValue.booleanValue&quot;, Obligation.Conditional, Specification.Iso19111)]
+bool BooleanValue()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p>The value represented by this parameter.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Parameter_IParameterValue_BooleanValue_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>The default implementation gets the <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_Value">Value</a>, then tries to cast it.</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Parameter.InvalidParameterTypeException.html">InvalidParameterTypeException</a></dt>
+    <dd><p>The value is not of the requested type.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.invalidoperationexception">InvalidOperationException</a></dt>
+    <dd><p>The value cannot be returned for another reason.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Parameter_IParameterValue_Clone_" data-uid="OpenGis.Parameter.IParameterValue.Clone*" data-overload></a>
+
+  <h3 id="OpenGis_Parameter_IParameterValue_Clone" data-uid="OpenGis.Parameter.IParameterValue.Clone">
+    <span dir="auto">Clone()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Parameter/IParameterValue.cs#L309"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns a copy of this parameter value.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">IParameterValue Clone()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Parameter.IParameterValue.html">IParameterValue</a></dt>
+    <dd><p>A copy of this parameter value.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="OpenGis_Parameter_IParameterValue_DoubleValue_" data-uid="OpenGis.Parameter.IParameterValue.DoubleValue*" data-overload></a>
+
+  <h3 id="OpenGis_Parameter_IParameterValue_DoubleValue" data-uid="OpenGis.Parameter.IParameterValue.DoubleValue">
+    <span dir="auto">DoubleValue()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Parameter/IParameterValue.cs#L134"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns the numeric value of this parameter. The unit of measurement is given by <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_Unit">Unit</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;ParameterValue.value&quot;, Obligation.Conditional, Specification.Iso19111)]
+double DoubleValue()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd><p>The value represented by this parameter.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Parameter_IParameterValue_DoubleValue_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>The default implementation gets the <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_Value">Value</a>, then tries to cast it.</p>
+<p>
+<b>Departure from ISO 19111 (rename):</b> renamed from <code>value</code> for consistency with the other
+<code>FooValue()</code> methods.
+</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Parameter.InvalidParameterTypeException.html">InvalidParameterTypeException</a></dt>
+    <dd><p>The value is not of the requested type.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.invalidoperationexception">InvalidOperationException</a></dt>
+    <dd><p>The value cannot be returned for another reason.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Parameter_IParameterValue_DoubleValue_" data-uid="OpenGis.Parameter.IParameterValue.DoubleValue*" data-overload></a>
+
+  <h3 id="OpenGis_Parameter_IParameterValue_DoubleValue_OpenGis_Util_Measure_IUnitOfMeasure_" data-uid="OpenGis.Parameter.IParameterValue.DoubleValue(OpenGis.Util.Measure.IUnitOfMeasure)">
+    <span dir="auto">DoubleValue(IUnitOfMeasure)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Parameter/IParameterValue.cs#L118"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns the numeric value of this parameter in the specified unit of measure.
+This convenience method applies unit conversion on the fly as needed.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">double DoubleValue(IUnitOfMeasure unit)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>unit</code> <a class="xref" href="OpenGis.Util.Measure.IUnitOfMeasure.html">IUnitOfMeasure</a></dt>
+    <dd><p>The unit of measure for the value to be returned.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd><p>The numeric value represented by this parameter after conversion to the given unit.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Parameter_IParameterValue_DoubleValue_OpenGis_Util_Measure_IUnitOfMeasure__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>The default implementation calls <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_DoubleValue">DoubleValue()</a> and converts the result using
+<a class="xref" href="OpenGis.Util.Measure.IUnitOfMeasure.html#OpenGis_Util_Measure_IUnitOfMeasure_ToSystemUnit_System_Double_">ToSystemUnit(double)</a>. It supports units related by a scale factor and an offset.</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></dt>
+    <dd><p>The specified unit is invalid for this parameter.</p>
+</dd>
+    <dt><a class="xref" href="OpenGis.Parameter.InvalidParameterTypeException.html">InvalidParameterTypeException</a></dt>
+    <dd><p>The value is not a numeric type.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.invalidoperationexception">InvalidOperationException</a></dt>
+    <dd><p>The value cannot be returned for another reason.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Parameter_IParameterValue_DoubleValueList_" data-uid="OpenGis.Parameter.IParameterValue.DoubleValueList*" data-overload></a>
+
+  <h3 id="OpenGis_Parameter_IParameterValue_DoubleValueList" data-uid="OpenGis.Parameter.IParameterValue.DoubleValueList">
+    <span dir="auto">DoubleValueList()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Parameter/IParameterValue.cs#L212"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns an ordered sequence of two or more numeric values of this parameter,
+where each value has the same associated unit of measure, or <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> if none.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;ParameterValue.valueList&quot;, Obligation.Conditional, Specification.Iso19111)]
+IReadOnlyList&lt;double&gt;? DoubleValueList()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>&gt;</dt>
+    <dd><p>The value represented by this parameter.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Parameter_IParameterValue_DoubleValueList_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>The default implementation gets the <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_Value">Value</a>, then tries to cast it.</p>
+<p>
+<b>Departure from ISO 19111 (rename):</b> renamed from <code>valueList</code> for consistency with
+<a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_DoubleValue">DoubleValue()</a>, and because the elements are numbers rather than measures.
+</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Parameter.InvalidParameterTypeException.html">InvalidParameterTypeException</a></dt>
+    <dd><p>The value is not of the requested type.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.invalidoperationexception">InvalidOperationException</a></dt>
+    <dd><p>The value cannot be returned for another reason.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Parameter_IParameterValue_DoubleValueList_" data-uid="OpenGis.Parameter.IParameterValue.DoubleValueList*" data-overload></a>
+
+  <h3 id="OpenGis_Parameter_IParameterValue_DoubleValueList_OpenGis_Util_Measure_IUnitOfMeasure_" data-uid="OpenGis.Parameter.IParameterValue.DoubleValueList(OpenGis.Util.Measure.IUnitOfMeasure)">
+    <span dir="auto">DoubleValueList(IUnitOfMeasure)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Parameter/IParameterValue.cs#L195"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns an ordered sequence of numeric values in the specified unit of measure,
+or <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> if none.
+This convenience method applies unit conversions on the fly as needed.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">IReadOnlyList&lt;double&gt;? DoubleValueList(IUnitOfMeasure unit)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>unit</code> <a class="xref" href="OpenGis.Util.Measure.IUnitOfMeasure.html">IUnitOfMeasure</a></dt>
+    <dd><p>The unit of measure for the values to be returned.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>&gt;</dt>
+    <dd><p>The values represented by this parameter after conversion to the given unit.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Parameter_IParameterValue_DoubleValueList_OpenGis_Util_Measure_IUnitOfMeasure__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>The default implementation calls <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_DoubleValueList">DoubleValueList()</a>, then converts the values
+as <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_DoubleValue_OpenGis_Util_Measure_IUnitOfMeasure_">DoubleValue(IUnitOfMeasure)</a> does.</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></dt>
+    <dd><p>The specified unit is invalid for this parameter.</p>
+</dd>
+    <dt><a class="xref" href="OpenGis.Parameter.InvalidParameterTypeException.html">InvalidParameterTypeException</a></dt>
+    <dd><p>The value is not a sequence of numbers.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.invalidoperationexception">InvalidOperationException</a></dt>
+    <dd><p>The value cannot be returned for another reason.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Parameter_IParameterValue_IntegerValue_" data-uid="OpenGis.Parameter.IParameterValue.IntegerValue*" data-overload></a>
+
+  <h3 id="OpenGis_Parameter_IParameterValue_IntegerValue" data-uid="OpenGis.Parameter.IParameterValue.IntegerValue">
+    <span dir="auto">IntegerValue()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Parameter/IParameterValue.cs#L149"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns the integer value of this parameter, usually used for a count.
+An integer value does not have an associated unit of measure.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;ParameterValue.integerValue&quot;, Obligation.Conditional, Specification.Iso19111)]
+int IntegerValue()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The value represented by this parameter.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Parameter_IParameterValue_IntegerValue_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>The default implementation gets the <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_Value">Value</a>, then tries to cast it.
+As in Java, a floating point value is truncated.</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Parameter.InvalidParameterTypeException.html">InvalidParameterTypeException</a></dt>
+    <dd><p>The value is not of the requested type.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.invalidoperationexception">InvalidOperationException</a></dt>
+    <dd><p>The value cannot be returned for another reason.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Parameter_IParameterValue_IntegerValueList_" data-uid="OpenGis.Parameter.IParameterValue.IntegerValueList*" data-overload></a>
+
+  <h3 id="OpenGis_Parameter_IParameterValue_IntegerValueList" data-uid="OpenGis.Parameter.IParameterValue.IntegerValueList">
+    <span dir="auto">IntegerValueList()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Parameter/IParameterValue.cs#L226"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns an ordered sequence of two or more integer values of this parameter, usually used for counts,
+or <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> if none. These integer values do not have an associated unit of measure.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;ParameterValue.integerValueList&quot;, Obligation.Conditional, Specification.Iso19111)]
+IReadOnlyList&lt;int&gt;? IntegerValueList()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd><p>The value represented by this parameter.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Parameter_IParameterValue_IntegerValueList_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>The default implementation gets the <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_Value">Value</a>, then tries to cast it.</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Parameter.InvalidParameterTypeException.html">InvalidParameterTypeException</a></dt>
+    <dd><p>The value is not of the requested type.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.invalidoperationexception">InvalidOperationException</a></dt>
+    <dd><p>The value cannot be returned for another reason.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Parameter_IParameterValue_SetValue_" data-uid="OpenGis.Parameter.IParameterValue.SetValue*" data-overload></a>
+
+  <h3 id="OpenGis_Parameter_IParameterValue_SetValue_System_Boolean_" data-uid="OpenGis.Parameter.IParameterValue.SetValue(System.Boolean)">
+    <span dir="auto">SetValue(bool)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Parameter/IParameterValue.cs#L290"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Sets the parameter value as a Boolean.
+The default implementation delegates to <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_SetValue_System_Object_">SetValue(object?)</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">void SetValue(bool value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p>The parameter value.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Parameter.InvalidParameterValueException.html">InvalidParameterValueException</a></dt>
+    <dd><p>The Boolean type is inappropriate
+for this parameter.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Parameter_IParameterValue_SetValue_" data-uid="OpenGis.Parameter.IParameterValue.SetValue*" data-overload></a>
+
+  <h3 id="OpenGis_Parameter_IParameterValue_SetValue_System_Collections_Generic_IReadOnlyList_System_Double__OpenGis_Util_Measure_IUnitOfMeasure_" data-uid="OpenGis.Parameter.IParameterValue.SetValue(System.Collections.Generic.IReadOnlyList{System.Double},OpenGis.Util.Measure.IUnitOfMeasure)">
+    <span dir="auto">SetValue(IReadOnlyList&lt;double&gt;, IUnitOfMeasure)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Parameter/IParameterValue.cs#L254"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Sets the parameter value as a sequence of floating point values and their associated unit.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">void SetValue(IReadOnlyList&lt;double&gt; values, IUnitOfMeasure unit)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>values</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>&gt;</dt>
+    <dd><p>The parameter values.</p>
+</dd>
+    <dt><code>unit</code> <a class="xref" href="OpenGis.Util.Measure.IUnitOfMeasure.html">IUnitOfMeasure</a></dt>
+    <dd><p>The unit for the specified values.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Parameter.InvalidParameterValueException.html">InvalidParameterValueException</a></dt>
+    <dd><p>The floating point type is inappropriate for this parameter,
+or a value is illegal for some other reason (for example out of range).</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Parameter_IParameterValue_SetValue_" data-uid="OpenGis.Parameter.IParameterValue.SetValue*" data-overload></a>
+
+  <h3 id="OpenGis_Parameter_IParameterValue_SetValue_System_Double_" data-uid="OpenGis.Parameter.IParameterValue.SetValue(System.Double)">
+    <span dir="auto">SetValue(double)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Parameter/IParameterValue.cs#L272"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Sets the parameter value as a floating point.
+The default implementation delegates to <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_SetValue_System_Object_">SetValue(object?)</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">void SetValue(double value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd><p>The parameter value.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Parameter.InvalidParameterValueException.html">InvalidParameterValueException</a></dt>
+    <dd><p>The floating point type is inappropriate for this parameter,
+or the value is illegal for some other reason (for example out of range).</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Parameter_IParameterValue_SetValue_" data-uid="OpenGis.Parameter.IParameterValue.SetValue*" data-overload></a>
+
+  <h3 id="OpenGis_Parameter_IParameterValue_SetValue_System_Double_OpenGis_Util_Measure_IUnitOfMeasure_" data-uid="OpenGis.Parameter.IParameterValue.SetValue(System.Double,OpenGis.Util.Measure.IUnitOfMeasure)">
+    <span dir="auto">SetValue(double, IUnitOfMeasure)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Parameter/IParameterValue.cs#L263"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Sets the parameter value as a floating point and its associated unit.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">void SetValue(double value, IUnitOfMeasure unit)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd><p>The parameter value.</p>
+</dd>
+    <dt><code>unit</code> <a class="xref" href="OpenGis.Util.Measure.IUnitOfMeasure.html">IUnitOfMeasure</a></dt>
+    <dd><p>The unit for the specified value.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Parameter.InvalidParameterValueException.html">InvalidParameterValueException</a></dt>
+    <dd><p>The floating point type is inappropriate for this parameter,
+or the value is illegal for some other reason (for example out of range).</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Parameter_IParameterValue_SetValue_" data-uid="OpenGis.Parameter.IParameterValue.SetValue*" data-overload></a>
+
+  <h3 id="OpenGis_Parameter_IParameterValue_SetValue_System_Int32_" data-uid="OpenGis.Parameter.IParameterValue.SetValue(System.Int32)">
+    <span dir="auto">SetValue(int)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Parameter/IParameterValue.cs#L281"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Sets the parameter value as an integer.
+The default implementation delegates to <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_SetValue_System_Object_">SetValue(object?)</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">void SetValue(int value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The parameter value.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Parameter.InvalidParameterValueException.html">InvalidParameterValueException</a></dt>
+    <dd><p>The integer type is inappropriate for this parameter,
+or the value is illegal for some other reason (for example out of range).</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Parameter_IParameterValue_SetValue_" data-uid="OpenGis.Parameter.IParameterValue.SetValue*" data-overload></a>
+
+  <h3 id="OpenGis_Parameter_IParameterValue_SetValue_System_Object_" data-uid="OpenGis.Parameter.IParameterValue.SetValue(System.Object)">
+    <span dir="auto">SetValue(object?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Parameter/IParameterValue.cs#L303"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Sets the parameter value as an object.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">void SetValue(object? value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></dt>
+    <dd><p>The parameter value.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Parameter_IParameterValue_SetValue_System_Object__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>The object type is typically (but not restricted to) <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>,
+<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.uri">Uri</a>, or an array of <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a>
+or <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>. Implementations may choose to convert a wider range of types.</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Parameter.InvalidParameterValueException.html">InvalidParameterValueException</a></dt>
+    <dd><p>The type of the value is incorrect for this parameter,
+or the value is illegal for some other reason (for example a number out of range).</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Parameter_IParameterValue_StringValue_" data-uid="OpenGis.Parameter.IParameterValue.StringValue*" data-overload></a>
+
+  <h3 id="OpenGis_Parameter_IParameterValue_StringValue" data-uid="OpenGis.Parameter.IParameterValue.StringValue">
+    <span dir="auto">StringValue()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Parameter/IParameterValue.cs#L177"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns the string value of this parameter, or <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> if none.
+A string value does not have an associated unit of measure.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;ParameterValue.stringValue&quot;, Obligation.Conditional, Specification.Iso19111)]
+string? StringValue()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The value represented by this parameter.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Parameter_IParameterValue_StringValue_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>The default implementation gets the <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_Value">Value</a>, then tries to cast it.</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Parameter.InvalidParameterTypeException.html">InvalidParameterTypeException</a></dt>
+    <dd><p>The value is not of the requested type.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.invalidoperationexception">InvalidOperationException</a></dt>
+    <dd><p>The value cannot be returned for another reason.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Parameter_IParameterValue_ValueFile_" data-uid="OpenGis.Parameter.IParameterValue.ValueFile*" data-overload></a>
+
+  <h3 id="OpenGis_Parameter_IParameterValue_ValueFile" data-uid="OpenGis.Parameter.IParameterValue.ValueFile">
+    <span dir="auto">ValueFile()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Parameter/IParameterValue.cs#L243"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns a reference to a file or a part of a file containing one or more parameter values,
+or <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> if none.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;ParameterValue.valueFile&quot;, Obligation.Conditional, Specification.Iso19111)]
+Uri? ValueFile()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.uri">Uri</a></dt>
+    <dd><p>The value represented by this parameter.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Parameter_IParameterValue_ValueFile_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>The default implementation gets the <a class="xref" href="OpenGis.Parameter.IParameterValue.html#OpenGis_Parameter_IParameterValue_Value">Value</a>, then tries to cast it.
+When referencing a part of a file, that file must contain multiple identified parts, such as an XML encoded
+document. Furthermore, the referenced file or part of a file can reference another part of the same or
+different files, as allowed in XML documents.</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Parameter.InvalidParameterTypeException.html">InvalidParameterTypeException</a></dt>
+    <dd><p>The value is not of the requested type.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.invalidoperationexception">InvalidOperationException</a></dt>
+    <dd><p>The value cannot be returned for another reason.</p>
+</dd>
+  </dl>
+
+
+
+  <h2 id="seealso">See Also</h2>
+  <div class="seealso">
+      <div><a class="xref" href="OpenGis.Parameter.IParameterDescriptor.html">IParameterDescriptor</a></div>
+      <div><a class="xref" href="OpenGis.Parameter.IParameterValueGroup.html">IParameterValueGroup</a></div>
+  </div>
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          Copyright © 2026 Open Geospatial Consortium, Inc. Licensed under the Apache License, Version 2.0. Snapshot: may change at any time before release.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

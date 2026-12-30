@@ -1,0 +1,1660 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class AxisDirection | GeoAPI for .NET (4.0-SNAPSHOT) </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class AxisDirection | GeoAPI for .NET (4.0-SNAPSHOT) ">
+      
+      <meta name="description" content="The direction of positive increase in the coordinate value for a coordinate system axis. This direction is exact in some cases, and is approximate in other cases.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/opengeospatial/geoapi/new/master/apiSpec/new?filename=OpenGis_Referencing_Cs_AxisDirection.md&amp;value=---%0Auid%3A%20OpenGis.Referencing.Cs.AxisDirection%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="GeoAPI for .NET">
+            GeoAPI for .NET
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="OpenGis.Referencing.Cs.AxisDirection">
+
+
+
+  <h1 id="OpenGis_Referencing_Cs_AxisDirection" data-uid="OpenGis.Referencing.Cs.AxisDirection" class="text-break">
+    <span dir="auto">Class AxisDirection</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L34"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">OpenGis</span>.<a class="xref" href="OpenGis.Referencing.html">Referencing</a>.<a class="xref" href="OpenGis.Referencing.Cs.html">Cs</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>OpenGis.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>The direction of positive increase in the coordinate value for a coordinate system axis.
+This direction is exact in some cases, and is approximate in other cases.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;AxisDirection&quot;, Specification.Iso19111)]
+public sealed class AxisDirection : CodeList&lt;AxisDirection&gt;</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="OpenGis.Util.CodeList-1.html">CodeList</a>&lt;<a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a>&gt;</div>
+      <div><span class="xref">AxisDirection</span></div>
+    </dd>
+  </dl>
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="OpenGis.Util.CodeList-1.html#OpenGis_Util_CodeList_1_Name">CodeList&lt;AxisDirection&gt;.Name</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Util.CodeList-1.html#OpenGis_Util_CodeList_1_Identifier">CodeList&lt;AxisDirection&gt;.Identifier</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Util.CodeList-1.html#OpenGis_Util_CodeList_1_Names">CodeList&lt;AxisDirection&gt;.Names</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Util.CodeList-1.html#OpenGis_Util_CodeList_1_Ordinal">CodeList&lt;AxisDirection&gt;.Ordinal</a>
+    </div>
+    <div>
+      <a class="xref" href="OpenGis.Util.CodeList-1.html#OpenGis_Util_CodeList_1_ToString">CodeList&lt;AxisDirection&gt;.ToString()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+  </dd></dl>
+
+
+
+
+  <h2 id="OpenGis_Referencing_Cs_AxisDirection_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>Some coordinate systems use non-standard orientations. For example, the first axis in South African grids
+usually points West, instead of East. This information is relevant for algorithms converting
+South African grid coordinates into latitudes and longitudes.</p>
+</div>
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_Aft" data-uid="OpenGis.Referencing.Cs.AxisDirection.Aft">
+    <span dir="auto">Aft</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L238"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is aft.
+For an observer at the center of the object this will be towards its back, stern or tail.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;aft&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection Aft</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_AwayFrom" data-uid="OpenGis.Referencing.Cs.AxisDirection.AwayFrom">
+    <span dir="auto">AwayFrom</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L276"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is away from the object.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;awayFrom&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection AwayFrom</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_Clockwise" data-uid="OpenGis.Referencing.Cs.AxisDirection.Clockwise">
+    <span dir="auto">Clockwise</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L258"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is clockwise from a specified direction.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;clockwise&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection Clockwise</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_ColumnNegative" data-uid="OpenGis.Referencing.Cs.AxisDirection.ColumnNegative">
+    <span dir="auto">ColumnNegative</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L188"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is towards lower pixel column.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;columnNegative&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection ColumnNegative</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_ColumnPositive" data-uid="OpenGis.Referencing.Cs.AxisDirection.ColumnPositive">
+    <span dir="auto">ColumnPositive</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L182"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is towards higher pixel column.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;columnPositive&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection ColumnPositive</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_CounterClockwise" data-uid="OpenGis.Referencing.Cs.AxisDirection.CounterClockwise">
+    <span dir="auto">CounterClockwise</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L264"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is counter clockwise from a specified direction.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;counterClockwise&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection CounterClockwise</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_DisplayDown" data-uid="OpenGis.Referencing.Cs.AxisDirection.DisplayDown">
+    <span dir="auto">DisplayDown</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L224"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is towards bottom of approximately vertical display surface.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;displayDown&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection DisplayDown</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_DisplayLeft" data-uid="OpenGis.Referencing.Cs.AxisDirection.DisplayLeft">
+    <span dir="auto">DisplayLeft</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L212"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is left in display.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;displayLeft&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection DisplayLeft</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_DisplayRight" data-uid="OpenGis.Referencing.Cs.AxisDirection.DisplayRight">
+    <span dir="auto">DisplayRight</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L206"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is right in display.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;displayRight&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection DisplayRight</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_DisplayUp" data-uid="OpenGis.Referencing.Cs.AxisDirection.DisplayUp">
+    <span dir="auto">DisplayUp</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L218"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is towards top of approximately vertical display surface.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;displayUp&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection DisplayUp</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_Down" data-uid="OpenGis.Referencing.Cs.AxisDirection.Down">
+    <span dir="auto">Down</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L150"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is down relative to gravity.
+This is used for <a class="xref" href="OpenGis.Referencing.Cs.IVerticalCs.html">vertical coordinate systems</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;down&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection Down</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_East" data-uid="OpenGis.Referencing.Cs.AxisDirection.East">
+    <span dir="auto">East</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L69"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is π/2 radians clockwise from north.
+This is usually used for grid X coordinates and for longitude.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;east&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection East</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_EastNorthEast" data-uid="OpenGis.Referencing.Cs.AxisDirection.EastNorthEast">
+    <span dir="auto">EastNorthEast</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L62"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is approximately east-north-east.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;eastNorthEast&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection EastNorthEast</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_EastSouthEast" data-uid="OpenGis.Referencing.Cs.AxisDirection.EastSouthEast">
+    <span dir="auto">EastSouthEast</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L75"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is approximately east-south-east.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;eastSouthEast&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection EastSouthEast</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_Forward" data-uid="OpenGis.Referencing.Cs.AxisDirection.Forward">
+    <span dir="auto">Forward</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L231"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is forward.
+For an observer at the center of the object this will be towards its front, bow or nose.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;forward&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection Forward</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_Future" data-uid="OpenGis.Referencing.Cs.AxisDirection.Future">
+    <span dir="auto">Future</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L283"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is towards the future.
+This is used for <a class="xref" href="OpenGis.Referencing.Cs.ITemporalCs.html">temporal coordinate systems</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;future&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection Future</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_GeocentricX" data-uid="OpenGis.Referencing.Cs.AxisDirection.GeocentricX">
+    <span dir="auto">GeocentricX</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L158"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is toward geocentric X.
+This is the direction in the equatorial plane from the center of the modeled planet
+towards the intersection of the equator with the prime meridian.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;geocentricX&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection GeocentricX</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_GeocentricY" data-uid="OpenGis.Referencing.Cs.AxisDirection.GeocentricY">
+    <span dir="auto">GeocentricY</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L166"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is toward geocentric Y.
+This is the direction in the equatorial plane from the center of the modeled planet
+towards the intersection of the equator and the meridian π/2 radians eastwards from the prime meridian.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;geocentricY&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection GeocentricY</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_GeocentricZ" data-uid="OpenGis.Referencing.Cs.AxisDirection.GeocentricZ">
+    <span dir="auto">GeocentricZ</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L174"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is toward geocentric Z.
+This is the direction from the center of the modeled planet
+parallel to its rotation axis and towards its north pole.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;geocentricZ&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection GeocentricZ</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_North" data-uid="OpenGis.Referencing.Cs.AxisDirection.North">
+    <span dir="auto">North</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L44"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is north.
+In a geographic or projected CRS, north is defined through the geodetic reference frame.
+In an engineering CRS, north may be defined with respect to an engineering object
+rather than a geographical direction.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;north&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection North</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_NorthEast" data-uid="OpenGis.Referencing.Cs.AxisDirection.NorthEast">
+    <span dir="auto">NorthEast</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L56"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is approximately north-east.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;northEast&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection NorthEast</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_NorthNorthEast" data-uid="OpenGis.Referencing.Cs.AxisDirection.NorthNorthEast">
+    <span dir="auto">NorthNorthEast</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L50"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is approximately north-north-east.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;northNorthEast&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection NorthNorthEast</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_NorthNorthWest" data-uid="OpenGis.Referencing.Cs.AxisDirection.NorthNorthWest">
+    <span dir="auto">NorthNorthWest</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L136"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is approximately north-north-west.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;northNorthWest&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection NorthNorthWest</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_NorthWest" data-uid="OpenGis.Referencing.Cs.AxisDirection.NorthWest">
+    <span dir="auto">NorthWest</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L130"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is approximately north-west.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;northWest&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection NorthWest</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_Past" data-uid="OpenGis.Referencing.Cs.AxisDirection.Past">
+    <span dir="auto">Past</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L290"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is towards the past.
+This is used for <a class="xref" href="OpenGis.Referencing.Cs.ITemporalCs.html">temporal coordinate systems</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;past&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection Past</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_Port" data-uid="OpenGis.Referencing.Cs.AxisDirection.Port">
+    <span dir="auto">Port</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L245"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is port.
+For an observer looking forward from the center of the object this will be towards its left.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;port&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection Port</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_RowNegative" data-uid="OpenGis.Referencing.Cs.AxisDirection.RowNegative">
+    <span dir="auto">RowNegative</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L200"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is towards lower pixel row.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;rowNegative&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection RowNegative</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_RowPositive" data-uid="OpenGis.Referencing.Cs.AxisDirection.RowPositive">
+    <span dir="auto">RowPositive</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L194"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is towards higher pixel row.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;rowPositive&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection RowPositive</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_South" data-uid="OpenGis.Referencing.Cs.AxisDirection.South">
+    <span dir="auto">South</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L93"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is π radians clockwise from north.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;south&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection South</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_SouthEast" data-uid="OpenGis.Referencing.Cs.AxisDirection.SouthEast">
+    <span dir="auto">SouthEast</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L81"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is approximately south-east.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;southEast&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection SouthEast</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_SouthSouthEast" data-uid="OpenGis.Referencing.Cs.AxisDirection.SouthSouthEast">
+    <span dir="auto">SouthSouthEast</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L87"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is approximately south-south-east.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;southSouthEast&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection SouthSouthEast</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_SouthSouthWest" data-uid="OpenGis.Referencing.Cs.AxisDirection.SouthSouthWest">
+    <span dir="auto">SouthSouthWest</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L99"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is approximately south-south-west.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;southSouthWest&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection SouthSouthWest</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_SouthWest" data-uid="OpenGis.Referencing.Cs.AxisDirection.SouthWest">
+    <span dir="auto">SouthWest</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L105"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is approximately south-west.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;southWest&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection SouthWest</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_Starboard" data-uid="OpenGis.Referencing.Cs.AxisDirection.Starboard">
+    <span dir="auto">Starboard</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L252"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is starboard.
+For an observer looking forward from the center of the object this will be towards its right.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;starboard&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection Starboard</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_Towards" data-uid="OpenGis.Referencing.Cs.AxisDirection.Towards">
+    <span dir="auto">Towards</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L270"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is towards the object.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;towards&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection Towards</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_Unspecified" data-uid="OpenGis.Referencing.Cs.AxisDirection.Unspecified">
+    <span dir="auto">Unspecified</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L296"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is unspecified.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;unspecified&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection Unspecified</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_Up" data-uid="OpenGis.Referencing.Cs.AxisDirection.Up">
+    <span dir="auto">Up</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L143"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is up relative to gravity.
+This is used for <a class="xref" href="OpenGis.Referencing.Cs.IVerticalCs.html">vertical coordinate systems</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;up&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection Up</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_West" data-uid="OpenGis.Referencing.Cs.AxisDirection.West">
+    <span dir="auto">West</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L118"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is 3π/2 radians clockwise from north.
+This is usually used for grid X coordinates and for longitude.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;west&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection West</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_WestNorthWest" data-uid="OpenGis.Referencing.Cs.AxisDirection.WestNorthWest">
+    <span dir="auto">WestNorthWest</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L124"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is approximately west-north-west.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;westNorthWest&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection WestNorthWest</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_WestSouthWest" data-uid="OpenGis.Referencing.Cs.AxisDirection.WestSouthWest">
+    <span dir="auto">WestSouthWest</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L111"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Axis positive direction is approximately west-south-west.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;westSouthWest&quot;, Obligation.Conditional, Specification.Iso19111)]
+public static readonly AxisDirection WestSouthWest</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="OpenGis_Referencing_Cs_AxisDirection_Family_" data-uid="OpenGis.Referencing.Cs.AxisDirection.Family*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_Family" data-uid="OpenGis.Referencing.Cs.AxisDirection.Family">
+    <span dir="auto">Family</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L345"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets all values of the same type as this value, in ordinal order.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override IReadOnlyList&lt;AxisDirection&gt; Family { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_Cs_AxisDirection_Family_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>This gives the same result as the static <code>Values</code> property of the subclass,
+except that it does not require the type to be known at compile time.</p>
+</div>
+
+
+
+
+  <a id="OpenGis_Referencing_Cs_AxisDirection_Opposite_" data-uid="OpenGis.Referencing.Cs.AxisDirection.Opposite*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_Opposite" data-uid="OpenGis.Referencing.Cs.AxisDirection.Opposite">
+    <span dir="auto">Opposite</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L337"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets the direction of negative coordinate values, or <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> if unknown.
+For example, the opposite of <a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html#OpenGis_Referencing_Cs_AxisDirection_North">North</a> is <a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html#OpenGis_Referencing_Cs_AxisDirection_South">South</a>
+and the opposite of <a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html#OpenGis_Referencing_Cs_AxisDirection_Future">Future</a> is <a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html#OpenGis_Referencing_Cs_AxisDirection_Past">Past</a>.
+The opposite of the opposite (if present) is always this direction.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public AxisDirection? Opposite { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_Cs_AxisDirection_Opposite_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p><b>Departure from ISO 19111 (extension):</b> this property has been added because the opposite direction
+is a frequently needed piece of information.</p>
+</div>
+
+
+
+
+  <a id="OpenGis_Referencing_Cs_AxisDirection_Values_" data-uid="OpenGis.Referencing.Cs.AxisDirection.Values*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_Values" data-uid="OpenGis.Referencing.Cs.AxisDirection.Values">
+    <span dir="auto">Values</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L342"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Gets all <a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a> values: the predefined ones, followed by those added by <a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html#OpenGis_Referencing_Cs_AxisDirection_ValueOf_System_String_">ValueOf(string)</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static IReadOnlyList&lt;AxisDirection&gt; Values { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="OpenGis_Referencing_Cs_AxisDirection_ValueOf_" data-uid="OpenGis.Referencing.Cs.AxisDirection.ValueOf*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Cs_AxisDirection_ValueOf_System_String_" data-uid="OpenGis.Referencing.Cs.AxisDirection.ValueOf(System.String)">
+    <span dir="auto">ValueOf(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Cs/AxisDirection.cs#L353"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns the value that matches the given name, or creates a new value if there is no match.
+The comparison ignores case and characters other than letters and digits.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static AxisDirection ValueOf(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The name of the value to get or create.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Cs.AxisDirection.html">AxisDirection</a></dt>
+    <dd><p>A value matching the given name.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <h2 id="seealso">See Also</h2>
+  <div class="seealso">
+      <div><a class="xref" href="OpenGis.Referencing.Cs.ICoordinateSystemAxis.html#OpenGis_Referencing_Cs_ICoordinateSystemAxis_Direction">Direction</a></div>
+  </div>
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          Copyright © 2026 Open Geospatial Consortium, Inc. Licensed under the Apache License, Version 2.0. Snapshot: may change at any time before release.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

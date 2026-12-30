@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Namespace OpenGis.Referencing.Operation | GeoAPI for .NET (4.0-SNAPSHOT) </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Namespace OpenGis.Referencing.Operation | GeoAPI for .NET (4.0-SNAPSHOT) ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="GeoAPI for .NET">
+            GeoAPI for .NET
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="OpenGis.Referencing.Operation">
+
+  <h1 id="OpenGis_Referencing_Operation" data-uid="OpenGis.Referencing.Operation" class="text-break">Namespace OpenGis.Referencing.Operation</h1>
+  <div class="markdown level0 summary"></div>
+  <div class="markdown level0 conceptual"></div>
+  <div class="markdown level0 remarks"></div>
+
+    <h3 id="classes">
+Classes
+</h3>
+    <dl class="jumplist">
+      <dt><a class="xref" href="OpenGis.Referencing.Operation.NoninvertibleTransformException.html">NoninvertibleTransformException</a></dt>
+      <dd><p>Thrown when <a class="xref" href="OpenGis.Referencing.Operation.IMathTransform.html#OpenGis_Referencing_Operation_IMathTransform_Inverse">Inverse()</a> is called but the transform cannot be inverted.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="OpenGis.Referencing.Operation.OperationNotFoundException.html">OperationNotFoundException</a></dt>
+      <dd><p>Thrown when a <a class="xref" href="OpenGis.Referencing.Operation.ICoordinateOperation.html">coordinate operation</a> is not found.
+It may be because there is no known path between source and target coordinate reference systems,
+or because the requested operation is not available in the environment.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="OpenGis.Referencing.Operation.TransformException.html">TransformException</a></dt>
+      <dd><p>Common base class for a number of transformation-related exceptions.</p>
+</dd>
+    </dl>
+    <h3 id="interfaces">
+Interfaces
+</h3>
+    <dl class="jumplist">
+      <dt><a class="xref" href="OpenGis.Referencing.Operation.IConcatenatedOperation.html">IConcatenatedOperation</a></dt>
+      <dd><p>An ordered sequence of two or more single coordinate operations.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="OpenGis.Referencing.Operation.IConversion.html">IConversion</a></dt>
+      <dd><p>Operation in which the parameter values are defined rather than empirically derived.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="OpenGis.Referencing.Operation.ICoordinateOperation.html">ICoordinateOperation</a></dt>
+      <dd><p>A mathematical operation on coordinates that transforms or converts coordinates to another CRS or epoch.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="OpenGis.Referencing.Operation.ICoordinateOperationAuthorityFactory.html">ICoordinateOperationAuthorityFactory</a></dt>
+      <dd><p>Creates <a class="xref" href="OpenGis.Referencing.Operation.ICoordinateOperation.html">coordinate operation</a> objects using authority codes.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="OpenGis.Referencing.Operation.ICoordinateOperationFactory.html">ICoordinateOperationFactory</a></dt>
+      <dd><p>Creates coordinate operations from parameter values.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="OpenGis.Referencing.Operation.IFormula.html">IFormula</a></dt>
+      <dd><p>Specification of the coordinate operation method formula.
+A formula may be <a class="xref" href="OpenGis.Referencing.Operation.IFormula.html#OpenGis_Referencing_Operation_IFormula_Formula">given textually</a>,
+or may be a <a class="xref" href="OpenGis.Referencing.Operation.IFormula.html#OpenGis_Referencing_Operation_IFormula_Citation">reference to a publication</a>.
+If the operation method is not analytic, then this object actually gives the procedure
+rather than an analytic formula.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="OpenGis.Referencing.Operation.IMathTransform.html">IMathTransform</a></dt>
+      <dd><p>Transforms multi-dimensional coordinate points. A math transform is an object that actually does the work of
+applying a <a class="xref" href="OpenGis.Referencing.Operation.IFormula.html">formula</a> to coordinate values.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="OpenGis.Referencing.Operation.IMathTransform1D.html">IMathTransform1D</a></dt>
+      <dd><p>Transforms one-dimensional coordinate points.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="OpenGis.Referencing.Operation.IMathTransform2D.html">IMathTransform2D</a></dt>
+      <dd><p>Transforms two-dimensional coordinate points.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="OpenGis.Referencing.Operation.IMathTransformBuilder.html">IMathTransformBuilder</a></dt>
+      <dd><p>Builder of a parameterized math transform using a method identified by a name or code.
+A builder instance is created by a call to <a class="xref" href="OpenGis.Referencing.Operation.IMathTransformFactory.html#OpenGis_Referencing_Operation_IMathTransformFactory_CreateBuilder_System_String_">CreateBuilder(string)</a>.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="OpenGis.Referencing.Operation.IMathTransformFactory.html">IMathTransformFactory</a></dt>
+      <dd><p>Low level factory for creating <a class="xref" href="OpenGis.Referencing.Operation.IMathTransform.html">IMathTransform</a> instances.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="OpenGis.Referencing.Operation.IMatrix.html">IMatrix</a></dt>
+      <dd><p>A two dimensional array of numbers. Row and column numbering begins with zero.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="OpenGis.Referencing.Operation.IOperationMethod.html">IOperationMethod</a></dt>
+      <dd><p>Algorithm or procedure used to perform a coordinate operation.
+Most operation methods use a number of operation <a class="xref" href="OpenGis.Parameter.IParameterDescriptor.html">parameters</a>,
+although some coordinate conversions use none.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="OpenGis.Referencing.Operation.IPassThroughOperation.html">IPassThroughOperation</a></dt>
+      <dd><p>An operation specifying a subset of a coordinate tuple subjected to a specific coordinate operation.
+Coordinates in the coordinate tuple other than the subset remain unchanged.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="OpenGis.Referencing.Operation.IPointMotionOperation.html">IPointMotionOperation</a></dt>
+      <dd><p>Change of coordinate values within one CRS due to the motion of the point between two coordinate epochs.
+The motion is typically due to tectonic plate movement or deformation.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="OpenGis.Referencing.Operation.ISingleOperation.html">ISingleOperation</a></dt>
+      <dd><p>A parameterized mathematical operation on coordinates that changes coordinates to another CRS.
+This coordinate operation thus uses an operation method, usually with associated parameter values.
+This is a single (not <a class="xref" href="OpenGis.Referencing.Operation.IConcatenatedOperation.html">concatenated</a>) coordinate operation.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="OpenGis.Referencing.Operation.ITransformation.html">ITransformation</a></dt>
+      <dd><p>Operation in which parameters are empirically derived from a series of points in both CRS.</p>
+</dd>
+    </dl>
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          Copyright © 2026 Open Geospatial Consortium, Inc. Licensed under the Apache License, Version 2.0. Snapshot: may change at any time before release.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

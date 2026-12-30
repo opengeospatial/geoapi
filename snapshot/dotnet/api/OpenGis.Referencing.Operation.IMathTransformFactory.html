@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Interface IMathTransformFactory | GeoAPI for .NET (4.0-SNAPSHOT) </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Interface IMathTransformFactory | GeoAPI for .NET (4.0-SNAPSHOT) ">
+      
+      <meta name="description" content="Low level factory for creating  instances.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/opengeospatial/geoapi/new/master/apiSpec/new?filename=OpenGis_Referencing_Operation_IMathTransformFactory.md&amp;value=---%0Auid%3A%20OpenGis.Referencing.Operation.IMathTransformFactory%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="GeoAPI for .NET">
+            GeoAPI for .NET
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="OpenGis.Referencing.Operation.IMathTransformFactory">
+
+
+
+  <h1 id="OpenGis_Referencing_Operation_IMathTransformFactory" data-uid="OpenGis.Referencing.Operation.IMathTransformFactory" class="text-break">
+    <span dir="auto">Interface IMathTransformFactory</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Operation/IMathTransformFactory.cs#L42"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">OpenGis</span>.<a class="xref" href="OpenGis.Referencing.html">Referencing</a>.<a class="xref" href="OpenGis.Referencing.Operation.html">Operation</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>OpenGis.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Low level factory for creating <a class="xref" href="OpenGis.Referencing.Operation.IMathTransform.html">IMathTransform</a> instances.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;CT_MathTransformFactory&quot;, Specification.Ogc01009)]
+public interface IMathTransformFactory : IFactory</code></pre>
+  </div>
+
+
+
+
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="OpenGis.Util.IFactory.html#OpenGis_Util_IFactory_Vendor">IFactory.Vendor</a>
+    </div>
+  </dd></dl>
+
+
+
+
+  <h2 id="OpenGis_Referencing_Operation_IMathTransformFactory_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>
+Many high level GIS applications will never need to use this factory directly;
+they can use an <a class="xref" href="OpenGis.Referencing.Operation.ICoordinateOperationFactory.html">ICoordinateOperationFactory</a> instead.
+However, this factory can be used directly by applications that wish to transform other types of coordinates
+(e.g. color coordinates, or image pixel coordinates).
+</p>
+<p>
+The math transform does not know or care how the coordinates relate to positions in the real world.
+This lack of semantics makes implementing this factory significantly easier than it would be otherwise.
+Since a math transform does not know what its source and target coordinate systems mean, it is not necessary
+or desirable for a math transform object to keep information on its source and target coordinate systems.
+</p>
+</div>
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="OpenGis_Referencing_Operation_IMathTransformFactory_CreateAffineTransform_" data-uid="OpenGis.Referencing.Operation.IMathTransformFactory.CreateAffineTransform*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Operation_IMathTransformFactory_CreateAffineTransform_OpenGis_Referencing_Operation_IMatrix_" data-uid="OpenGis.Referencing.Operation.IMathTransformFactory.CreateAffineTransform(OpenGis.Referencing.Operation.IMatrix)">
+    <span dir="auto">CreateAffineTransform(IMatrix)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Operation/IMathTransformFactory.cs#L114"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates an affine transform from a matrix.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;createAffineTransform&quot;, Obligation.Mandatory, Specification.Ogc01009)]
+IMathTransform CreateAffineTransform(IMatrix matrix)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>matrix</code> <a class="xref" href="OpenGis.Referencing.Operation.IMatrix.html">IMatrix</a></dt>
+    <dd><p>The matrix used to define the affine transform.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Operation.IMathTransform.html">IMathTransform</a></dt>
+    <dd><p>The affine transform.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_Operation_IMathTransformFactory_CreateAffineTransform_OpenGis_Referencing_Operation_IMatrix__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>If the transform's input dimension is <em>M</em>, and output dimension is <em>N</em>, then the matrix has
+<em>N</em>+1 rows and <em>M</em>+1 columns. The +1 in the matrix dimensions allows the matrix to do a shift,
+as well as a rotation. The last column contains the coordinates of the moved origin.
+The last row contains 0 values, except the last column which is 1.</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The transform creation failed.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Operation_IMathTransformFactory_CreateBuilder_" data-uid="OpenGis.Referencing.Operation.IMathTransformFactory.CreateBuilder*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Operation_IMathTransformFactory_CreateBuilder_System_String_" data-uid="OpenGis.Referencing.Operation.IMathTransformFactory.CreateBuilder(System.String)">
+    <span dir="auto">CreateBuilder(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Operation/IMathTransformFactory.cs#L100"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a builder for a parameterized math transform using the specified operation method.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">IMathTransformBuilder CreateBuilder(string method)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>method</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The case insensitive name or identifier of the desired coordinate operation method.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Operation.IMathTransformBuilder.html">IMathTransformBuilder</a></dt>
+    <dd><p>A builder for a math transform implementing the formulas identified by the given method.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_Operation_IMathTransformFactory_CreateBuilder_System_String__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>
+The <code class="paramref">method</code> argument should be the name or authority code of a method returned by
+<a class="xref" href="OpenGis.Referencing.Operation.IMathTransformFactory.html#OpenGis_Referencing_Operation_IMathTransformFactory_GetAvailableMethods_System_Type_">GetAvailableMethods(Type?)</a>. A typical example is "Transverse Mercator" (EPSG:9807,
+<code>Transverse_Mercator</code> in OGC 01-009). While the use of authority codes is recommended, implementations
+should also accept method names when they are unambiguous (i.e., have exactly one match).
+This flexibility is for allowing the parsing of map projections in formats such as WKT version 1.
+</p>
+<p>
+<b>Departure from OGC 01-009 (extension):</b> this method has been added for facilitating the resolution of
+ambiguities in some situations such as west- or south-orientated map projections, and for thread-safety.
+</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.NoSuchIdentifierException.html">NoSuchIdentifierException</a></dt>
+    <dd><p>There is no supported method
+for the given name or identifier.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Operation_IMathTransformFactory_CreateConcatenatedTransform_" data-uid="OpenGis.Referencing.Operation.IMathTransformFactory.CreateConcatenatedTransform*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Operation_IMathTransformFactory_CreateConcatenatedTransform_OpenGis_Referencing_Operation_IMathTransform_OpenGis_Referencing_Operation_IMathTransform_" data-uid="OpenGis.Referencing.Operation.IMathTransformFactory.CreateConcatenatedTransform(OpenGis.Referencing.Operation.IMathTransform,OpenGis.Referencing.Operation.IMathTransform)">
+    <span dir="auto">CreateConcatenatedTransform(IMathTransform, IMathTransform)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Operation/IMathTransformFactory.cs#L138"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a transform by concatenating two existing transforms.
+A concatenated transform acts in the same way as applying two transforms, one after the other.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;createConcatenatedTransform&quot;, Obligation.Mandatory, Specification.Ogc01009)]
+IMathTransform CreateConcatenatedTransform(IMathTransform transform1, IMathTransform transform2)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>transform1</code> <a class="xref" href="OpenGis.Referencing.Operation.IMathTransform.html">IMathTransform</a></dt>
+    <dd><p>The first transform to apply to points.</p>
+</dd>
+    <dt><code>transform2</code> <a class="xref" href="OpenGis.Referencing.Operation.IMathTransform.html">IMathTransform</a></dt>
+    <dd><p>The second transform to apply to points.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Operation.IMathTransform.html">IMathTransform</a></dt>
+    <dd><p>The concatenated transform.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_Operation_IMathTransformFactory_CreateConcatenatedTransform_OpenGis_Referencing_Operation_IMathTransform_OpenGis_Referencing_Operation_IMathTransform__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>The dimension of the output space of the first transform must match the dimension of the input space
+in the second transform. For concatenating more than two transforms, this method can be called repeatedly.</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The transform creation failed.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Operation_IMathTransformFactory_CreateFromWkt_" data-uid="OpenGis.Referencing.Operation.IMathTransformFactory.CreateFromWkt*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Operation_IMathTransformFactory_CreateFromWkt_System_String_" data-uid="OpenGis.Referencing.Operation.IMathTransformFactory.CreateFromWkt(System.String)">
+    <span dir="auto">CreateFromWkt(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Operation/IMathTransformFactory.cs#L176"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a math transform object from a <i>Well-Known Text</i> (WKT).
+The WKT of math transforms is defined in <a class="xref" href="OpenGis.Annotation.Specification.html#OpenGis_Annotation_Specification_Ogc01009">OGC 01-009</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;createFromWKT&quot;, Obligation.Mandatory, Specification.Ogc01009)]
+IMathTransform CreateFromWkt(string wkt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>wkt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd><p>The math transform encoded in Well-Known Text format.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Operation.IMathTransform.html">IMathTransform</a></dt>
+    <dd><p>The math transform.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The Well-Known Text cannot be parsed,
+or the math transform creation failed for some other reason.</p>
+</dd>
+  </dl>
+
+  <dl class="typelist seealso">
+    <dt>See Also</dt>
+    <dd>
+    <div><a class="xref" href="OpenGis.Referencing.Operation.IMathTransform.html#OpenGis_Referencing_Operation_IMathTransform_ToWkt">ToWkt</a>()</div>
+    </dd>
+  </dl>
+
+
+  <a id="OpenGis_Referencing_Operation_IMathTransformFactory_CreateMatrix_" data-uid="OpenGis.Referencing.Operation.IMathTransformFactory.CreateMatrix*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Operation_IMathTransformFactory_CreateMatrix_System_Int32_System_Int32_" data-uid="OpenGis.Referencing.Operation.IMathTransformFactory.CreateMatrix(System.Int32,System.Int32)">
+    <span dir="auto">CreateMatrix(int, int)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Operation/IMathTransformFactory.cs#L124"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a matrix of the given size. Elements on the diagonal are set to 1 and all others to 0.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">IMatrix CreateMatrix(int rowCount, int columnCount)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>rowCount</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The number of rows.</p>
+</dd>
+    <dt><code>columnCount</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The number of columns.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Operation.IMatrix.html">IMatrix</a></dt>
+    <dd><p>A new matrix of the given size.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The matrix creation failed.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Operation_IMathTransformFactory_CreatePassThroughTransform_" data-uid="OpenGis.Referencing.Operation.IMathTransformFactory.CreatePassThroughTransform*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Operation_IMathTransformFactory_CreatePassThroughTransform_System_Int32_OpenGis_Referencing_Operation_IMathTransform_System_Int32_" data-uid="OpenGis.Referencing.Operation.IMathTransformFactory.CreatePassThroughTransform(System.Int32,OpenGis.Referencing.Operation.IMathTransform,System.Int32)">
+    <span dir="auto">CreatePassThroughTransform(int, IMathTransform, int)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Operation/IMathTransformFactory.cs#L163"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a transform which passes through a subset of coordinates to another transform.
+This allows transforms to operate on a subset of coordinates.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;createPassThroughTransform&quot;, Obligation.Mandatory, Specification.Ogc01009)]
+IMathTransform CreatePassThroughTransform(int firstAffectedCoordinate, IMathTransform subTransform, int numTrailingCoordinates)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>firstAffectedCoordinate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The lowest index of the affected coordinates.</p>
+</dd>
+    <dt><code>subTransform</code> <a class="xref" href="OpenGis.Referencing.Operation.IMathTransform.html">IMathTransform</a></dt>
+    <dd><p>The transform to use for affected coordinates.</p>
+</dd>
+    <dt><code>numTrailingCoordinates</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The number of trailing coordinates to pass through.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Operation.IMathTransform.html">IMathTransform</a></dt>
+    <dd><p>A pass through transform with the dimensions documented above.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_Operation_IMathTransformFactory_CreatePassThroughTransform_System_Int32_OpenGis_Referencing_Operation_IMathTransform_System_Int32__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>
+For example, giving (latitude, longitude, height) coordinates, a pass through transform can convert
+the height values from meters to feet without affecting the (latitude, longitude) values.
+The returned transform will have the following number of dimensions:
+</p>
+<ul><li>Source: <code class="paramref">firstAffectedCoordinate</code> + source dimensions of the sub-transform
+    + <code class="paramref">numTrailingCoordinates</code>.</li><li>Target: <code class="paramref">firstAffectedCoordinate</code> + target dimensions of the sub-transform
+    + <code class="paramref">numTrailingCoordinates</code>.</li></ul>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The transform creation failed.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Operation_IMathTransformFactory_GetAvailableMethods_" data-uid="OpenGis.Referencing.Operation.IMathTransformFactory.GetAvailableMethods*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Operation_IMathTransformFactory_GetAvailableMethods_System_Type_" data-uid="OpenGis.Referencing.Operation.IMathTransformFactory.GetAvailableMethods(System.Type)">
+    <span dir="auto">GetAvailableMethods(Type?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Operation/IMathTransformFactory.cs#L78"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns the available methods for coordinate operations of the given type.
+For each element in this set, the operation method name should be a valid argument
+for <a class="xref" href="OpenGis.Referencing.Operation.IMathTransformFactory.html#OpenGis_Referencing_Operation_IMathTransformFactory_CreateBuilder_System_String_">CreateBuilder(string)</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">IReadOnlySet&lt;IOperationMethod&gt; GetAvailableMethods(Type? type)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>type</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.type">Type</a></dt>
+    <dd><p>The base type of the desired coordinate operations, or <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a>
+for no filtering. Shall be <a class="xref" href="OpenGis.Referencing.Operation.ISingleOperation.html">ISingleOperation</a> or a subtype.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlyset-1">IReadOnlySet</a>&lt;<a class="xref" href="OpenGis.Referencing.Operation.IOperationMethod.html">IOperationMethod</a>&gt;</dt>
+    <dd><p>The methods available in this factory for coordinate operations of the given type.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="OpenGis_Referencing_Operation_IMathTransformFactory_GetAvailableMethods_System_Type__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>
+The <code class="paramref">type</code> argument can be used for filtering the kind of operations described by the returned
+methods. The argument is usually (but not restricted to) one of the following types:
+</p>
+<ul><li><a class="xref" href="OpenGis.Referencing.Operation.IConversion.html">IConversion</a> for coordinate operations described by definitions
+    (including map projections).</li><li><a class="xref" href="OpenGis.Referencing.Operation.ITransformation.html">ITransformation</a> for coordinate operations described by empirically
+    derived parameters.</li><li><a class="xref" href="OpenGis.Referencing.Operation.IPointMotionOperation.html">IPointMotionOperation</a> for changes due to the motion of the point
+    between two coordinate epochs.</li><li><a class="xref" href="OpenGis.Referencing.Operation.ISingleOperation.html">ISingleOperation</a> for all coordinate operations, regardless of their type.</li></ul>
+<p>
+The returned set may conservatively contain more methods than requested
+if this factory does not support filtering by the given type.
+</p>
+<p>
+<b>Departure from OGC 01-009 (extension):</b> this method has been added for providing a way
+to declare the capabilities of a math transform factory.
+</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></dt>
+    <dd><p><code class="paramref">type</code> is not assignable
+to <a class="xref" href="OpenGis.Referencing.Operation.ISingleOperation.html">ISingleOperation</a>.</p>
+</dd>
+  </dl>
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          Copyright © 2026 Open Geospatial Consortium, Inc. Licensed under the Apache License, Version 2.0. Snapshot: may change at any time before release.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Interface IDatumFactory | GeoAPI for .NET (4.0-SNAPSHOT) </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Interface IDatumFactory | GeoAPI for .NET (4.0-SNAPSHOT) ">
+      
+      <meta name="description" content="Builds up complex datum objects from simpler objects or values.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/opengeospatial/geoapi/new/master/apiSpec/new?filename=OpenGis_Referencing_Datum_IDatumFactory.md&amp;value=---%0Auid%3A%20OpenGis.Referencing.Datum.IDatumFactory%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="GeoAPI for .NET">
+            GeoAPI for .NET
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="OpenGis.Referencing.Datum.IDatumFactory">
+
+
+
+  <h1 id="OpenGis_Referencing_Datum_IDatumFactory" data-uid="OpenGis.Referencing.Datum.IDatumFactory" class="text-break">
+    <span dir="auto">Interface IDatumFactory</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Datum/IDatumFactory.cs#L64"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">OpenGis</span>.<a class="xref" href="OpenGis.Referencing.html">Referencing</a>.<a class="xref" href="OpenGis.Referencing.Datum.html">Datum</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>OpenGis.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Builds up complex datum objects from simpler objects or values.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;CS_CoordinateSystemFactory&quot;, Specification.Ogc01009)]
+public interface IDatumFactory : IObjectFactory, IFactory</code></pre>
+  </div>
+
+
+
+
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="OpenGis.Util.IFactory.html#OpenGis_Util_IFactory_Vendor">IFactory.Vendor</a>
+    </div>
+  </dd></dl>
+
+
+
+
+  <h2 id="OpenGis_Referencing_Datum_IDatumFactory_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>
+This factory allows applications to make <a class="xref" href="OpenGis.Referencing.Datum.IDatum.html">datums</a> that cannot be created by an
+<a class="xref" href="OpenGis.Referencing.Datum.IDatumAuthorityFactory.html">IDatumAuthorityFactory</a>. This factory is very flexible, whereas the authority factory is easier to use.
+So <a class="xref" href="OpenGis.Referencing.Datum.IDatumAuthorityFactory.html">IDatumAuthorityFactory</a> can be used to make "standard" datums,
+and <a class="xref" href="OpenGis.Referencing.Datum.IDatumFactory.html">IDatumFactory</a> can be used to make "special" datums.
+</p>
+<p>
+<b>Metadata.</b> All factory methods expect metadata as key-value pairs in a dictionary argument, sometimes followed
+by one or more arguments of specific types. As a general rule, the dictionary contains metadata having no incidence
+on the numerical results of coordinate operations. The datum name and identifiers are exceptions to this rule,
+as they are often the only way to distinguish datum definitions or reference frames.
+The standard keys are listed in <a class="xref" href="OpenGis.Referencing.IObjectFactory.html">IObjectFactory</a>.
+The following table lists the additional properties for datum definitions:
+</p>
+<table><thead><tr><th class="term">Standard key</th><th class="description">Value type</th></tr></thead><tbody><tr><td class="term"><a class="xref" href="OpenGis.Referencing.Datum.IDatum.html#OpenGis_Referencing_Datum_IDatum_AnchorDefinitionKey">&quot;anchorDefinition&quot;</a></td><td class="description"><a class="xref" href="OpenGis.Util.IInternationalString.html">IInternationalString</a> or <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>,
+    for <a class="xref" href="OpenGis.Referencing.Datum.IDatum.html#OpenGis_Referencing_Datum_IDatum_AnchorDefinition">AnchorDefinition</a>.</td></tr><tr><td class="term"><a class="xref" href="OpenGis.Referencing.Datum.IDatum.html#OpenGis_Referencing_Datum_IDatum_AnchorEpochKey">&quot;anchorEpoch&quot;</a></td><td class="description">Temporal type, not yet defined.</td></tr><tr><td class="term"><a class="xref" href="OpenGis.Referencing.Datum.IDatum.html#OpenGis_Referencing_Datum_IDatum_PublicationDateKey">&quot;publicationDate&quot;</a></td><td class="description">Temporal type, not yet defined.</td></tr><tr><td class="term"><a class="xref" href="OpenGis.Referencing.Datum.IDatum.html#OpenGis_Referencing_Datum_IDatum_ConventionalRSKey">&quot;conventionalRS&quot;</a></td><td class="description"><a class="xref" href="OpenGis.Referencing.IIdentifiedObject.html">IIdentifiedObject</a>, for <a class="xref" href="OpenGis.Referencing.Datum.IDatum.html#OpenGis_Referencing_Datum_IDatum_ConventionalRS">ConventionalRS</a>.</td></tr></tbody></table>
+<p>
+<b>Default methods.</b> All <code>Create(…)</code> methods in this interface are optional.
+If a method is not implemented, the default is to throw an <a class="xref" href="OpenGis.Util.UnimplementedServiceException.html">UnimplementedServiceException</a>
+with a message saying that the type or service is not supported.
+</p>
+</div>
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="OpenGis_Referencing_Datum_IDatumFactory_CreateDatumEnsemble_" data-uid="OpenGis.Referencing.Datum.IDatumFactory.CreateDatumEnsemble*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Datum_IDatumFactory_CreateDatumEnsemble__1_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__System_Collections_Generic_IReadOnlyCollection___0__OpenGis_Metadata_Quality_IPositionalAccuracy_" data-uid="OpenGis.Referencing.Datum.IDatumFactory.CreateDatumEnsemble``1(System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object},System.Collections.Generic.IReadOnlyCollection{``0},OpenGis.Metadata.Quality.IPositionalAccuracy)">
+    <span dir="auto">CreateDatumEnsemble&lt;TDatum&gt;(IReadOnlyDictionary&lt;string, object&gt;, IReadOnlyCollection&lt;TDatum&gt;, IPositionalAccuracy)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Datum/IDatumFactory.cs#L180"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a datum ensemble from a collection of members and an ensemble accuracy.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">IDatumEnsemble&lt;TDatum&gt; CreateDatumEnsemble&lt;TDatum&gt;(IReadOnlyDictionary&lt;string, object&gt; properties, IReadOnlyCollection&lt;TDatum&gt; members, IPositionalAccuracy accuracy) where TDatum : IDatum</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>properties</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2">IReadOnlyDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>&gt;</dt>
+    <dd><p>The name and other properties to give to the new object.
+The available properties are listed in <a class="xref" href="OpenGis.Referencing.IObjectFactory.html">IObjectFactory</a>.</p>
+</dd>
+    <dt><code>members</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlycollection-1">IReadOnlyCollection</a>&lt;TDatum&gt;</dt>
+    <dd><p>The datums or reference frames which are members of the datum ensemble.</p>
+</dd>
+    <dt><code>accuracy</code> <a class="xref" href="OpenGis.Metadata.Quality.IPositionalAccuracy.html">IPositionalAccuracy</a></dt>
+    <dd><p>The inaccuracy introduced through use of the given collection of datums.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Datum.IDatumEnsemble-1.html">IDatumEnsemble</a>&lt;TDatum&gt;</dt>
+    <dd><p>The datum ensemble for the given properties.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Type Parameters</h4>
+  <dl class="parameters">
+    <dt><code>TDatum</code></dt>
+    <dd><p>The type of datum contained in the ensemble.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Datum_IDatumFactory_CreateEllipsoid_" data-uid="OpenGis.Referencing.Datum.IDatumFactory.CreateEllipsoid*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Datum_IDatumFactory_CreateEllipsoid_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__System_Double_System_Double_OpenGis_Util_Measure_IUnitOfMeasure_" data-uid="OpenGis.Referencing.Datum.IDatumFactory.CreateEllipsoid(System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object},System.Double,System.Double,OpenGis.Util.Measure.IUnitOfMeasure)">
+    <span dir="auto">CreateEllipsoid(IReadOnlyDictionary&lt;string, object&gt;, double, double, IUnitOfMeasure)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Datum/IDatumFactory.cs#L77"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates an ellipsoid from radius values.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;createEllipsoid&quot;, Obligation.Mandatory, Specification.Ogc01009)]
+IEllipsoid CreateEllipsoid(IReadOnlyDictionary&lt;string, object&gt; properties, double semiMajorAxis, double semiMinorAxis, IUnitOfMeasure unit)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>properties</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2">IReadOnlyDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>&gt;</dt>
+    <dd><p>The name and other properties to give to the new object.
+The available properties are listed in <a class="xref" href="OpenGis.Referencing.IObjectFactory.html">IObjectFactory</a>.</p>
+</dd>
+    <dt><code>semiMajorAxis</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd><p>The equatorial radius in supplied linear units.</p>
+</dd>
+    <dt><code>semiMinorAxis</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd><p>The polar radius in supplied linear units.</p>
+</dd>
+    <dt><code>unit</code> <a class="xref" href="OpenGis.Util.Measure.IUnitOfMeasure.html">IUnitOfMeasure</a></dt>
+    <dd><p>The linear units of ellipsoid axes.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Datum.IEllipsoid.html">IEllipsoid</a></dt>
+    <dd><p>The ellipsoid for the given properties.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Datum_IDatumFactory_CreateEngineeringDatum_" data-uid="OpenGis.Referencing.Datum.IDatumFactory.CreateEngineeringDatum*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Datum_IDatumFactory_CreateEngineeringDatum_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__" data-uid="OpenGis.Referencing.Datum.IDatumFactory.CreateEngineeringDatum(System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object})">
+    <span dir="auto">CreateEngineeringDatum(IReadOnlyDictionary&lt;string, object&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Datum/IDatumFactory.cs#L166"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates an engineering datum.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;createLocalDatum&quot;, Obligation.Mandatory, Specification.Ogc01009)]
+IEngineeringDatum CreateEngineeringDatum(IReadOnlyDictionary&lt;string, object&gt; properties)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>properties</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2">IReadOnlyDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>&gt;</dt>
+    <dd><p>The name and other properties to give to the new object.
+The available properties are listed in <a class="xref" href="OpenGis.Referencing.IObjectFactory.html">IObjectFactory</a>.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Datum.IEngineeringDatum.html">IEngineeringDatum</a></dt>
+    <dd><p>The datum for the given properties.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Datum_IDatumFactory_CreateFlattenedSphere_" data-uid="OpenGis.Referencing.Datum.IDatumFactory.CreateFlattenedSphere*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Datum_IDatumFactory_CreateFlattenedSphere_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__System_Double_System_Double_OpenGis_Util_Measure_IUnitOfMeasure_" data-uid="OpenGis.Referencing.Datum.IDatumFactory.CreateFlattenedSphere(System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object},System.Double,System.Double,OpenGis.Util.Measure.IUnitOfMeasure)">
+    <span dir="auto">CreateFlattenedSphere(IReadOnlyDictionary&lt;string, object&gt;, double, double, IUnitOfMeasure)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Datum/IDatumFactory.cs#L95"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates an ellipsoid from a major radius and inverse flattening.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;createFlattenedSphere&quot;, Obligation.Mandatory, Specification.Ogc01009)]
+IEllipsoid CreateFlattenedSphere(IReadOnlyDictionary&lt;string, object&gt; properties, double semiMajorAxis, double inverseFlattening, IUnitOfMeasure unit)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>properties</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2">IReadOnlyDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>&gt;</dt>
+    <dd><p>The name and other properties to give to the new object.
+The available properties are listed in <a class="xref" href="OpenGis.Referencing.IObjectFactory.html">IObjectFactory</a>.</p>
+</dd>
+    <dt><code>semiMajorAxis</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd><p>The equatorial radius in supplied linear units.</p>
+</dd>
+    <dt><code>inverseFlattening</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd><p>The inverse flattening of the ellipsoid.</p>
+</dd>
+    <dt><code>unit</code> <a class="xref" href="OpenGis.Util.Measure.IUnitOfMeasure.html">IUnitOfMeasure</a></dt>
+    <dd><p>The linear units of the major axis.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Datum.IEllipsoid.html">IEllipsoid</a></dt>
+    <dd><p>The ellipsoid for the given properties.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Datum_IDatumFactory_CreateGeodeticDatum_" data-uid="OpenGis.Referencing.Datum.IDatumFactory.CreateGeodeticDatum*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Datum_IDatumFactory_CreateGeodeticDatum_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__OpenGis_Referencing_Datum_IEllipsoid_OpenGis_Referencing_Datum_IPrimeMeridian_" data-uid="OpenGis.Referencing.Datum.IDatumFactory.CreateGeodeticDatum(System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object},OpenGis.Referencing.Datum.IEllipsoid,OpenGis.Referencing.Datum.IPrimeMeridian)">
+    <span dir="auto">CreateGeodeticDatum(IReadOnlyDictionary&lt;string, object&gt;, IEllipsoid, IPrimeMeridian)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Datum/IDatumFactory.cs#L128"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a static geodetic reference frame from an ellipsoid and a prime meridian.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;createHorizontalDatum&quot;, Obligation.Mandatory, Specification.Ogc01009)]
+IGeodeticDatum CreateGeodeticDatum(IReadOnlyDictionary&lt;string, object&gt; properties, IEllipsoid ellipsoid, IPrimeMeridian primeMeridian)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>properties</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2">IReadOnlyDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>&gt;</dt>
+    <dd><p>The name and other properties to give to the new object.
+The available properties are listed in <a class="xref" href="OpenGis.Referencing.IObjectFactory.html">IObjectFactory</a>.</p>
+</dd>
+    <dt><code>ellipsoid</code> <a class="xref" href="OpenGis.Referencing.Datum.IEllipsoid.html">IEllipsoid</a></dt>
+    <dd><p>The ellipsoid to use in the new geodetic reference frame.</p>
+</dd>
+    <dt><code>primeMeridian</code> <a class="xref" href="OpenGis.Referencing.Datum.IPrimeMeridian.html">IPrimeMeridian</a></dt>
+    <dd><p>The prime meridian to use in the new geodetic reference frame.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Datum.IGeodeticDatum.html">IGeodeticDatum</a></dt>
+    <dd><p>The datum for the given properties.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Datum_IDatumFactory_CreateParametricDatum_" data-uid="OpenGis.Referencing.Datum.IDatumFactory.CreateParametricDatum*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Datum_IDatumFactory_CreateParametricDatum_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__" data-uid="OpenGis.Referencing.Datum.IDatumFactory.CreateParametricDatum(System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object})">
+    <span dir="auto">CreateParametricDatum(IReadOnlyDictionary&lt;string, object&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Datum/IDatumFactory.cs#L156"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a parametric datum.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">IParametricDatum CreateParametricDatum(IReadOnlyDictionary&lt;string, object&gt; properties)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>properties</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2">IReadOnlyDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>&gt;</dt>
+    <dd><p>The name and other properties to give to the new object.
+The available properties are listed in <a class="xref" href="OpenGis.Referencing.IObjectFactory.html">IObjectFactory</a>.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Datum.IParametricDatum.html">IParametricDatum</a></dt>
+    <dd><p>The datum for the given properties.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Datum_IDatumFactory_CreatePrimeMeridian_" data-uid="OpenGis.Referencing.Datum.IDatumFactory.CreatePrimeMeridian*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Datum_IDatumFactory_CreatePrimeMeridian_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__System_Double_OpenGis_Util_Measure_IUnitOfMeasure_" data-uid="OpenGis.Referencing.Datum.IDatumFactory.CreatePrimeMeridian(System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object},System.Double,OpenGis.Util.Measure.IUnitOfMeasure)">
+    <span dir="auto">CreatePrimeMeridian(IReadOnlyDictionary&lt;string, object&gt;, double, IUnitOfMeasure)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Datum/IDatumFactory.cs#L112"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a prime meridian, relative to Greenwich.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;createPrimeMeridian&quot;, Obligation.Mandatory, Specification.Ogc01009)]
+IPrimeMeridian CreatePrimeMeridian(IReadOnlyDictionary&lt;string, object&gt; properties, double longitude, IUnitOfMeasure unit)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>properties</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2">IReadOnlyDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>&gt;</dt>
+    <dd><p>The name and other properties to give to the new object.
+The available properties are listed in <a class="xref" href="OpenGis.Referencing.IObjectFactory.html">IObjectFactory</a>.</p>
+</dd>
+    <dt><code>longitude</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd><p>The longitude of the prime meridian in supplied angular units East of Greenwich.</p>
+</dd>
+    <dt><code>unit</code> <a class="xref" href="OpenGis.Util.Measure.IUnitOfMeasure.html">IUnitOfMeasure</a></dt>
+    <dd><p>The angular units of longitude.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Datum.IPrimeMeridian.html">IPrimeMeridian</a></dt>
+    <dd><p>The prime meridian for the given properties.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="OpenGis_Referencing_Datum_IDatumFactory_CreateVerticalDatum_" data-uid="OpenGis.Referencing.Datum.IDatumFactory.CreateVerticalDatum*" data-overload></a>
+
+  <h3 id="OpenGis_Referencing_Datum_IDatumFactory_CreateVerticalDatum_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__OpenGis_Referencing_Datum_RealizationMethod_" data-uid="OpenGis.Referencing.Datum.IDatumFactory.CreateVerticalDatum(System.Collections.Generic.IReadOnlyDictionary{System.String,System.Object},OpenGis.Referencing.Datum.RealizationMethod)">
+    <span dir="auto">CreateVerticalDatum(IReadOnlyDictionary&lt;string, object&gt;, RealizationMethod?)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/opengeospatial/geoapi/blob/master/geoapi/src/main/dotnet/OpenGis/Referencing/Datum/IDatumFactory.cs#L143"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a static vertical datum from a realization method.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Uml(&quot;createVerticalDatum&quot;, Obligation.Mandatory, Specification.Ogc01009)]
+IVerticalDatum CreateVerticalDatum(IReadOnlyDictionary&lt;string, object&gt; properties, RealizationMethod? method)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>properties</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2">IReadOnlyDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a>&gt;</dt>
+    <dd><p>The name and other properties to give to the new object.
+The available properties are listed in <a class="xref" href="OpenGis.Referencing.IObjectFactory.html">IObjectFactory</a>.</p>
+</dd>
+    <dt><code>method</code> <a class="xref" href="OpenGis.Referencing.Datum.RealizationMethod.html">RealizationMethod</a></dt>
+    <dd><p>The realization method of the vertical datum, or <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/keywords/null">null</a> if unspecified.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Referencing.Datum.IVerticalDatum.html">IVerticalDatum</a></dt>
+    <dd><p>The datum for the given properties.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OpenGis.Util.FactoryException.html">FactoryException</a></dt>
+    <dd><p>The object creation failed.</p>
+</dd>
+  </dl>
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          Copyright © 2026 Open Geospatial Consortium, Inc. Licensed under the Apache License, Version 2.0. Snapshot: may change at any time before release.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
