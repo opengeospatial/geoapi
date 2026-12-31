@@ -20,7 +20,9 @@ using OpenGis.Metadata;
 using OpenGis.Metadata.Citation;
 using OpenGis.Metadata.Extent;
 using OpenGis.Metadata.Quality;
+using OpenGis.Parameter;
 using OpenGis.Referencing;
+using OpenGis.Referencing.Operation;
 using OpenGis.Util;
 
 namespace OpenGis.Conformance;
@@ -50,6 +52,9 @@ public class ValidatorContainer
         Naming = new NameValidator(this);
         Metadata = new MetadataValidator(this);
         Referencing = new ReferencingValidator(this);
+        CoordinateSystem = new CoordinateSystemValidator(this);
+        Parameter = new ParameterValidator(this);
+        CoordinateOperation = new OperationValidator(this);
     }
 
     /// <summary>
@@ -87,6 +92,21 @@ public class ValidatorContainer
     /// Gets or sets the validator of the properties that are common to all identified objects.
     /// </summary>
     public ReferencingValidator Referencing { get; set => field = NonNull(value); }
+
+    /// <summary>
+    /// Gets or sets the validator of coordinate systems and axes.
+    /// </summary>
+    public CoordinateSystemValidator CoordinateSystem { get; set => field = NonNull(value); }
+
+    /// <summary>
+    /// Gets or sets the validator of parameter descriptors and values.
+    /// </summary>
+    public ParameterValidator Parameter { get; set => field = NonNull(value); }
+
+    /// <summary>
+    /// Gets or sets the validator of math transforms, operation methods and formulas.
+    /// </summary>
+    public OperationValidator CoordinateOperation { get; set => field = NonNull(value); }
 
     /// <summary>
     /// Validates the given object. If it implements more than one supported interface, then all of them are validated.
@@ -154,6 +174,21 @@ public class ValidatorContainer
         if (value is IIdentifiedObject identifiedObject)
         {
             Referencing.Dispatch(identifiedObject);
+            found = true;
+        }
+        if (value is IGeneralParameterValue parameter)
+        {
+            Parameter.Dispatch(parameter);
+            found = true;
+        }
+        if (value is IMathTransform transform)
+        {
+            CoordinateOperation.Validate(transform);
+            found = true;
+        }
+        if (value is IFormula formula)
+        {
+            CoordinateOperation.Validate(formula);
             found = true;
         }
         if (!found)

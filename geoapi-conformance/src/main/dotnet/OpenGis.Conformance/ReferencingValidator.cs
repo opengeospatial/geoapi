@@ -17,7 +17,10 @@
  */
 using System;
 using OpenGis.Metadata.Extent;
+using OpenGis.Parameter;
 using OpenGis.Referencing;
+using OpenGis.Referencing.Cs;
+using OpenGis.Referencing.Operation;
 using OpenGis.Util;
 
 namespace OpenGis.Conformance;
@@ -28,6 +31,17 @@ namespace OpenGis.Conformance;
 /// </summary>
 public class ReferencingValidator : Validator
 {
+    /// <summary>
+    /// The types of identified objects that have a validator.
+    /// </summary>
+    private static readonly Type[] SupportedTypes =
+    [
+        typeof(ICoordinateSystem),
+        typeof(ICoordinateSystemAxis),
+        typeof(IGeneralParameterDescriptor),
+        typeof(IOperationMethod),
+    ];
+
     /// <summary>
     /// Creates a new validator.
     /// </summary>
@@ -54,12 +68,20 @@ public class ReferencingValidator : Validator
         // Do not let users believe that a CRS, for example, is valid while only its name has been verified.
         Type? unsupported = Array.Find(value.GetType().GetInterfaces(), static type =>
             type.Assembly == typeof(IIdentifiedObject).Assembly && type != typeof(IIdentifiedObject)
-            && type.IsAssignableTo(typeof(IIdentifiedObject)));
+            && type.IsAssignableTo(typeof(IIdentifiedObject))
+            && !Array.Exists(SupportedTypes, supported => type.IsAssignableTo(supported)));
         if (unsupported is not null)
         {
             throw new NotSupportedException($"There is no validator for {unsupported.Name} yet.");
         }
-        ValidateIdentifiedObject(value);
+        Container.CoordinateSystem.Dispatch(value as ICoordinateSystem);
+        Container.CoordinateSystem.Validate(value as ICoordinateSystemAxis);
+        Container.Parameter.Dispatch(value as IGeneralParameterDescriptor);
+        Container.CoordinateOperation.Validate(value as IOperationMethod);
+        if (!Array.Exists(SupportedTypes, type => type.IsInstanceOfType(value)))
+        {
+            ValidateIdentifiedObject(value);
+        }
     }
 
     /// <summary>

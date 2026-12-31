@@ -281,9 +281,12 @@ Library in `geoapi-conformance/src/main/dotnet/OpenGis.Conformance`, tests in `g
 Failures are reported by `ConformanceException`, so the library has no dependency on a test framework.
 
 - [~] 2.1 Foundation: `Validator`, `ValidatorContainer`, `NameValidator`, `MetadataValidator`, `ReferencingValidator`.
-- [ ] 2.2 `CoordinateSystemValidator`: coordinate systems and axes.
-- [ ] 2.3 `ParameterValidator`: descriptors, values and groups.
-- [ ] 2.4 `OperationValidator`: math transforms, operation methods and formulas only.
+- [~] 2.2 `CoordinateSystemValidator`: coordinate systems and axes.
+- [~] 2.3 `ParameterValidator`: descriptors, values and groups.
+- [~] 2.4 `OperationValidator`: math transforms, operation methods and formulas only.
+- Differences with the Java validators: a spherical CS can have 2 dimensions, opposite axes are not perpendicular,
+  the unit of an axis is optional where the interface allows it, and parameter values are converted to the unit
+  of their descriptor before the verification of their range.
 - [-] Validators of datums, CRS and coordinate operations: wait for Q2 and Q7.
 - [-] Numerical tests (`TransformTestCase`, `AffineTransformTest`) and ProjNet adapter: separate plans.
 

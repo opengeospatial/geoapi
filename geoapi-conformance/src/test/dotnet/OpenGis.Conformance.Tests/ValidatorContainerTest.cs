@@ -20,6 +20,7 @@ using System.Collections.Generic;
 using OpenGis.Metadata;
 using OpenGis.Referencing;
 using OpenGis.Referencing.Cs;
+using OpenGis.Referencing.Datum;
 using OpenGis.Util.Measure;
 using Xunit;
 
@@ -61,6 +62,20 @@ public class ValidatorContainerTest
         AssertFails("domain of validity", new Domain { DomainOfValidity = null! });
         Validators.Validate(new IdentifiedObject());
         AssertFails("have a name", new IdentifiedObject { Name = null! });
+        Validators.Validate(new CartesianCs(AxisDirection.East, AxisDirection.North));
+        AssertFails("CartesianCS", new CartesianCs(AxisDirection.East));
+        Validators.Validate(new Axis(AxisDirection.East));
+        AssertFails("CoordinateSystemAxis", new Axis(AxisDirection.East) { Abbreviation = null! });
+        Validators.Validate(new Descriptor("a"));
+        AssertFails("ParameterDescriptor", new Descriptor("a") { ValueClass = null! });
+        Validators.Validate(new Value(new Descriptor("a"), 1.0));
+        AssertFails("ParameterValue", new Value(new Descriptor("a"), "text"));
+        Validators.Validate(new Transform(2, 2));
+        AssertFails("MathTransform", new Transform(0, 2));
+        Validators.Validate(new Formula(new Text("a = b"), null));
+        AssertFails("Formula", new Formula(null, null));
+        Validators.Validate(new Method());
+        AssertFails("OperationMethod", new Method { Formula = null! });
     }
 
     [Fact]
@@ -79,12 +94,11 @@ public class ValidatorContainerTest
         AssertFails("InternationalString", new IdentifiedObject { Remarks = new Text(null!) });
     }
 
-    private sealed class Axis : ICoordinateSystemAxis
+    private sealed class Meridian : IPrimeMeridian
     {
-        public IIdentifier Name { get; } = new Identifier("x");
-        public string Abbreviation => "x";
-        public AxisDirection Direction => AxisDirection.East;
-        public IUnitOfMeasure? Unit => null;
+        public IIdentifier Name { get; } = new Identifier("Greenwich");
+        public double GreenwichLongitude => 0;
+        public IUnitOfMeasure AngularUnit => Unit.Degree;
     }
 
     /// <summary>Objects without validator are rejected instead of being silently accepted.</summary>
@@ -92,8 +106,8 @@ public class ValidatorContainerTest
     public void UnsupportedTypesAreRejected()
     {
         Assert.Throws<NotSupportedException>(() => Validators.Validate(new object()));
-        string message = Assert.Throws<NotSupportedException>(() => Validators.Validate(new Axis())).Message;
-        Assert.Contains(nameof(ICoordinateSystemAxis), message, StringComparison.Ordinal);
+        string message = Assert.Throws<NotSupportedException>(() => Validators.Validate(new Meridian())).Message;
+        Assert.Contains(nameof(IPrimeMeridian), message, StringComparison.Ordinal);
     }
 
     private sealed class CustomValidator(ValidatorContainer container) : MetadataValidator(container)
