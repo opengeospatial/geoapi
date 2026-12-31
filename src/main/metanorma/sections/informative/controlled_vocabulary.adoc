@@ -30,8 +30,8 @@ Notes:
   GeoAPI has no equivalent structure yet.
 - (2) GeoAPI does not yet provide an extensible implementation of code list in the Python language,
   but this limitation may be addressed in a future version.
-- (3) .NET `enum` types cannot implement interfaces, so they do not implement `Controlled­Vocabulary`.
-  #TODO(SWG): keep .NET `enum` types or use sealed classes as for code lists.#
+- (3) .NET `enum` types cannot implement interfaces, so the `Controlled­Vocabulary` interface is omitted in .NET.
+  The `CodeList<T>` class provides the equivalent members.
 
 Code lists can be extended by calls to `valueOf(String)` methods in the Java language,
 or by calls to `ValueOf(string)` methods in .NET.
@@ -43,6 +43,7 @@ The figure below shows one closed (on the left side) and one open (on the right 
 The `Controlled­Vocabulary` parent interface is a GeoAPI addition. Its indirect inheritance by `Pixel­Orientation` is because
 the `Enum` class is defined by programming language standard library and cannot be modified directly.
 An example in <<java_code_list>> shows how code lists are used in the Java language.
+The equivalent example for .NET is given in <<dotnet_code_list>>.
 
 [[vocabulary_UML]]
 .Closed and open enumeration examples

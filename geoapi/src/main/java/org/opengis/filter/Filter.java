@@ -85,7 +85,7 @@ public interface Filter<R> extends Predicate<R> {
      */
     @SuppressWarnings("unchecked")
     static <R> Filter<R> include() {
-        return FilterLiteral.INCLUDE;
+        return (Filter<R>) FilterLiteral.INCLUDE;
     }
 
     /**
@@ -105,7 +105,7 @@ public interface Filter<R> extends Predicate<R> {
      */
     @SuppressWarnings("unchecked")
     static <R> Filter<R> exclude() {
-        return FilterLiteral.EXCLUDE;
+        return (Filter<R>) FilterLiteral.EXCLUDE;
     }
 
     /**

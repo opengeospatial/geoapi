@@ -18,8 +18,10 @@
 package org.opengis.filter;
 
 import java.util.List;
+import java.util.Objects;
 import java.io.Serializable;
 import java.io.ObjectStreamException;
+import java.util.function.Predicate;
 import org.opengis.util.CodeList;
 
 
@@ -41,14 +43,12 @@ final class FilterLiteral implements Filter<Object>, Serializable {
     /**
      * The constant returned by {@link Filter#include()}.
      */
-    @SuppressWarnings("rawtypes")
-    static final Filter INCLUDE = new FilterLiteral(true);
+    static final FilterLiteral INCLUDE = new FilterLiteral(true);
 
     /**
      * The constant returned by {@link Filter#exclude()}.
      */
-    @SuppressWarnings("rawtypes")
-    static final Filter EXCLUDE = new FilterLiteral(false);
+    static final FilterLiteral EXCLUDE = new FilterLiteral(false);
 
     /**
      * The constant evaluation result.
@@ -96,6 +96,32 @@ final class FilterLiteral implements Filter<Object>, Serializable {
     @Override
     public boolean test(Object object) {
         return value;
+    }
+
+    /**
+     * Returns the negation of this predicate.
+     */
+    @Override
+    public Predicate<Object> negate() {
+        return value ? EXCLUDE : INCLUDE;
+    }
+
+    /**
+     * Returns the result of this predicate {@code AND} the other predicate.
+     */
+    @Override
+    public Predicate<Object> and(Predicate<? super Object> other) {
+        Objects.requireNonNull(other);
+        return value ? other : EXCLUDE;
+    }
+
+    /**
+     * Returns the result of this predicate {@code OR} the other predicate.
+     */
+    @Override
+    public Predicate<Object> or(Predicate<? super Object> other) {
+        Objects.requireNonNull(other);
+        return value ? INCLUDE : other;
     }
 
     /**

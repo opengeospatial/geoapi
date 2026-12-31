@@ -42,6 +42,7 @@ import static org.junit.jupiter.api.Assertions.*;
  * @version 3.1
  * @since GeoAPI 2.3
  */
+@SuppressWarnings("exports")
 public final class DescriptionsTest {
     /**
      * Creates a new test case.

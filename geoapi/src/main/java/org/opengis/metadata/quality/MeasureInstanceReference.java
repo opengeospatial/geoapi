@@ -126,7 +126,7 @@ final class MeasureInstanceReference implements MeasureReference {
             InternationalString name = measure.getName();
             if (name != null) code = name.toString();
         }
-        final StringBuilder b = new StringBuilder("MeasureReference");
+        final var b = new StringBuilder("MeasureReference");
         if (code != null) {
             b.append("[\"").append(code).append("\"]");
         } else {

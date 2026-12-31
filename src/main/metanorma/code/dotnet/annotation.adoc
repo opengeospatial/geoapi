@@ -10,7 +10,6 @@ for which a non-null value must be provided by every `IProjectedCrs` instance:
 
 [source,csharp]
 ------------------------------------------------------------
-[Classifier(Stereotype.Type)]
 [Uml("ProjectedCRS", Specification.Iso19111)]
 public interface IProjectedCrs : IDerivedCrs
 {

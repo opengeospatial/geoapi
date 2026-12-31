@@ -20,7 +20,6 @@ namespace OpenGis.Annotation;
 /// <summary>
 /// Whether an element is mandatory, optional or has another obligation.
 /// </summary>
-// TODO(SWG): Q1 — C# enums cannot implement IControlledVocabulary (Java: identifier() and family()).
 [Uml("MD_ObligationCode", Specification.Iso19115)]
 public enum Obligation
 {

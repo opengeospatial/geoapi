@@ -20,6 +20,7 @@ package org.opengis.referencing;
 import java.util.List;
 import java.util.Arrays;
 import java.util.LinkedHashSet;
+import java.util.Optional;
 import java.lang.reflect.Method;
 import java.lang.reflect.Proxy;
 import java.lang.reflect.InvocationHandler;
@@ -28,6 +29,7 @@ import org.opengis.referencing.cs.CartesianCS;
 import org.opengis.referencing.cs.CoordinateSystem;
 import org.opengis.referencing.cs.CoordinateSystemAxis;
 import org.opengis.referencing.cs.EllipsoidalCS;
+import org.opengis.referencing.cs.LinearCS;
 import org.opengis.referencing.cs.ParametricCS;
 import org.opengis.referencing.cs.TimeCS;
 import org.opengis.referencing.cs.VerticalCS;
@@ -53,6 +55,7 @@ import static org.junit.jupiter.api.Assertions.*;
  * @version 3.1
  * @since GeoAPI 3.1
  */
+@SuppressWarnings("exports")
 public final class ReferenceSystemTypeTest implements InvocationHandler {
     /**
      * Creates a new test case.
@@ -137,6 +140,26 @@ public final class ReferenceSystemTypeTest implements InvocationHandler {
     }
 
     /**
+     * Tests {@link ReferenceSystem#getReferenceSystemType()} for types that are specializations of another type.
+     * {@link ReferenceSystemType#ENGINEERING_IMAGE} and {@link ReferenceSystemType#LINEAR} are special cases of
+     * {@link ReferenceSystemType#ENGINEERING}, so the latter shall not be returned when a more specific type matches.
+     */
+    @Test
+    public void testGetReferenceSystemType() {
+        dimension = 2;
+        axisDirection = AxisDirection.COLUMN_POSITIVE;
+        ReferenceSystem mock = createMock(EngineeringCRS.class, CartesianCS.class);
+        assertTrue(ReferenceSystemType.ENGINEERING_IMAGE.isInstance(mock));
+        assertEquals(Optional.of(ReferenceSystemType.ENGINEERING_IMAGE), mock.getReferenceSystemType());
+
+        dimension = 1;
+        axisDirection = AxisDirection.UNSPECIFIED;
+        mock = createMock(EngineeringCRS.class, LinearCS.class);
+        assertTrue(ReferenceSystemType.LINEAR.isInstance(mock));
+        assertEquals(Optional.of(ReferenceSystemType.LINEAR), mock.getReferenceSystemType());
+    }
+
+    /**
      * Creates a mock interface for a component.
      *
      * @param  name     the {@link ReferenceSystemType} name.
@@ -183,6 +206,11 @@ public final class ReferenceSystemTypeTest implements InvocationHandler {
     private int dimension;
 
     /**
+     * The direction of all axes of the mock coordinate system.
+     */
+    private AxisDirection axisDirection = AxisDirection.UNSPECIFIED;
+
+    /**
      * The components of a {@link CompoundCRS}.
      */
     private SingleCRS[] components;
@@ -194,15 +222,17 @@ public final class ReferenceSystemTypeTest implements InvocationHandler {
      * @param  method  the GeoAPI method invoked by the test.
      * @param  args    arguments provided in the method call.
      * @return the value to return.
+     * @throws Throwable if the invocation of a default method failed.
      */
     @Override
-    public Object invoke(Object proxy, Method method, Object[] args) {
+    public Object invoke(Object proxy, Method method, Object[] args) throws Throwable {
         switch (method.getName()) {
-            case "getSingleComponents": return List.of(components);
-            case "getCoordinateSystem": return proxy;
-            case "getDimension":        return dimension;
-            case "getAxis":             return proxy;
-            case "getDirection":        return AxisDirection.UNSPECIFIED;
+            case "getReferenceSystemType": return InvocationHandler.invokeDefault(proxy, method, args);
+            case "getSingleComponents":    return List.of(components);
+            case "getCoordinateSystem":    return proxy;
+            case "getDimension":           return dimension;
+            case "getAxis":                return proxy;
+            case "getDirection":           return axisDirection;
             default: throw new UnsupportedOperationException("Unexpected method call: " + method);
         }
     }

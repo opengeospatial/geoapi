@@ -18,6 +18,7 @@
 package org.opengis.referencing.crs;
 
 import java.util.Map;
+import java.util.Deque;
 import java.util.List;
 import java.util.ArrayList;
 import java.util.LinkedList;
@@ -105,7 +106,7 @@ public interface CompoundCRS extends CoordinateReferenceSystem {
      * @param  safety   a safety against infinite recursive method calls.
      * @throws IllegalStateException if recursive components are detected.
      */
-    private void flatten(final List<SingleCRS> singles, final List<Object> safety) {
+    private void flatten(final List<SingleCRS> singles, final Deque<Object> safety) {
         for (CoordinateReferenceSystem crs : getComponents()) {
             if (crs instanceof SingleCRS) {
                 singles.add((SingleCRS) crs);
@@ -115,8 +116,9 @@ public interface CompoundCRS extends CoordinateReferenceSystem {
                         throw new IllegalStateException("Recursive components detected.");
                     }
                 }
-                safety.add(this);
+                safety.addLast(this);
                 ((CompoundCRS) crs).flatten(singles, safety);
+                safety.removeLastOccurrence(this);
             }
         }
     }

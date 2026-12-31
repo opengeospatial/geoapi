@@ -11,7 +11,8 @@ The concept of operation parameters is defined in many OGC/ISO standards:
 * <<ISO19143>> provides `Argument`, and
 * OGC 01-004 (a legacy standard, but still useful to GeoAPI) provided `GC​_Parameter­Info`.
 
-GeoAPI provides a unified parameter framework in the `org​.opengis​.parameter` Java package.
+GeoAPI provides a unified parameter framework in the `org​.opengis​.parameter` Java package
+and the `OpenGis​.Parameter` .NET namespace.
 The ISO 19111 model is adopted as the basis because it provides a clear separation between
 the definition of a parameter (name, aliases, identifier, expected value type and units)
 and the actual parameter value.
@@ -47,3 +48,9 @@ object that implements both the `International­String` and `Description` interf
 `OperationParameter` has been renamed to `ParameterDescriptor`
 to emphasize that it only describes the parameters without providing values.
 The `Descriptor` suffix is found in other Java libraries such as Java­Beans and Java Advanced Imaging.
+
+In Java, `Parameter­Descriptor` and `Parameter­Value` are parameterized by the type of values.
+The corresponding .NET interfaces, `IParameter­Descriptor` and `IParameter­Value`, are not generic
+because the type of values is usually unknown at compile time.
+Values are available as `object`, or by methods such as `Double­Value()` and `String­Value()`
+which throw an exception if the value is not of the expected type.
