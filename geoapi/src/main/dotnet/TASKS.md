@@ -275,6 +275,18 @@ Done (merged in PR #120):
 - [~] S.1 Agenda for the first Agora meeting: `docs/swg-agenda.md` (Q2, Q7, Q3, Q4).
 - [~] S.2 `docs/iso19111-mapping.md`: ISO 19111 member mapping (Java member -> UML id -> C# member), generated from Java `@UML`, as a Markdown table in `geoapi/src/main/dotnet/docs/`.
 
+## Phase 2, part 1: conformance validators
+
+Library in `geoapi-conformance/src/main/dotnet/OpenGis.Conformance`, tests in `geoapi-conformance/src/test/dotnet`.
+Failures are reported by `ConformanceException`, so the library has no dependency on a test framework.
+
+- [~] 2.1 Foundation: `Validator`, `ValidatorContainer`, `NameValidator`, `MetadataValidator`, `ReferencingValidator`.
+- [ ] 2.2 `CoordinateSystemValidator`: coordinate systems and axes.
+- [ ] 2.3 `ParameterValidator`: descriptors, values and groups.
+- [ ] 2.4 `OperationValidator`: math transforms, operation methods and formulas only.
+- [-] Validators of datums, CRS and coordinate operations: wait for Q2 and Q7.
+- [-] Numerical tests (`TransformTestCase`, `AffineTransformTest`) and ProjNet adapter: separate plans.
+
 ## Later phases (not scheduled)
 
 - Phase 2: conformance suite in `geoapi-conformance/src/main/dotnet` (validators `CRSValidator`, `CSValidator`, `DatumValidator`, `OperationValidator`, `ParameterValidator`; then `ObjectFactoryTest`, `AuthorityFactoryTest`, `ParameterizedTransformTest`, `AffineTransformTest`, `WKTParserTest`); ProjNet adapter; full metadata (ISO 19115-1/-2, 19157).
