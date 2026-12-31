@@ -3,7 +3,7 @@
 ## Status
 
 The C# interfaces for referencing by coordinates (ISO 19111) are merged, with the metadata, parameter and geometry
-types that they need. Four questions are open. The first two change interfaces that everybody will implement, so they
+types that they need. Five questions are open. The first two change interfaces that everybody will implement, so they
 should be decided before anyone starts an implementation.
 
 The [ISO 19111 member mapping](iso19111-mapping.md) lists every Java member with its UML identifier and C# equivalent.
@@ -12,8 +12,9 @@ The [ISO 19111 member mapping](iso19111-mapping.md) lists every Java member with
 | --- | --- | --- |
 | 1 | Which .NET types represent dates and epochs? | Blocks the completion of ISO 19111 |
 | 2 | Do we anticipate the ISO 19111 change to a single `datum` property? | Affects Java and C# |
-| 3 | How does an application find an implementation? | Can wait for the first implementation |
-| 4 | Does a coordinate system also provide a list of axes? | Can be added later without breaking change |
+| 3 | What must the .NET binding include for GeoAPI 4.0? | Determines the remaining work before the release |
+| 4 | How does an application find an implementation? | Can wait for the first implementation |
+| 5 | Does a coordinate system also provide a list of axes? | Can be added later without breaking change |
 
 ## 1. Dates and epochs
 
@@ -57,7 +58,25 @@ datums must also be a geodetic datum.
 
 **Decision requested:** anticipate the change in GeoAPI 4.0, or keep the ISO 19111:2019 model.
 
-## 3. Finding an implementation
+## 3. Scope of the .NET binding for GeoAPI 4.0
+
+The scope clause of the specification covers metadata, referencing, features and filters. The .NET binding currently covers
+referencing, with only the metadata, parameter and geometry types that referencing needs. The full metadata, feature, filter
+and temporal packages are not started.
+
+| Option | For | Against |
+| --- | --- | --- |
+| A. Referencing only, with the types that it needs | Almost complete; can be tested soon with a real implementation | The .NET profile covers less than the specification scope |
+| B. Referencing and full metadata | Also covers ISO 19115 | Metadata is a large set of types to port and review |
+| C. The same packages as Java | One scope for both languages | Most work; the release may have to wait for .NET |
+
+With A or B, the specification must state which packages the .NET profile covers. New packages can be added in a later
+version without breaking existing implementations. With A, the metadata interfaces that are only partially defined, such as
+`ICitation`, also need new members later, and those members need default implementations to avoid breaking changes.
+
+**Decision requested:** one of the three options, and whether a tested implementation is required before the release.
+
+## 4. Finding an implementation
 
 In Java, an application finds an implementation of `RegisterOperations` with `ServiceLoader` and `module-info`.
 .NET has no equivalent in its base class library that is commonly used for this purpose.
@@ -68,7 +87,7 @@ from `GetFactory<T>()`.
 
 **Decision requested:** accept the proposal, or specify a discovery mechanism.
 
-## 4. Axes of a coordinate system
+## 5. Axes of a coordinate system
 
 ISO 19111 defines `axis` as an ordered association. C# currently follows Java, with `Dimension` and `GetAxis(int)`.
 A read-only list named `Axes` would be more natural in .NET, for example in a `foreach` loop.
