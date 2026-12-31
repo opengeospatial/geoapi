@@ -1,0 +1,4 @@
+<Project>
+  <!-- Reuse the shared settings of the tests of the main binding. -->
+  <Import Project="$([MSBuild]::NormalizePath('$(MSBuildThisFileDirectory)', '..', '..', '..', '..', 'geoapi', 'src', 'test', 'dotnet', 'Directory.Build.props'))" />
+</Project>

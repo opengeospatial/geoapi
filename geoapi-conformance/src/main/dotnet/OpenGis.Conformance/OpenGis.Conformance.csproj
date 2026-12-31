@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>OpenGis.Conformance</RootNamespace>
+    <AssemblyName>OpenGis.Conformance</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\..\..\geoapi\src\main\dotnet\OpenGis\OpenGis.csproj" />
+  </ItemGroup>
+
+</Project>
