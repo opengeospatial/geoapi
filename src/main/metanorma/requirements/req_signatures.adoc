@@ -21,7 +21,7 @@ Java: http://www.geoapi.org/snapshot/javadoc/ #TODO: update URL.#
 Redistributed .NET assemblies with types in the `OpenGis` namespace shall contain the exact same set of types, methods and properties
 as listed in the API documentation published by OGC at the following location:
 
-URL for .NET: #TODO: give the URL.#
+URL for .NET: http://www.geoapi.org/snapshot/dotnet/ #TODO: update URL.#
 --
 
 [.component,class=part]
